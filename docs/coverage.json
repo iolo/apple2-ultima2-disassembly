@@ -1,0 +1,117 @@
+{
+  "MI.SYSTEM": {
+    "instructions": 1175,
+    "data": 501,
+    "unresolved": 0,
+    "ranges": []
+  },
+  "MI.HELLO": {
+    "instructions": 1427,
+    "data": 3242,
+    "unresolved": 0,
+    "ranges": []
+  },
+  "STD.SUBS.OBJ": {
+    "instructions": 1025,
+    "data": 1754,
+    "unresolved": 8,
+    "ranges": [
+      [
+        916,
+        1
+      ],
+      [
+        1692,
+        7
+      ]
+    ]
+  },
+  "UPDATE.OBJ": {
+    "instructions": 419,
+    "data": 0,
+    "unresolved": 0,
+    "ranges": []
+  },
+  "DNGDRAW.OBJ": {
+    "instructions": 1633,
+    "data": 180,
+    "unresolved": 0,
+    "ranges": []
+  },
+  "CREATE": {
+    "instructions": 891,
+    "data": 706,
+    "unresolved": 0,
+    "ranges": []
+  },
+  "ULTIMA.II.OBJ": {
+    "instructions": 9071,
+    "data": 4890,
+    "unresolved": 0,
+    "ranges": []
+  },
+  "BIOS.SUBS": {
+    "instructions": 1783,
+    "data": 677,
+    "unresolved": 132,
+    "ranges": [
+      [
+        892,
+        132
+      ]
+    ]
+  },
+  "STARS.OBJ": {
+    "instructions": 1413,
+    "data": 486,
+    "unresolved": 0,
+    "ranges": []
+  },
+  "END": {
+    "instructions": 119,
+    "data": 197,
+    "unresolved": 0,
+    "ranges": []
+  },
+  "GALACTIC.PRODOS": {
+    "instructions": 3183,
+    "data": 176,
+    "unresolved": 1249,
+    "ranges": [
+      [
+        393,
+        119
+      ],
+      [
+        1634,
+        1
+      ],
+      [
+        2048,
+        512
+      ],
+      [
+        3069,
+        3
+      ],
+      [
+        3177,
+        493
+      ],
+      [
+        3807,
+        33
+      ],
+      [
+        4520,
+        88
+      ]
+    ]
+  },
+  "STARTUP": {
+    "instructions": 701,
+    "data": 602,
+    "unresolved": 0,
+    "ranges": []
+  }
+}

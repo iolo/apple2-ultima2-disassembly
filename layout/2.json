@@ -1,0 +1,2595 @@
+{
+  "volume": "PLAYER",
+  "sha256": "3810043ada8dd16c1f341835d423054c8cb8366c8fce054174c4e112144138de",
+  "entries": {
+    "M": {
+      "type": 15,
+      "aux": 8192,
+      "length": 2048,
+      "created": "8eb1160b",
+      "modified": "8eb1210b",
+      "entry": [
+        2,
+        43
+      ],
+      "blocks": [
+        7,
+        116,
+        194,
+        208
+      ]
+    },
+    "M/AP.00": {
+      "type": 6,
+      "aux": 4096,
+      "length": 4096,
+      "created": "8eb1160b",
+      "modified": "7ab12510",
+      "entry": [
+        7,
+        43
+      ],
+      "index": 9,
+      "sha256": "db9cde30672f39c3d66996e96ed0595bab275b594287c570462cb045a2c957ef",
+      "blocks": [
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    "M/AP.03": {
+      "type": 6,
+      "aux": 4096,
+      "length": 4096,
+      "created": "8eb1160b",
+      "modified": "7ab12510",
+      "entry": [
+        7,
+        82
+      ],
+      "index": 18,
+      "sha256": "36d13604cd0905d59d3204c3d206ff8b28a6b6bd57a6d4364ef645a6cd9a4f14",
+      "blocks": [
+        17,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    "M/AP.10": {
+      "type": 6,
+      "aux": 4096,
+      "length": 4096,
+      "created": "8eb1160b",
+      "modified": "7ab12610",
+      "entry": [
+        7,
+        121
+      ],
+      "index": 27,
+      "sha256": "4f2b954102e530c5b9a5813c9bb971c69482b9ee1ca488c30b2d5334f6669d4e",
+      "blocks": [
+        26,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ]
+    },
+    "M/AP.11": {
+      "type": 6,
+      "aux": 4096,
+      "length": 4096,
+      "created": "8eb1160b",
+      "modified": "7ab12610",
+      "entry": [
+        7,
+        160
+      ],
+      "index": 36,
+      "sha256": "b668dac52c52b2c53bcd4c09b853ed1d06bbf79494b0cadf710a523712733fa2",
+      "blocks": [
+        35,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ]
+    },
+    "M/AP.15": {
+      "type": 6,
+      "aux": 4096,
+      "length": 4096,
+      "created": "8eb1160b",
+      "modified": "7ab12610",
+      "entry": [
+        7,
+        199
+      ],
+      "index": 45,
+      "sha256": "2b9486d45e924330242cb1ff805b6c9f4a0b698ae61f4fe6967ce80562672abd",
+      "blocks": [
+        44,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52
+      ]
+    },
+    "M/AP.20": {
+      "type": 6,
+      "aux": 4096,
+      "length": 4096,
+      "created": "8eb1160b",
+      "modified": "7ab12610",
+      "entry": [
+        7,
+        238
+      ],
+      "index": 54,
+      "sha256": "8b51b2af555a452ddc78d5211c0807c410f06231b7f6d057cdbebb269e8cd49d",
+      "blocks": [
+        53,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61
+      ]
+    },
+    "M/AP.21": {
+      "type": 6,
+      "aux": 4096,
+      "length": 4096,
+      "created": "8eb1160b",
+      "modified": "7ab12610",
+      "entry": [
+        7,
+        277
+      ],
+      "index": 63,
+      "sha256": "e37941b1d982850c96ea3a932b871cb67e6ffc29448d9417ece1fe2e03d98c4e",
+      "blocks": [
+        62,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ]
+    },
+    "M/AP.22": {
+      "type": 6,
+      "aux": 4096,
+      "length": 4096,
+      "created": "8eb1160b",
+      "modified": "7ab12610",
+      "entry": [
+        7,
+        316
+      ],
+      "index": 72,
+      "sha256": "c449aa6a5fb6fe0fa0ef0c8f2f35afb6c08ac11616639d0edd7a307f01fcf2dc",
+      "blocks": [
+        71,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79
+      ]
+    },
+    "M/AP.23": {
+      "type": 6,
+      "aux": 4096,
+      "length": 4096,
+      "created": "8eb1160b",
+      "modified": "7ab12710",
+      "entry": [
+        7,
+        355
+      ],
+      "index": 81,
+      "sha256": "b12b5ba2febd90dc998b89ab0be6d9baf586ff8b3cc091ba059b050fef51d5ce",
+      "blocks": [
+        80,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88
+      ]
+    },
+    "M/AP.24": {
+      "type": 6,
+      "aux": 4096,
+      "length": 4096,
+      "created": "8eb1160b",
+      "modified": "7ab12710",
+      "entry": [
+        7,
+        394
+      ],
+      "index": 90,
+      "sha256": "ba6cbe80e5038f9f723d861964ce5be93cfdff95dca8cdee265eecdedd0cd56d",
+      "blocks": [
+        89,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97
+      ]
+    },
+    "M/AP.25": {
+      "type": 6,
+      "aux": 4096,
+      "length": 4096,
+      "created": "8eb1160b",
+      "modified": "7ab12710",
+      "entry": [
+        7,
+        433
+      ],
+      "index": 99,
+      "sha256": "2b9486d45e924330242cb1ff805b6c9f4a0b698ae61f4fe6967ce80562672abd",
+      "blocks": [
+        98,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106
+      ]
+    },
+    "M/AP.30": {
+      "type": 6,
+      "aux": 4096,
+      "length": 4096,
+      "created": "8eb1160b",
+      "modified": "7ab12710",
+      "entry": [
+        7,
+        472
+      ],
+      "index": 108,
+      "sha256": "711860d3e5cabd6fbc2159b5f1fb10d55d2ed0798b5d59a0d12b62a9fa3b9d87",
+      "blocks": [
+        107,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115
+      ]
+    },
+    "M/AP.31": {
+      "type": 6,
+      "aux": 4096,
+      "length": 4096,
+      "created": "8eb1160b",
+      "modified": "7ab12810",
+      "entry": [
+        116,
+        4
+      ],
+      "index": 118,
+      "sha256": "3f9c610df9f87acf79a56d11b2e19a974c07581d80098b1b70592268d0ad30bf",
+      "blocks": [
+        117,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125
+      ]
+    },
+    "M/AP.32": {
+      "type": 6,
+      "aux": 4096,
+      "length": 4096,
+      "created": "8eb1160b",
+      "modified": "7ab12810",
+      "entry": [
+        116,
+        43
+      ],
+      "index": 127,
+      "sha256": "ab341328ea6bce48aec54fb7b0ffa0b6783a18b781bdfda21d07f01044332a0c",
+      "blocks": [
+        126,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134
+      ]
+    },
+    "M/AP.33": {
+      "type": 6,
+      "aux": 4096,
+      "length": 4096,
+      "created": "8eb1160b",
+      "modified": "7ab12810",
+      "entry": [
+        116,
+        82
+      ],
+      "index": 136,
+      "sha256": "9bb1697836f49da7bd7182072ed3e2eb1264d04e5f8943e1e752c982412c6172",
+      "blocks": [
+        135,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143
+      ]
+    },
+    "M/AP.34": {
+      "type": 6,
+      "aux": 4096,
+      "length": 4096,
+      "created": "8eb1160b",
+      "modified": "7ab12810",
+      "entry": [
+        116,
+        121
+      ],
+      "index": 145,
+      "sha256": "619381b089c3f332dd25e587dc532044859ad77cc289cf62c5c40f90b887a296",
+      "blocks": [
+        144,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152
+      ]
+    },
+    "M/AP.35": {
+      "type": 6,
+      "aux": 4096,
+      "length": 4096,
+      "created": "8eb1160b",
+      "modified": "7ab12910",
+      "entry": [
+        116,
+        160
+      ],
+      "index": 154,
+      "sha256": "2b9486d45e924330242cb1ff805b6c9f4a0b698ae61f4fe6967ce80562672abd",
+      "blocks": [
+        153,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161
+      ]
+    },
+    "M/AP.40": {
+      "type": 6,
+      "aux": 4096,
+      "length": 4096,
+      "created": "8eb1160b",
+      "modified": "7ab12910",
+      "entry": [
+        116,
+        199
+      ],
+      "index": 163,
+      "sha256": "fe66720789658f4c671dd61674001746df47c2d517554a7c79fb97cac5bf7141",
+      "blocks": [
+        162,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170
+      ]
+    },
+    "M/AP.41": {
+      "type": 6,
+      "aux": 4096,
+      "length": 4096,
+      "created": "8eb1160b",
+      "modified": "7ab12910",
+      "entry": [
+        116,
+        238
+      ],
+      "index": 172,
+      "sha256": "a95c8508e1b3f80b9ebe46e0634d3ebe23650209b0fc7cabd709255268fd4463",
+      "blocks": [
+        171,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179
+      ]
+    },
+    "M/AP.45": {
+      "type": 6,
+      "aux": 4096,
+      "length": 4096,
+      "created": "8eb1160b",
+      "modified": "7ab12a10",
+      "entry": [
+        116,
+        277
+      ],
+      "index": 181,
+      "sha256": "2b9486d45e924330242cb1ff805b6c9f4a0b698ae61f4fe6967ce80562672abd",
+      "blocks": [
+        180,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188
+      ]
+    },
+    "M/ON.00": {
+      "type": 6,
+      "aux": 19712,
+      "length": 256,
+      "created": "8eb1160b",
+      "modified": "7ab12a10",
+      "entry": [
+        116,
+        316
+      ],
+      "sha256": "3d8410325f9288146b4b66193f5151852475289c2ffb7a1ab888f54b06ce6286",
+      "blocks": [
+        189
+      ]
+    },
+    "M/ON.03": {
+      "type": 6,
+      "aux": 19712,
+      "length": 256,
+      "created": "8eb1160b",
+      "modified": "7ab12a10",
+      "entry": [
+        116,
+        355
+      ],
+      "sha256": "129c714aef0810b7c4261985b2173a8034d8db336db79d6738c44d496ef97199",
+      "blocks": [
+        190
+      ]
+    },
+    "M/ON.10": {
+      "type": 6,
+      "aux": 19712,
+      "length": 256,
+      "created": "8eb1160b",
+      "modified": "7ab12a10",
+      "entry": [
+        116,
+        394
+      ],
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+      "blocks": [
+        191
+      ]
+    },
+    "M/ON.11": {
+      "type": 6,
+      "aux": 19712,
+      "length": 256,
+      "created": "8eb1160b",
+      "modified": "7ab12b10",
+      "entry": [
+        116,
+        433
+      ],
+      "sha256": "dac0da90ca58c5b7358dfa92d2f2d16e771029babbc66d4efb698a2e46a541e8",
+      "blocks": [
+        192
+      ]
+    },
+    "M/ON.15": {
+      "type": 6,
+      "aux": 19712,
+      "length": 256,
+      "created": "8eb1160b",
+      "modified": "7ab12b10",
+      "entry": [
+        116,
+        472
+      ],
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+      "blocks": [
+        193
+      ]
+    },
+    "M/ON.20": {
+      "type": 6,
+      "aux": 19712,
+      "length": 256,
+      "created": "8eb1160b",
+      "modified": "7ab12b10",
+      "entry": [
+        194,
+        4
+      ],
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+      "blocks": [
+        195
+      ]
+    },
+    "M/ON.21": {
+      "type": 6,
+      "aux": 19712,
+      "length": 256,
+      "created": "8eb1160b",
+      "modified": "7ab12b10",
+      "entry": [
+        194,
+        43
+      ],
+      "sha256": "87b7752c3520e978825fef6c4a802c27c82db8210d3a60f5bcafa1a8a453f9f1",
+      "blocks": [
+        196
+      ]
+    },
+    "M/ON.22": {
+      "type": 6,
+      "aux": 19712,
+      "length": 256,
+      "created": "8eb1160b",
+      "modified": "7ab12b10",
+      "entry": [
+        194,
+        82
+      ],
+      "sha256": "f9bb424110d7a03fbd3c543407adc9c82cd20dcf71a39678e360c70665cdcd96",
+      "blocks": [
+        197
+      ]
+    },
+    "M/ON.23": {
+      "type": 6,
+      "aux": 19712,
+      "length": 256,
+      "created": "8eb1160b",
+      "modified": "7ab12c10",
+      "entry": [
+        194,
+        121
+      ],
+      "sha256": "53c4dcb664d9ab26dc625c03ad7e7218d06e5f0b52c577ea4ff040d2a9ffb6b5",
+      "blocks": [
+        198
+      ]
+    },
+    "M/ON.24": {
+      "type": 6,
+      "aux": 19712,
+      "length": 256,
+      "created": "8eb1160b",
+      "modified": "7ab12c10",
+      "entry": [
+        194,
+        160
+      ],
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+      "blocks": [
+        199
+      ]
+    },
+    "M/ON.25": {
+      "type": 6,
+      "aux": 19712,
+      "length": 256,
+      "created": "8eb1160b",
+      "modified": "7ab12c10",
+      "entry": [
+        194,
+        199
+      ],
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+      "blocks": [
+        200
+      ]
+    },
+    "M/ON.30": {
+      "type": 6,
+      "aux": 19712,
+      "length": 256,
+      "created": "8eb1160b",
+      "modified": "7ab12c10",
+      "entry": [
+        194,
+        238
+      ],
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+      "blocks": [
+        201
+      ]
+    },
+    "M/ON.31": {
+      "type": 6,
+      "aux": 19712,
+      "length": 256,
+      "created": "8eb1160b",
+      "modified": "7ab12d10",
+      "entry": [
+        194,
+        277
+      ],
+      "sha256": "09b51e302fb9c04f0148c1d92125aa970e1e343d54a6aa8216da2dbf30f9f1a5",
+      "blocks": [
+        202
+      ]
+    },
+    "M/ON.32": {
+      "type": 6,
+      "aux": 19712,
+      "length": 256,
+      "created": "8eb1160b",
+      "modified": "7ab12d10",
+      "entry": [
+        194,
+        316
+      ],
+      "sha256": "c255a39541da245e2f0c6ca47f7d814c380ddcc01a3d94cdc1fa9adf3a39f5be",
+      "blocks": [
+        203
+      ]
+    },
+    "M/ON.33": {
+      "type": 6,
+      "aux": 19712,
+      "length": 256,
+      "created": "8eb1160b",
+      "modified": "7ab12d10",
+      "entry": [
+        194,
+        355
+      ],
+      "sha256": "60e53e63df308c9a00bb4548d11b36e686100923633b3434c0583bac741f7d61",
+      "blocks": [
+        204
+      ]
+    },
+    "M/ON.34": {
+      "type": 6,
+      "aux": 19712,
+      "length": 256,
+      "created": "8eb1160b",
+      "modified": "7ab12d10",
+      "entry": [
+        194,
+        394
+      ],
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+      "blocks": [
+        205
+      ]
+    },
+    "M/ON.35": {
+      "type": 6,
+      "aux": 19712,
+      "length": 256,
+      "created": "8eb1160b",
+      "modified": "7ab12e10",
+      "entry": [
+        194,
+        433
+      ],
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+      "blocks": [
+        206
+      ]
+    },
+    "M/ON.40": {
+      "type": 6,
+      "aux": 19712,
+      "length": 256,
+      "created": "8eb1160b",
+      "modified": "7ab12e10",
+      "entry": [
+        194,
+        472
+      ],
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+      "blocks": [
+        207
+      ]
+    },
+    "M/ON.41": {
+      "type": 6,
+      "aux": 19712,
+      "length": 256,
+      "created": "8eb1160b",
+      "modified": "7ab12e10",
+      "entry": [
+        208,
+        4
+      ],
+      "sha256": "5536c1f68bbada62bb4c862a726cb1fada1624bdc27fbb4802b055a658b7c436",
+      "blocks": [
+        209
+      ]
+    },
+    "M/ON.45": {
+      "type": 6,
+      "aux": 19712,
+      "length": 256,
+      "created": "8eb1160b",
+      "modified": "7ab12e10",
+      "entry": [
+        208,
+        43
+      ],
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+      "blocks": [
+        210
+      ]
+    },
+    "TLK.03": {
+      "type": 6,
+      "aux": 20224,
+      "length": 256,
+      "created": "8eb1160b",
+      "modified": "7ab13210",
+      "entry": [
+        2,
+        82
+      ],
+      "sha256": "d5c6d6eca797a1817453ba9b0740eb17bb4fd003a5eb726678f2820230bcffab",
+      "blocks": [
+        211
+      ]
+    },
+    "TLK.11": {
+      "type": 6,
+      "aux": 20224,
+      "length": 256,
+      "created": "8eb1160b",
+      "modified": "7ab13210",
+      "entry": [
+        2,
+        121
+      ],
+      "sha256": "7f953477e37a05a88992d4d8c2a377e1ced161ef37ab49162d40cecef125361c",
+      "blocks": [
+        212
+      ]
+    },
+    "TLK.21": {
+      "type": 6,
+      "aux": 20224,
+      "length": 256,
+      "created": "8eb1160b",
+      "modified": "7ab13310",
+      "entry": [
+        2,
+        160
+      ],
+      "sha256": "2a0a098b0f44dbef460404501617ccce6d7da92c9a4cf2aa8fce5c03352e61d8",
+      "blocks": [
+        213
+      ]
+    },
+    "TLK.22": {
+      "type": 6,
+      "aux": 20224,
+      "length": 256,
+      "created": "8eb1160b",
+      "modified": "7ab13310",
+      "entry": [
+        2,
+        199
+      ],
+      "sha256": "17098a4f5215438c2faba0a78bdbbe2980963b77a2921462594843bcd290937b",
+      "blocks": [
+        214
+      ]
+    },
+    "TLK.23": {
+      "type": 6,
+      "aux": 20224,
+      "length": 256,
+      "created": "8eb1160b",
+      "modified": "7ab13310",
+      "entry": [
+        2,
+        238
+      ],
+      "sha256": "1540f479bbdb62811b52c1209a2e5be3c71b57e2b1788a270657b1a39145faa8",
+      "blocks": [
+        215
+      ]
+    },
+    "TLK.31": {
+      "type": 6,
+      "aux": 20224,
+      "length": 256,
+      "created": "8eb1160b",
+      "modified": "7ab13310",
+      "entry": [
+        2,
+        277
+      ],
+      "sha256": "3dffa4d4cb7094c72230989287c28d8726bbad735b8ac97ece6a56af9a98a4f4",
+      "blocks": [
+        216
+      ]
+    },
+    "TLK.32": {
+      "type": 6,
+      "aux": 20224,
+      "length": 256,
+      "created": "8eb1160b",
+      "modified": "7ab13310",
+      "entry": [
+        2,
+        316
+      ],
+      "sha256": "3878d7762c8a89af5b127d32cf46476e9b00653e59489a8e2be00a3c8afff8a3",
+      "blocks": [
+        217
+      ]
+    },
+    "TLK.33": {
+      "type": 6,
+      "aux": 20224,
+      "length": 256,
+      "created": "8eb1160b",
+      "modified": "7ab13310",
+      "entry": [
+        2,
+        355
+      ],
+      "sha256": "38b100ee1f0ba8954f19e4321a0cb0caa17cd07c778d6d5037797b08dd370a54",
+      "blocks": [
+        218
+      ]
+    },
+    "TLK.41": {
+      "type": 6,
+      "aux": 20224,
+      "length": 256,
+      "created": "8eb1160b",
+      "modified": "7bb10715",
+      "entry": [
+        2,
+        394
+      ],
+      "sha256": "940a3b5a4cebb6c6580231225cc9b917b406ae6368450721ef96adeab979b7bf",
+      "blocks": [
+        219
+      ]
+    },
+    "MONSTERS.": {
+      "type": 6,
+      "aux": 2048,
+      "length": 2048,
+      "created": "8eb1160b",
+      "modified": "7ab13310",
+      "entry": [
+        2,
+        433
+      ],
+      "index": 221,
+      "sha256": "198f8613f71a7b502c8fa738000d3f68ca3fcfa8e1402eccec614314c0168c1d",
+      "blocks": [
+        220,
+        222,
+        223,
+        224
+      ]
+    },
+    "SHAPES": {
+      "type": 6,
+      "aux": 2048,
+      "length": 2048,
+      "created": "8eb1160b",
+      "modified": "7ab13410",
+      "entry": [
+        2,
+        472
+      ],
+      "index": 226,
+      "sha256": "0dfba7e75599213179ec83ab286ac436519252936dfbc64fa0b3e76bd9ede67e",
+      "blocks": [
+        225,
+        227,
+        228,
+        229
+      ]
+    },
+    "PLAYER": {
+      "type": 6,
+      "aux": 19968,
+      "length": 256,
+      "created": "8eb1160b",
+      "modified": "7ab13410",
+      "entry": [
+        3,
+        4
+      ],
+      "sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+      "blocks": [
+        230
+      ]
+    },
+    "DNGDRAW.OBJ": {
+      "type": 6,
+      "aux": 35072,
+      "length": 1813,
+      "created": "8eb1160b",
+      "modified": "8eb1050b",
+      "entry": [
+        3,
+        43
+      ],
+      "index": 232,
+      "sha256": "3c5a1fe9ae939e53b5bf6b2aa4bfe3a2f27745a3b883949c5a9f6978b1da6040",
+      "blocks": [
+        231,
+        233,
+        234,
+        235
+      ]
+    },
+    "STARS.OBJ": {
+      "type": 6,
+      "aux": 35072,
+      "length": 1899,
+      "created": "8eb1160b",
+      "modified": "8eb1060b",
+      "entry": [
+        3,
+        82
+      ],
+      "index": 237,
+      "sha256": "c97258aa123b1d46a60189ccd71e863997bd717e10426f01432f8ab5a1f80c64",
+      "blocks": [
+        236,
+        238,
+        239,
+        240
+      ]
+    },
+    "END": {
+      "type": 6,
+      "aux": 35072,
+      "length": 316,
+      "created": "8eb1160b",
+      "modified": "8eb1070b",
+      "entry": [
+        3,
+        121
+      ],
+      "sha256": "0ad6842a3455e4dd7597f7f106e9a5c44aea7f3a2cec5e3d697c0477997c9120",
+      "blocks": [
+        241
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "kind": "boot",
+      "owner": "",
+      "preserved": "0138b0034c32a18643c903088a29704a4a4a4a09c08549a0ff844828c8b148d03ab00ea9038d0008e63da54948a95b486085408548a063b148999409c8c0ebd0f6a206bc1d09bd240999f209bd2b099d7f0aca10eea9098549a986a000c9f9b02f85488460844a844c844e8447c88442c88446a90c8561854b201209b068e661e661e646a546c90690efad000c0d010cd06da904d002a54a186d230ca8900de64ba54b4ab006c90af055a004844aad0209290fa8b14ad90209d0db8810f629f0c920d03ba010b14ac9ffd033c8b14a8546c8b14a8547a900854aa01e844b8461c8844d201209b017e661e661a44ee64eb14a8546b14c8547114ad0e74c00204c3f092650524f444f53202020202020202020a5608544a56185456c4800081e243f454776f4d7d1b64bb4aca62b18604cbc09a99f48a9ff48a901a2004c79f42058fca01cb9500999ae058810f74c4d09aaaaaaa0d5cec1c2ccc5a0d4cfa0cccfc1c4a0d0d2cfc4cfd3a0aaaaaaa55329032a052baabd80c0a92ca211cad0fde901d0f7a62b60a5462907c9042903080a282a853da5474aa5466a4a4a85410a8551a5458527a62bbd89c020bc09e627e63de63db00320bc09bc88c060a5400a8553a9008554a553855038e551f014b004e6539002c65338206d09a55018206f09d0e3a07f8452082838c652f0ce180888f0f5bd8cc010fb"
+    },
+    {
+      "kind": "boot",
+      "owner": ""
+    },
+    {
+      "kind": "directory",
+      "owner": "/",
+      "preserved": "00000300f6504c4159455200000000000000000000000000000000008eb1390a0000c3270d100006001801d14d00000000000000000000000000000f070004000008008eb1160b0400e300208eb1210b020016544c4b2e303300000000000000000006d30001000001008eb1160b0400e3004f7ab13210020016544c4b2e313100000000000000000006d40001000001008eb1160b0400e3004f7ab13210020016544c4b2e323100000000000000000006d50001000001008eb1160b0400e3004f7ab13310020016544c4b2e323200000000000000000006d60001000001008eb1160b0400e3004f7ab13310020016544c4b2e323300000000000000000006d70001000001008eb1160b0400e3004f7ab13310020016544c4b2e333100000000000000000006d80001000001008eb1160b0400e3004f7ab13310020016544c4b2e333200000000000000000006d90001000001008eb1160b0400e3004f7ab13310020016544c4b2e333300000000000000000006da0001000001008eb1160b0400e3004f7ab13310020016544c4b2e343100000000000000000006db0001000001008eb1160b0400e3004f7bb107150200294d4f4e53544552532e00000000000006dd0005000008008eb1160b0400e300087ab1331002002653484150455300000000000000000006e20005000008008eb1160b0400e300087ab1341002"
+    },
+    {
+      "kind": "directory",
+      "owner": "/",
+      "preserved": "0200040016504c4159455200000000000000000006e60001000001008eb1160b0400e3004e7ab1341002002b444e47445241572e4f424a0000000006e80005001507008eb1160b0400e300898eb1050b02002953544152532e4f424a00000000000006ed0005006b07008eb1160b0400e300898eb1060b020013454e4400000000000000000000000006f10001003c01008eb1160b0400e300898eb1070b02"
+    },
+    {
+      "kind": "directory",
+      "owner": "/",
+      "preserved": "030005"
+    },
+    {
+      "kind": "directory",
+      "owner": "/",
+      "preserved": "04"
+    },
+    {
+      "kind": "bitmap",
+      "owner": "",
+      "preserved": "0000000000000000000000000000000000000000000000000000000000003fffffffff"
+    },
+    {
+      "kind": "directory",
+      "owner": "M/",
+      "preserved": "00007400e14d000000000000000000000000000075485553544f4e218eb1160b0400c3270d2800020002272541502e30300000000000000000000006090009000010008eb1160b0400e300107ab1251007002541502e30330000000000000000000006120009000010008eb1160b0400e300107ab1251007002541502e313000000000000000000000061b0009000010008eb1160b0400e300107ab1261007002541502e31310000000000000000000006240009000010008eb1160b0400e300107ab1261007002541502e313500000000000000000000062d0009000010008eb1160b0400e300107ab1261007002541502e32300000000000000000000006360009000010008eb1160b0400e300107ab1261007002541502e323100000000000000000000063f0009000010008eb1160b0400e300107ab1261007002541502e32320000000000000000000006480009000010008eb1160b0400e300107ab1261007002541502e32330000000000000000000006510009000010008eb1160b0400e300107ab1271007002541502e323400000000000000000000065a0009000010008eb1160b0400e300107ab1271007002541502e32350000000000000000000006630009000010008eb1160b0400e300107ab1271007002541502e333000000000000000000000066c0009000010008eb1160b0400e300107ab1271007"
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.00",
+      "offset": 0,
+      "used": 512
+    },
+    {
+      "kind": "index",
+      "owner": "M/AP.00",
+      "preserved": "080a0b0c0d0e0f10"
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.00",
+      "offset": 512,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.00",
+      "offset": 1024,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.00",
+      "offset": 1536,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.00",
+      "offset": 2048,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.00",
+      "offset": 2560,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.00",
+      "offset": 3072,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.00",
+      "offset": 3584,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.03",
+      "offset": 0,
+      "used": 512
+    },
+    {
+      "kind": "index",
+      "owner": "M/AP.03",
+      "preserved": "1113141516171819"
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.03",
+      "offset": 512,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.03",
+      "offset": 1024,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.03",
+      "offset": 1536,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.03",
+      "offset": 2048,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.03",
+      "offset": 2560,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.03",
+      "offset": 3072,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.03",
+      "offset": 3584,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.10",
+      "offset": 0,
+      "used": 512
+    },
+    {
+      "kind": "index",
+      "owner": "M/AP.10",
+      "preserved": "1a1c1d1e1f202122"
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.10",
+      "offset": 512,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.10",
+      "offset": 1024,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.10",
+      "offset": 1536,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.10",
+      "offset": 2048,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.10",
+      "offset": 2560,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.10",
+      "offset": 3072,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.10",
+      "offset": 3584,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.11",
+      "offset": 0,
+      "used": 512
+    },
+    {
+      "kind": "index",
+      "owner": "M/AP.11",
+      "preserved": "2325262728292a2b"
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.11",
+      "offset": 512,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.11",
+      "offset": 1024,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.11",
+      "offset": 1536,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.11",
+      "offset": 2048,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.11",
+      "offset": 2560,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.11",
+      "offset": 3072,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.11",
+      "offset": 3584,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.15",
+      "offset": 0,
+      "used": 512
+    },
+    {
+      "kind": "index",
+      "owner": "M/AP.15",
+      "preserved": "2c2e2f3031323334"
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.15",
+      "offset": 512,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.15",
+      "offset": 1024,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.15",
+      "offset": 1536,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.15",
+      "offset": 2048,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.15",
+      "offset": 2560,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.15",
+      "offset": 3072,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.15",
+      "offset": 3584,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.20",
+      "offset": 0,
+      "used": 512
+    },
+    {
+      "kind": "index",
+      "owner": "M/AP.20",
+      "preserved": "353738393a3b3c3d"
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.20",
+      "offset": 512,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.20",
+      "offset": 1024,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.20",
+      "offset": 1536,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.20",
+      "offset": 2048,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.20",
+      "offset": 2560,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.20",
+      "offset": 3072,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.20",
+      "offset": 3584,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.21",
+      "offset": 0,
+      "used": 512
+    },
+    {
+      "kind": "index",
+      "owner": "M/AP.21",
+      "preserved": "3e40414243444546"
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.21",
+      "offset": 512,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.21",
+      "offset": 1024,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.21",
+      "offset": 1536,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.21",
+      "offset": 2048,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.21",
+      "offset": 2560,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.21",
+      "offset": 3072,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.21",
+      "offset": 3584,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.22",
+      "offset": 0,
+      "used": 512
+    },
+    {
+      "kind": "index",
+      "owner": "M/AP.22",
+      "preserved": "47494a4b4c4d4e4f"
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.22",
+      "offset": 512,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.22",
+      "offset": 1024,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.22",
+      "offset": 1536,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.22",
+      "offset": 2048,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.22",
+      "offset": 2560,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.22",
+      "offset": 3072,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.22",
+      "offset": 3584,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.23",
+      "offset": 0,
+      "used": 512
+    },
+    {
+      "kind": "index",
+      "owner": "M/AP.23",
+      "preserved": "5052535455565758"
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.23",
+      "offset": 512,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.23",
+      "offset": 1024,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.23",
+      "offset": 1536,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.23",
+      "offset": 2048,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.23",
+      "offset": 2560,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.23",
+      "offset": 3072,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.23",
+      "offset": 3584,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.24",
+      "offset": 0,
+      "used": 512
+    },
+    {
+      "kind": "index",
+      "owner": "M/AP.24",
+      "preserved": "595b5c5d5e5f6061"
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.24",
+      "offset": 512,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.24",
+      "offset": 1024,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.24",
+      "offset": 1536,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.24",
+      "offset": 2048,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.24",
+      "offset": 2560,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.24",
+      "offset": 3072,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.24",
+      "offset": 3584,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.25",
+      "offset": 0,
+      "used": 512
+    },
+    {
+      "kind": "index",
+      "owner": "M/AP.25",
+      "preserved": "626465666768696a"
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.25",
+      "offset": 512,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.25",
+      "offset": 1024,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.25",
+      "offset": 1536,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.25",
+      "offset": 2048,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.25",
+      "offset": 2560,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.25",
+      "offset": 3072,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.25",
+      "offset": 3584,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.30",
+      "offset": 0,
+      "used": 512
+    },
+    {
+      "kind": "index",
+      "owner": "M/AP.30",
+      "preserved": "6b6d6e6f70717273"
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.30",
+      "offset": 512,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.30",
+      "offset": 1024,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.30",
+      "offset": 1536,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.30",
+      "offset": 2048,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.30",
+      "offset": 2560,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.30",
+      "offset": 3072,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.30",
+      "offset": 3584,
+      "used": 512
+    },
+    {
+      "kind": "directory",
+      "owner": "M/",
+      "preserved": "0700c2002541502e33310000000000000000000006760009000010008eb1160b0400e300107ab1281007002541502e333200000000000000000000067f0009000010008eb1160b0400e300107ab1281007002541502e33330000000000000000000006880009000010008eb1160b0400e300107ab1281007002541502e33340000000000000000000006910009000010008eb1160b0400e300107ab1281007002541502e333500000000000000000000069a0009000010008eb1160b0400e300107ab1291007002541502e34300000000000000000000006a30009000010008eb1160b0400e300107ab1291007002541502e34310000000000000000000006ac0009000010008eb1160b0400e300107ab1291007002541502e34350000000000000000000006b50009000010008eb1160b0400e300107ab12a100700154f4e2e30300000000000000000000006bd0001000001008eb1160b0400e3004d7ab12a100700154f4e2e30330000000000000000000006be0001000001008eb1160b0400e3004d7ab12a100700154f4e2e31300000000000000000000006bf0001000001008eb1160b0400e3004d7ab12a100700154f4e2e31310000000000000000000006c00001000001008eb1160b0400e3004d7ab12b100700154f4e2e31350000000000000000000006c10001000001008eb1160b0400e3004d7ab12b1007"
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.31",
+      "offset": 0,
+      "used": 512
+    },
+    {
+      "kind": "index",
+      "owner": "M/AP.31",
+      "preserved": "757778797a7b7c7d"
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.31",
+      "offset": 512,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.31",
+      "offset": 1024,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.31",
+      "offset": 1536,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.31",
+      "offset": 2048,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.31",
+      "offset": 2560,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.31",
+      "offset": 3072,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.31",
+      "offset": 3584,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.32",
+      "offset": 0,
+      "used": 512
+    },
+    {
+      "kind": "index",
+      "owner": "M/AP.32",
+      "preserved": "7e80818283848586"
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.32",
+      "offset": 512,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.32",
+      "offset": 1024,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.32",
+      "offset": 1536,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.32",
+      "offset": 2048,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.32",
+      "offset": 2560,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.32",
+      "offset": 3072,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.32",
+      "offset": 3584,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.33",
+      "offset": 0,
+      "used": 512
+    },
+    {
+      "kind": "index",
+      "owner": "M/AP.33",
+      "preserved": "87898a8b8c8d8e8f"
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.33",
+      "offset": 512,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.33",
+      "offset": 1024,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.33",
+      "offset": 1536,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.33",
+      "offset": 2048,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.33",
+      "offset": 2560,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.33",
+      "offset": 3072,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.33",
+      "offset": 3584,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.34",
+      "offset": 0,
+      "used": 512
+    },
+    {
+      "kind": "index",
+      "owner": "M/AP.34",
+      "preserved": "9092939495969798"
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.34",
+      "offset": 512,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.34",
+      "offset": 1024,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.34",
+      "offset": 1536,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.34",
+      "offset": 2048,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.34",
+      "offset": 2560,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.34",
+      "offset": 3072,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.34",
+      "offset": 3584,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.35",
+      "offset": 0,
+      "used": 512
+    },
+    {
+      "kind": "index",
+      "owner": "M/AP.35",
+      "preserved": "999b9c9d9e9fa0a1"
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.35",
+      "offset": 512,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.35",
+      "offset": 1024,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.35",
+      "offset": 1536,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.35",
+      "offset": 2048,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.35",
+      "offset": 2560,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.35",
+      "offset": 3072,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.35",
+      "offset": 3584,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.40",
+      "offset": 0,
+      "used": 512
+    },
+    {
+      "kind": "index",
+      "owner": "M/AP.40",
+      "preserved": "a2a4a5a6a7a8a9aa"
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.40",
+      "offset": 512,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.40",
+      "offset": 1024,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.40",
+      "offset": 1536,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.40",
+      "offset": 2048,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.40",
+      "offset": 2560,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.40",
+      "offset": 3072,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.40",
+      "offset": 3584,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.41",
+      "offset": 0,
+      "used": 512
+    },
+    {
+      "kind": "index",
+      "owner": "M/AP.41",
+      "preserved": "abadaeafb0b1b2b3"
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.41",
+      "offset": 512,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.41",
+      "offset": 1024,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.41",
+      "offset": 1536,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.41",
+      "offset": 2048,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.41",
+      "offset": 2560,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.41",
+      "offset": 3072,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.41",
+      "offset": 3584,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.45",
+      "offset": 0,
+      "used": 512
+    },
+    {
+      "kind": "index",
+      "owner": "M/AP.45",
+      "preserved": "b4b6b7b8b9babbbc"
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.45",
+      "offset": 512,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.45",
+      "offset": 1024,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.45",
+      "offset": 1536,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.45",
+      "offset": 2048,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.45",
+      "offset": 2560,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.45",
+      "offset": 3072,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/AP.45",
+      "offset": 3584,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "M/ON.00",
+      "offset": 0,
+      "used": 256
+    },
+    {
+      "kind": "file",
+      "owner": "M/ON.03",
+      "offset": 0,
+      "used": 256
+    },
+    {
+      "kind": "file",
+      "owner": "M/ON.10",
+      "offset": 0,
+      "used": 256
+    },
+    {
+      "kind": "file",
+      "owner": "M/ON.11",
+      "offset": 0,
+      "used": 256
+    },
+    {
+      "kind": "file",
+      "owner": "M/ON.15",
+      "offset": 0,
+      "used": 256
+    },
+    {
+      "kind": "directory",
+      "owner": "M/",
+      "preserved": "7400d000154f4e2e32300000000000000000000006c30001000001008eb1160b0400e3004d7ab12b100700154f4e2e32310000000000000000000006c40001000001008eb1160b0400e3004d7ab12b100700154f4e2e32320000000000000000000006c50001000001008eb1160b0400e3004d7ab12b100700154f4e2e32330000000000000000000006c60001000001008eb1160b0400e3004d7ab12c100700154f4e2e32340000000000000000000006c70001000001008eb1160b0400e3004d7ab12c100700154f4e2e32350000000000000000000006c80001000001008eb1160b0400e3004d7ab12c100700154f4e2e33300000000000000000000006c90001000001008eb1160b0400e3004d7ab12c100700154f4e2e33310000000000000000000006ca0001000001008eb1160b0400e3004d7ab12d100700154f4e2e33320000000000000000000006cb0001000001008eb1160b0400e3004d7ab12d100700154f4e2e33330000000000000000000006cc0001000001008eb1160b0400e3004d7ab12d100700154f4e2e33340000000000000000000006cd0001000001008eb1160b0400e3004d7ab12d100700154f4e2e33350000000000000000000006ce0001000001008eb1160b0400e3004d7ab12e100700154f4e2e34300000000000000000000006cf0001000001008eb1160b0400e3004d7ab12e1007"
+    },
+    {
+      "kind": "file",
+      "owner": "M/ON.20",
+      "offset": 0,
+      "used": 256
+    },
+    {
+      "kind": "file",
+      "owner": "M/ON.21",
+      "offset": 0,
+      "used": 256
+    },
+    {
+      "kind": "file",
+      "owner": "M/ON.22",
+      "offset": 0,
+      "used": 256
+    },
+    {
+      "kind": "file",
+      "owner": "M/ON.23",
+      "offset": 0,
+      "used": 256
+    },
+    {
+      "kind": "file",
+      "owner": "M/ON.24",
+      "offset": 0,
+      "used": 256
+    },
+    {
+      "kind": "file",
+      "owner": "M/ON.25",
+      "offset": 0,
+      "used": 256
+    },
+    {
+      "kind": "file",
+      "owner": "M/ON.30",
+      "offset": 0,
+      "used": 256
+    },
+    {
+      "kind": "file",
+      "owner": "M/ON.31",
+      "offset": 0,
+      "used": 256
+    },
+    {
+      "kind": "file",
+      "owner": "M/ON.32",
+      "offset": 0,
+      "used": 256
+    },
+    {
+      "kind": "file",
+      "owner": "M/ON.33",
+      "offset": 0,
+      "used": 256
+    },
+    {
+      "kind": "file",
+      "owner": "M/ON.34",
+      "offset": 0,
+      "used": 256
+    },
+    {
+      "kind": "file",
+      "owner": "M/ON.35",
+      "offset": 0,
+      "used": 256
+    },
+    {
+      "kind": "file",
+      "owner": "M/ON.40",
+      "offset": 0,
+      "used": 256
+    },
+    {
+      "kind": "directory",
+      "owner": "M/",
+      "preserved": "c2000000154f4e2e34310000000000000000000006d10001000001008eb1160b0400e3004d7ab12e100700154f4e2e34350000000000000000000006d20001000001008eb1160b0400e3004d7ab12e1007"
+    },
+    {
+      "kind": "file",
+      "owner": "M/ON.41",
+      "offset": 0,
+      "used": 256
+    },
+    {
+      "kind": "file",
+      "owner": "M/ON.45",
+      "offset": 0,
+      "used": 256
+    },
+    {
+      "kind": "file",
+      "owner": "TLK.03",
+      "offset": 0,
+      "used": 256
+    },
+    {
+      "kind": "file",
+      "owner": "TLK.11",
+      "offset": 0,
+      "used": 256
+    },
+    {
+      "kind": "file",
+      "owner": "TLK.21",
+      "offset": 0,
+      "used": 256
+    },
+    {
+      "kind": "file",
+      "owner": "TLK.22",
+      "offset": 0,
+      "used": 256
+    },
+    {
+      "kind": "file",
+      "owner": "TLK.23",
+      "offset": 0,
+      "used": 256
+    },
+    {
+      "kind": "file",
+      "owner": "TLK.31",
+      "offset": 0,
+      "used": 256
+    },
+    {
+      "kind": "file",
+      "owner": "TLK.32",
+      "offset": 0,
+      "used": 256
+    },
+    {
+      "kind": "file",
+      "owner": "TLK.33",
+      "offset": 0,
+      "used": 256
+    },
+    {
+      "kind": "file",
+      "owner": "TLK.41",
+      "offset": 0,
+      "used": 256
+    },
+    {
+      "kind": "file",
+      "owner": "MONSTERS.",
+      "offset": 0,
+      "used": 512
+    },
+    {
+      "kind": "index",
+      "owner": "MONSTERS.",
+      "preserved": "dcdedfe0"
+    },
+    {
+      "kind": "file",
+      "owner": "MONSTERS.",
+      "offset": 512,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "MONSTERS.",
+      "offset": 1024,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "MONSTERS.",
+      "offset": 1536,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "SHAPES",
+      "offset": 0,
+      "used": 512
+    },
+    {
+      "kind": "index",
+      "owner": "SHAPES",
+      "preserved": "e1e3e4e5"
+    },
+    {
+      "kind": "file",
+      "owner": "SHAPES",
+      "offset": 512,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "SHAPES",
+      "offset": 1024,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "SHAPES",
+      "offset": 1536,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "PLAYER",
+      "offset": 0,
+      "used": 256
+    },
+    {
+      "kind": "file",
+      "owner": "DNGDRAW.OBJ",
+      "offset": 0,
+      "used": 512
+    },
+    {
+      "kind": "index",
+      "owner": "DNGDRAW.OBJ",
+      "preserved": "e7e9eaeb"
+    },
+    {
+      "kind": "file",
+      "owner": "DNGDRAW.OBJ",
+      "offset": 512,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "DNGDRAW.OBJ",
+      "offset": 1024,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "DNGDRAW.OBJ",
+      "offset": 1536,
+      "used": 277
+    },
+    {
+      "kind": "file",
+      "owner": "STARS.OBJ",
+      "offset": 0,
+      "used": 512
+    },
+    {
+      "kind": "index",
+      "owner": "STARS.OBJ",
+      "preserved": "eceeeff0"
+    },
+    {
+      "kind": "file",
+      "owner": "STARS.OBJ",
+      "offset": 512,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "STARS.OBJ",
+      "offset": 1024,
+      "used": 512
+    },
+    {
+      "kind": "file",
+      "owner": "STARS.OBJ",
+      "offset": 1536,
+      "used": 363
+    },
+    {
+      "kind": "file",
+      "owner": "END",
+      "offset": 0,
+      "used": 316
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    },
+    {
+      "kind": "free",
+      "owner": ""
+    }
+  ],
+  "filename": "ultima_ii_rewrite_disk2.dsk"
+}

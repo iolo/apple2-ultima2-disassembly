@@ -1,0 +1,6 @@
+\00
+An astronaut claims:\8dThere is a planet 'X'!\00
+An astronaut claims:\8dFather Antos lives on 'X'\00
+The druid: Anol nathrac uth\8ddas bessod dien doch dientes!\00
+The Phylosopher theorizes:\8dShe's GOT to be at 9-9-9!\00
+\20\20P\01\54\32\0d\09K\01\50\52\42\59\54\45\0d\08K\01\50\52\49\4e\54\0d\1be\20\24\30\44\2c\22\48\4f\57\20\27\42\4f\55\54\20\49\54\3f\20\22\2c\24\30\30

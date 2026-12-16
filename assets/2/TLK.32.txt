@@ -1,0 +1,7 @@
+\00
+Sentri the Swashbuckler warns:Beware, I've a quick blade!\00
+An old man mumbles:\8dI'm an old man.\00
+The Flopy Fighter brags:\8dI own one of everything!\00
+A clerk states: Welcome\8dto the Hotel California!\00
+ME LIES!\00
+\20\20P\01\54\32\0d\09K\01\50\52\42\59\54\45\0d\08K\01\50\52\49\4e\54\0d\1be\20\24\30\44\2c\22\48\4f\57\20\27\42\4f\55\54\20\49\54\3f\20\22\2c\24\30\30
