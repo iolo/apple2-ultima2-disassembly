@@ -1,0 +1,1304 @@
+{
+  "approval": "958eb516e1a938488d6b3995f87a717f712243a3db6e96165451fc4ca2b88a5d",
+  "sha256": "560319be69227f1c746c4211f22f0a6e4d98a494fbbc695c04e10c96f9dfb936",
+  "units": "half-open bytes; unassigned gaps are not allocations",
+  "main": {
+    "boot": {
+      "owners": [
+        [
+          0,
+          256,
+          "native ZP including borrowed FE/FF"
+        ],
+        [
+          256,
+          407,
+          "launcher"
+        ],
+        [
+          407,
+          512,
+          "stack"
+        ],
+        [
+          512,
+          2048,
+          "system, paths and TEXT"
+        ],
+        [
+          2048,
+          8192,
+          "boot"
+        ],
+        [
+          8192,
+          23677,
+          "ProDOS then MI.SYSTEM"
+        ],
+        [
+          46848,
+          47872,
+          "MI.SYSTEM"
+        ],
+        [
+          47872,
+          48896,
+          "MLI OPEN"
+        ],
+        [
+          48896,
+          49152,
+          "ProDOS"
+        ]
+      ],
+      "gaps": [
+        [
+          23677,
+          46848
+        ]
+      ],
+      "largest_gap": 23171
+    },
+    "install": {
+      "owners": [
+        [
+          0,
+          256,
+          "native ZP including borrowed FE/FF"
+        ],
+        [
+          256,
+          407,
+          "launcher"
+        ],
+        [
+          407,
+          512,
+          "stack"
+        ],
+        [
+          512,
+          2048,
+          "system, paths and TEXT"
+        ],
+        [
+          8192,
+          12576,
+          "font stage before HGR"
+        ],
+        [
+          24576,
+          29245,
+          "MI.HELLO"
+        ],
+        [
+          38144,
+          38432,
+          "last 36 glyphs"
+        ],
+        [
+          38656,
+          41248,
+          "BIOS"
+        ],
+        [
+          41248,
+          42360,
+          "runtime and scratch"
+        ],
+        [
+          42360,
+          42995,
+          "redirect index and data"
+        ],
+        [
+          43776,
+          45824,
+          "HTXT"
+        ],
+        [
+          45824,
+          46848,
+          "128 glyphs"
+        ],
+        [
+          46848,
+          47872,
+          "MI.SYSTEM"
+        ],
+        [
+          47872,
+          48896,
+          "MLI OPEN"
+        ],
+        [
+          48896,
+          49152,
+          "ProDOS"
+        ]
+      ],
+      "gaps": [
+        [
+          2048,
+          8192
+        ],
+        [
+          12576,
+          24576
+        ],
+        [
+          29245,
+          38144
+        ],
+        [
+          38432,
+          38656
+        ],
+        [
+          42995,
+          43776
+        ]
+      ],
+      "largest_gap": 12000
+    },
+    "intro": {
+      "owners": [
+        [
+          0,
+          256,
+          "native ZP including borrowed FE/FF"
+        ],
+        [
+          256,
+          407,
+          "launcher"
+        ],
+        [
+          407,
+          512,
+          "stack"
+        ],
+        [
+          512,
+          2048,
+          "system, paths and TEXT"
+        ],
+        [
+          4096,
+          8192,
+          "UL and II"
+        ],
+        [
+          8192,
+          16384,
+          "HGR1"
+        ],
+        [
+          16384,
+          24576,
+          "HGR2"
+        ],
+        [
+          24576,
+          29245,
+          "MI.HELLO"
+        ],
+        [
+          32768,
+          36924,
+          "FL and WII"
+        ],
+        [
+          36924,
+          38144,
+          "tables"
+        ],
+        [
+          38144,
+          38432,
+          "last 36 glyphs"
+        ],
+        [
+          38656,
+          41248,
+          "BIOS"
+        ],
+        [
+          41248,
+          42360,
+          "runtime and scratch"
+        ],
+        [
+          42360,
+          42995,
+          "redirect index and data"
+        ],
+        [
+          43776,
+          45824,
+          "HTXT"
+        ],
+        [
+          45824,
+          46848,
+          "128 glyphs"
+        ],
+        [
+          46848,
+          47872,
+          "MI.SYSTEM"
+        ],
+        [
+          47872,
+          48896,
+          "MLI OPEN"
+        ],
+        [
+          48896,
+          49152,
+          "ProDOS"
+        ]
+      ],
+      "gaps": [
+        [
+          2048,
+          4096
+        ],
+        [
+          29245,
+          32768
+        ],
+        [
+          38432,
+          38656
+        ],
+        [
+          42995,
+          43776
+        ]
+      ],
+      "largest_gap": 3523
+    },
+    "create": {
+      "owners": [
+        [
+          0,
+          256,
+          "native ZP including borrowed FE/FF"
+        ],
+        [
+          256,
+          407,
+          "launcher"
+        ],
+        [
+          407,
+          512,
+          "stack"
+        ],
+        [
+          512,
+          2048,
+          "system, paths and TEXT"
+        ],
+        [
+          8192,
+          16384,
+          "HGR1"
+        ],
+        [
+          19968,
+          20224,
+          "PLAYER"
+        ],
+        [
+          24576,
+          26173,
+          "CREATE"
+        ],
+        [
+          38144,
+          38432,
+          "last 36 glyphs"
+        ],
+        [
+          38656,
+          41248,
+          "BIOS"
+        ],
+        [
+          41248,
+          42360,
+          "runtime and scratch"
+        ],
+        [
+          42360,
+          42995,
+          "redirect index and data"
+        ],
+        [
+          43776,
+          45824,
+          "HTXT"
+        ],
+        [
+          45824,
+          46848,
+          "128 glyphs"
+        ],
+        [
+          46848,
+          47872,
+          "MI.SYSTEM"
+        ],
+        [
+          47872,
+          48896,
+          "MLI OPEN"
+        ],
+        [
+          48896,
+          49152,
+          "ProDOS"
+        ]
+      ],
+      "gaps": [
+        [
+          2048,
+          8192
+        ],
+        [
+          16384,
+          19968
+        ],
+        [
+          20224,
+          24576
+        ],
+        [
+          26173,
+          38144
+        ],
+        [
+          38432,
+          38656
+        ],
+        [
+          42995,
+          43776
+        ]
+      ],
+      "largest_gap": 11971
+    },
+    "play": {
+      "owners": [
+        [
+          0,
+          256,
+          "native ZP including borrowed FE/FF"
+        ],
+        [
+          256,
+          407,
+          "launcher"
+        ],
+        [
+          407,
+          512,
+          "stack"
+        ],
+        [
+          512,
+          2048,
+          "system, paths and TEXT"
+        ],
+        [
+          2048,
+          4096,
+          "SHAPES or MONSTERS"
+        ],
+        [
+          4096,
+          8192,
+          "AP"
+        ],
+        [
+          8192,
+          16384,
+          "HGR1"
+        ],
+        [
+          16384,
+          19171,
+          "STD"
+        ],
+        [
+          19200,
+          20480,
+          "views, ON, PLAYER, TLK"
+        ],
+        [
+          20480,
+          34441,
+          "game"
+        ],
+        [
+          34560,
+          35072,
+          "KO area"
+        ],
+        [
+          35072,
+          36885,
+          "DNGDRAW"
+        ],
+        [
+          36924,
+          38144,
+          "remaining tables"
+        ],
+        [
+          38144,
+          38432,
+          "last 36 glyphs"
+        ],
+        [
+          38656,
+          41248,
+          "BIOS"
+        ],
+        [
+          41248,
+          42360,
+          "runtime and scratch"
+        ],
+        [
+          42360,
+          42995,
+          "redirect index and data"
+        ],
+        [
+          43264,
+          43683,
+          "UPDATE"
+        ],
+        [
+          43776,
+          45824,
+          "HTXT"
+        ],
+        [
+          45824,
+          46848,
+          "128 glyphs"
+        ],
+        [
+          46848,
+          47872,
+          "MI.SYSTEM"
+        ],
+        [
+          47872,
+          48896,
+          "MLI OPEN"
+        ],
+        [
+          48896,
+          49152,
+          "ProDOS"
+        ]
+      ],
+      "gaps": [
+        [
+          19171,
+          19200
+        ],
+        [
+          34441,
+          34560
+        ],
+        [
+          36885,
+          36924
+        ],
+        [
+          38432,
+          38656
+        ],
+        [
+          42995,
+          43264
+        ],
+        [
+          43683,
+          43776
+        ]
+      ],
+      "largest_gap": 269
+    },
+    "dungeon": {
+      "owners": [
+        [
+          0,
+          256,
+          "native ZP including borrowed FE/FF"
+        ],
+        [
+          256,
+          407,
+          "launcher"
+        ],
+        [
+          407,
+          512,
+          "stack"
+        ],
+        [
+          512,
+          2048,
+          "system, paths and TEXT"
+        ],
+        [
+          2048,
+          4096,
+          "SHAPES or MONSTERS"
+        ],
+        [
+          4096,
+          8192,
+          "AP"
+        ],
+        [
+          8192,
+          16384,
+          "HGR1"
+        ],
+        [
+          16384,
+          19171,
+          "STD"
+        ],
+        [
+          19200,
+          20480,
+          "views, ON, PLAYER, TLK"
+        ],
+        [
+          20480,
+          34441,
+          "game"
+        ],
+        [
+          34560,
+          35072,
+          "KO area"
+        ],
+        [
+          35072,
+          36885,
+          "DNGDRAW"
+        ],
+        [
+          36924,
+          38144,
+          "remaining tables"
+        ],
+        [
+          38144,
+          38432,
+          "last 36 glyphs"
+        ],
+        [
+          38656,
+          41248,
+          "BIOS"
+        ],
+        [
+          41248,
+          42360,
+          "runtime and scratch"
+        ],
+        [
+          42360,
+          42995,
+          "redirect index and data"
+        ],
+        [
+          43264,
+          43683,
+          "UPDATE"
+        ],
+        [
+          43776,
+          45824,
+          "HTXT"
+        ],
+        [
+          45824,
+          46848,
+          "128 glyphs"
+        ],
+        [
+          46848,
+          47872,
+          "MI.SYSTEM"
+        ],
+        [
+          47872,
+          48896,
+          "MLI OPEN"
+        ],
+        [
+          48896,
+          49152,
+          "ProDOS"
+        ]
+      ],
+      "gaps": [
+        [
+          19171,
+          19200
+        ],
+        [
+          34441,
+          34560
+        ],
+        [
+          36885,
+          36924
+        ],
+        [
+          38432,
+          38656
+        ],
+        [
+          42995,
+          43264
+        ],
+        [
+          43683,
+          43776
+        ]
+      ],
+      "largest_gap": 269
+    },
+    "flight": {
+      "owners": [
+        [
+          0,
+          256,
+          "native ZP including borrowed FE/FF"
+        ],
+        [
+          256,
+          407,
+          "launcher"
+        ],
+        [
+          407,
+          512,
+          "stack"
+        ],
+        [
+          512,
+          2048,
+          "system, paths and TEXT"
+        ],
+        [
+          2048,
+          4096,
+          "SHAPES or MONSTERS"
+        ],
+        [
+          4096,
+          8192,
+          "AP"
+        ],
+        [
+          8192,
+          16384,
+          "HGR1"
+        ],
+        [
+          16384,
+          19171,
+          "STD"
+        ],
+        [
+          19200,
+          20480,
+          "views, ON, PLAYER, TLK"
+        ],
+        [
+          20480,
+          34441,
+          "game"
+        ],
+        [
+          34560,
+          35072,
+          "KO area"
+        ],
+        [
+          35072,
+          36971,
+          "STARS"
+        ],
+        [
+          36971,
+          38144,
+          "remaining tables"
+        ],
+        [
+          38144,
+          38432,
+          "last 36 glyphs"
+        ],
+        [
+          38656,
+          41248,
+          "BIOS"
+        ],
+        [
+          41248,
+          42360,
+          "runtime and scratch"
+        ],
+        [
+          42360,
+          42995,
+          "redirect index and data"
+        ],
+        [
+          43264,
+          43683,
+          "UPDATE"
+        ],
+        [
+          43776,
+          45824,
+          "HTXT"
+        ],
+        [
+          45824,
+          46848,
+          "128 glyphs"
+        ],
+        [
+          46848,
+          47872,
+          "MI.SYSTEM"
+        ],
+        [
+          47872,
+          48896,
+          "MLI OPEN"
+        ],
+        [
+          48896,
+          49152,
+          "ProDOS"
+        ]
+      ],
+      "gaps": [
+        [
+          19171,
+          19200
+        ],
+        [
+          34441,
+          34560
+        ],
+        [
+          38432,
+          38656
+        ],
+        [
+          42995,
+          43264
+        ],
+        [
+          43683,
+          43776
+        ]
+      ],
+      "largest_gap": 269
+    },
+    "ending": {
+      "owners": [
+        [
+          0,
+          256,
+          "native ZP including borrowed FE/FF"
+        ],
+        [
+          256,
+          407,
+          "launcher"
+        ],
+        [
+          407,
+          512,
+          "stack"
+        ],
+        [
+          512,
+          2048,
+          "system, paths and TEXT"
+        ],
+        [
+          2048,
+          4096,
+          "SHAPES or MONSTERS"
+        ],
+        [
+          4096,
+          8192,
+          "AP"
+        ],
+        [
+          8192,
+          16384,
+          "HGR1"
+        ],
+        [
+          16384,
+          19171,
+          "STD"
+        ],
+        [
+          19200,
+          20480,
+          "views, ON, PLAYER, TLK"
+        ],
+        [
+          20480,
+          34441,
+          "game"
+        ],
+        [
+          34560,
+          35072,
+          "KO area"
+        ],
+        [
+          35072,
+          35388,
+          "END"
+        ],
+        [
+          36924,
+          38144,
+          "remaining tables"
+        ],
+        [
+          38144,
+          38432,
+          "last 36 glyphs"
+        ],
+        [
+          38656,
+          41248,
+          "BIOS"
+        ],
+        [
+          41248,
+          42360,
+          "runtime and scratch"
+        ],
+        [
+          42360,
+          42995,
+          "redirect index and data"
+        ],
+        [
+          43264,
+          43683,
+          "UPDATE"
+        ],
+        [
+          43776,
+          45824,
+          "HTXT"
+        ],
+        [
+          45824,
+          46848,
+          "128 glyphs"
+        ],
+        [
+          46848,
+          47872,
+          "MI.SYSTEM"
+        ],
+        [
+          47872,
+          48896,
+          "MLI OPEN"
+        ],
+        [
+          48896,
+          49152,
+          "ProDOS"
+        ]
+      ],
+      "gaps": [
+        [
+          19171,
+          19200
+        ],
+        [
+          34441,
+          34560
+        ],
+        [
+          35388,
+          36924
+        ],
+        [
+          38432,
+          38656
+        ],
+        [
+          42995,
+          43264
+        ],
+        [
+          43683,
+          43776
+        ]
+      ],
+      "largest_gap": 1536
+    }
+  },
+  "banks": {
+    "aux": "all 65536 reserved including both LC windows, no /RAM changes",
+    "lc1": {
+      "owners": [
+        [
+          53248,
+          57344,
+          "ProDOS"
+        ]
+      ],
+      "gaps": [],
+      "largest_gap": 0
+    },
+    "lc2": {
+      "owners": [
+        [
+          53248,
+          54272,
+          "reserved including QUIT"
+        ],
+        [
+          54272,
+          57344,
+          "384 glyphs after install"
+        ]
+      ],
+      "gaps": [],
+      "largest_gap": 0
+    },
+    "shared": {
+      "owners": [
+        [
+          57344,
+          65536,
+          "ProDOS"
+        ]
+      ],
+      "gaps": [],
+      "largest_gap": 0
+    }
+  },
+  "font": 4384,
+  "staging": 4384,
+  "alignment": "page-aligned 512-byte sign file, no runtime padding",
+  "runtime": 1747,
+  "runtime_margin": 269,
+  "scratch": 24,
+  "code": 1088,
+  "redirect_index": 88,
+  "overflow": 547,
+  "stack_reserved": 105,
+  "disk": {
+    "used": 776,
+    "free": 824,
+    "extra": 32,
+    "root_slots": 24
+  },
+  "fixed_pools": {
+    "inline/MI.HELLO": {
+      "capacity": 769,
+      "records": 583,
+      "selectors": 27,
+      "padding": 159
+    },
+    "inline/CREATE": {
+      "capacity": 640,
+      "records": 532,
+      "selectors": 18,
+      "padding": 90
+    },
+    "inline/STD.SUBS.OBJ": {
+      "capacity": 39,
+      "records": 6,
+      "selectors": 10,
+      "padding": 23
+    },
+    "item": {
+      "capacity": 551,
+      "records": 281,
+      "selectors": 114,
+      "padding": 156
+    },
+    "inline/BIOS.SUBS": {
+      "capacity": 236,
+      "records": 101,
+      "selectors": 19,
+      "padding": 116
+    },
+    "inline/ULTIMA.II.OBJ": {
+      "capacity": 3979,
+      "records": 2581,
+      "selectors": 259,
+      "padding": 1139
+    },
+    "pub": {
+      "capacity": 222,
+      "records": 176,
+      "selectors": 20,
+      "padding": 26
+    },
+    "clue": {
+      "capacity": 449,
+      "records": 250,
+      "selectors": 20,
+      "padding": 179
+    },
+    "inline/PLY/STARS.OBJ": {
+      "capacity": 414,
+      "records": 249,
+      "selectors": 41,
+      "padding": 124
+    },
+    "inline/PLY/END": {
+      "capacity": 189,
+      "records": 104,
+      "selectors": 5,
+      "padding": 80
+    },
+    "PLY/KO.03": {
+      "capacity": 512,
+      "records": 240,
+      "selectors": 4,
+      "padding": 268
+    },
+    "PLY/KO.11": {
+      "capacity": 512,
+      "records": 114,
+      "selectors": 4,
+      "padding": 394
+    },
+    "PLY/KO.21": {
+      "capacity": 512,
+      "records": 136,
+      "selectors": 4,
+      "padding": 372
+    },
+    "PLY/KO.22": {
+      "capacity": 512,
+      "records": 120,
+      "selectors": 4,
+      "padding": 388
+    },
+    "PLY/KO.23": {
+      "capacity": 512,
+      "records": 113,
+      "selectors": 4,
+      "padding": 395
+    },
+    "PLY/KO.31": {
+      "capacity": 512,
+      "records": 371,
+      "selectors": 4,
+      "padding": 137
+    },
+    "PLY/KO.32": {
+      "capacity": 512,
+      "records": 390,
+      "selectors": 4,
+      "padding": 118
+    },
+    "PLY/KO.33": {
+      "capacity": 512,
+      "records": 113,
+      "selectors": 4,
+      "padding": 395
+    },
+    "PLY/KO.41": {
+      "capacity": 512,
+      "records": 396,
+      "selectors": 4,
+      "padding": 112
+    },
+    "PLY/TLK.03": {
+      "capacity": 256,
+      "records": 165,
+      "selectors": 8,
+      "padding": 83
+    },
+    "PLY/TLK.11": {
+      "capacity": 256,
+      "records": 143,
+      "selectors": 8,
+      "padding": 105
+    },
+    "PLY/TLK.21": {
+      "capacity": 256,
+      "records": 151,
+      "selectors": 8,
+      "padding": 97
+    },
+    "PLY/TLK.22": {
+      "capacity": 256,
+      "records": 147,
+      "selectors": 8,
+      "padding": 101
+    },
+    "PLY/TLK.23": {
+      "capacity": 256,
+      "records": 175,
+      "selectors": 8,
+      "padding": 73
+    },
+    "PLY/TLK.31": {
+      "capacity": 256,
+      "records": 150,
+      "selectors": 8,
+      "padding": 98
+    },
+    "PLY/TLK.32": {
+      "capacity": 256,
+      "records": 128,
+      "selectors": 8,
+      "padding": 120
+    },
+    "PLY/TLK.33": {
+      "capacity": 256,
+      "records": 157,
+      "selectors": 8,
+      "padding": 91
+    },
+    "PLY/TLK.41": {
+      "capacity": 256,
+      "records": 145,
+      "selectors": 8,
+      "padding": 103
+    },
+    "SPACE/KO.32": {
+      "capacity": 512,
+      "records": 103,
+      "selectors": 4,
+      "padding": 405
+    },
+    "SPACE/KO.41": {
+      "capacity": 512,
+      "records": 107,
+      "selectors": 4,
+      "padding": 401
+    },
+    "SPACE/KO.61": {
+      "capacity": 512,
+      "records": 366,
+      "selectors": 4,
+      "padding": 142
+    },
+    "SPACE/KO.71": {
+      "capacity": 512,
+      "records": 404,
+      "selectors": 4,
+      "padding": 104
+    },
+    "SPACE/KO.81": {
+      "capacity": 512,
+      "records": 126,
+      "selectors": 4,
+      "padding": 382
+    },
+    "SPACE/KO.82": {
+      "capacity": 512,
+      "records": 133,
+      "selectors": 4,
+      "padding": 375
+    },
+    "SPACE/KO.92": {
+      "capacity": 512,
+      "records": 234,
+      "selectors": 4,
+      "padding": 274
+    },
+    "SPACE/KO.93": {
+      "capacity": 512,
+      "records": 187,
+      "selectors": 4,
+      "padding": 321
+    },
+    "SPACE/TLK.32": {
+      "capacity": 256,
+      "records": 141,
+      "selectors": 8,
+      "padding": 107
+    },
+    "SPACE/TLK.41": {
+      "capacity": 256,
+      "records": 116,
+      "selectors": 8,
+      "padding": 132
+    },
+    "SPACE/TLK.61": {
+      "capacity": 256,
+      "records": 118,
+      "selectors": 8,
+      "padding": 130
+    },
+    "SPACE/TLK.71": {
+      "capacity": 256,
+      "records": 118,
+      "selectors": 8,
+      "padding": 130
+    },
+    "SPACE/TLK.81": {
+      "capacity": 256,
+      "records": 114,
+      "selectors": 8,
+      "padding": 134
+    },
+    "SPACE/TLK.82": {
+      "capacity": 256,
+      "records": 135,
+      "selectors": 8,
+      "padding": 113
+    },
+    "SPACE/TLK.92": {
+      "capacity": 256,
+      "records": 124,
+      "selectors": 8,
+      "padding": 124
+    },
+    "SPACE/TLK.93": {
+      "capacity": 256,
+      "records": 149,
+      "selectors": 8,
+      "padding": 99
+    }
+  },
+  "cpu": {
+    "messages": 478,
+    "signs": 184,
+    "glyphs": 548,
+    "low": 237,
+    "lcReads": 172312
+  }
+}

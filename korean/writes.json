@@ -1,0 +1,3417 @@
+{
+ "owners": {
+  "units": "Half-open hexadecimal pages in Apple2TS backing memory. Main 00-100 (C0-D0 LC2, D0-E0 LC1), ROM/cards 100-17F, aux 17F-27F subtract 17F. Each phase begins at MLI OPEN, name is requested file. minSP is minimum sampled S, including OS. calls are previous phase, command, params, buffer, decimal count or OPEN residue, name.",
+  "limits": "CPU memGet/memSet and mapped block helpers. Raw fetches, video and host fixture writes are not guaranteed to hit these functions. Reserve entire load extents regardless of hits. No gaps approved.",
+  "main": {
+   "00-04": "ZP, stack including $0100-0196 launcher, paths, system vectors",
+   "04-08": "TEXT pages and firmware workspace",
+   "08-10": "Boot, then SHAPES or MONSTERS.",
+   "10-20": "UL/II then AP map",
+   "20-60": "Boot PRODOS $2000-5C7C and MI.SYSTEM $2000-268B then HGR 1+2",
+   "40-4B": "play STD.SUBS.OBJ replacing HGR2",
+   "4B-50": "view caches, ON, PLAYER, TLK in play",
+   "50-87": "ULTIMA.II.OBJ through $8688 replacing intro and CREATE at $6000",
+   "80-91": "intro FL/WII, then $8900 overlays DNGDRAW, STARS or END",
+   "90-95": "intro tables from $903C, partial STARS overlap later",
+   "97-A2": "BIOS.SUBS through $A11F",
+   "A9-AB": "UPDATE.OBJ",
+   "AB-B3": "HTXT",
+   "B7-BB": "MI.SYSTEM resident API",
+   "BB-BF": "MLI OPEN buffer",
+   "BF-C0": "ProDOS global page and MLI",
+   "C0-100": "LC/ProDOS and ROM mapping. BIOS reads C081 twice (ROM reads, LC write enable), not a reservation."
+  },
+  "aux": "Reserve all pages pending /RAM ownership proof. MI.SYSTEM after BF98 test writes FF to aux $0100/0101 between C009 and C008. ALTZP also changes LC selection. This does not free auxiliary memory."
+ },
+ "routes": {
+  "play": [
+   "21",
+   "2:1b",
+   "12:43",
+   "0.2:31",
+   "0.2:35",
+   "0.2:d",
+   "0.2:31",
+   "0.2:35",
+   "0.2:d",
+   "0.2:31",
+   "0.2:35",
+   "0.2:d",
+   "0.2:31",
+   "0.2:35",
+   "0.2:d",
+   "0.2:31",
+   "0.2:35",
+   "0.2:d",
+   "0.2:31",
+   "0.2:35",
+   "0.2:d",
+   "0.2:4d",
+   "0.2:31",
+   "0.2:31",
+   "0.2:49",
+   "0.2:4f",
+   "0.2:4c",
+   "0.2:4f",
+   "0.2:d",
+   "5:59",
+   "14:1b",
+   "3:1b",
+   "26:50",
+   "1:2f",
+   "18:51"
+  ],
+  "village": [
+   "21",
+   "3:1b",
+   "23:50",
+   "2:village",
+   "30:45",
+   "0.5:npc",
+   "1:0d"
+  ],
+  "dungeon": [
+   "21",
+   "3:1b",
+   "23:50",
+   "2:dungeon",
+   "30:45",
+   "2:torch"
+  ],
+  "galaxy": [
+   "21",
+   "3:1b",
+   "23:50",
+   "28:launch",
+   "2:48",
+   "1:35",
+   "1:34",
+   "15:35",
+   "5:4c",
+   "19"
+  ],
+  "victory": [
+   "21",
+   "3:1b",
+   "23:50",
+   "39:end"
+  ],
+  "used-save": [
+   "21",
+   "2:1b",
+   "12:43",
+   "6:1b",
+   "8"
+  ],
+  "stats": [
+   "21",
+   "3:1b",
+   "23:50",
+   "4:5a",
+   "4:0d",
+   "4:0d"
+  ],
+  "empty-player": [
+   "21",
+   "3:1b",
+   "10:50",
+   "5:1b"
+  ],
+  "boot-error": [
+   "3"
+  ],
+  "demo": [
+   "21",
+   "3:1b",
+   "95:44"
+  ]
+ },
+ "traces": {
+  "play": {
+   "phases": [
+    {
+     "name": "boot",
+     "read": "0-b c-d e-f 10-11 12-13 1e-5c bf-c0 d0-d1 d7-da dc-e4 e5-ea eb-ec f1-f3 f7-f8 fc-ff 101-104 10a-10b 10c-10d 10e-110 138-139 13a-147 183-184 187-188 18b-18c",
+     "write": "0-14 1e-60 bf-c4 d0-100 180-184 187-188 18b-18c 27e-27f",
+     "switches": {
+      "Rc082": 5,
+      "Rc056": 2,
+      "Rc054": 2,
+      "Rc051": 2,
+      "Wc007": 10,
+      "Wc006": 10,
+      "Wc00b": 2,
+      "Wc001": 2,
+      "Wc055": 2,
+      "Wc054": 2,
+      "Wc000": 3,
+      "Wc00a": 4,
+      "Wc00c": 1,
+      "Rc08b": 22,
+      "Wc005": 2,
+      "Wc003": 1,
+      "Wc004": 2,
+      "Wc002": 3,
+      "Rc083": 2,
+      "Wc009": 2,
+      "Wc008": 2,
+      "Rc081": 1
+     },
+     "minSP": 238
+    },
+    {
+     "name": "MI.SYSTEM",
+     "read": "0-3 4-5 9-b 14-18 20-27 38-39 b7-bb bf-c0 d0-d1 d7-da dc-dd de-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 101-103 10a-10b 10c-10d 10e-10f 110-111 120-121 13b-13f 146-147",
+     "write": "0-8 9-b 14-18 20-27 b7-bb bf-c0 d7-da dc-de fe-ff 180-181",
+     "switches": {
+      "Rc08b": 12,
+      "Rc082": 1,
+      "Wc007": 6,
+      "Wc006": 6,
+      "Rc051": 1,
+      "Wc009": 1,
+      "Wc008": 1,
+      "Wc082": 2
+     },
+     "minSP": 236
+    },
+    {
+     "name": "MI.HELLO",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 60-73 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "HTXT",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 ab-b3 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "BIOS.SUBS",
+     "read": "0-2 20-40 60-61 67-68 97-9c b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 13b-13c 13e-13f 146-147",
+     "write": "0-2 20-40 97-a2 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc081": 2,
+      "Rc052": 1,
+      "Rc054": 1,
+      "Rc057": 1,
+      "Rc050": 1
+     },
+     "minSP": 232
+    },
+    {
+     "name": "TABLES.903C.OBJ",
+     "read": "0-2 60-61 97-98 9b-9c b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 90-95 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "UL",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 10-1b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "II",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 1a-20 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "FL",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 80-8c b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "WII",
+     "read": "0-5 6-7 b-d 10-1b 1c-1d 20-64 67-73 75-76 88-89 92-94 97-9c a2-a3 b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 119-11a 120-121 146-147",
+     "write": "0-2 20-60 68-69 72-73 8c-8f 98-9b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc055": 55,
+      "Rc054": 55,
+      "Rc057": 1,
+      "Rc052": 1,
+      "Rc050": 1
+     },
+     "minSP": 232
+    },
+    {
+     "name": "CREATE",
+     "read": "0-2 20-40 60-61 97-9b b0-b1 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 60-67 99-9b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 12,
+      "Wc082": 6
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PLAYER",
+     "read": "0-5 6-7 b-d 12-13 1c-1d 20-40 42-43 45-46 4e-4f 60-67 6e-6f 71-72 75-76 88-89 97-9c a2-a3 b0-b3 b7-bc bf-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 119-11a 120-121 146-147",
+     "write": "0-2 20-40 4e-4f 98-9c b7-b8 b9-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 228
+    },
+    {
+     "name": "PLAYER",
+     "read": "0-5 6-7 b-d 12-13 1c-1d 20-40 42-43 45-46 4e-4f 60-63 65-67 6e-6f 71-72 75-76 88-89 97-9c a2-a3 b0-b3 b7-bd bf-c0 d7-da dc-df e0-e3 e4-e9 eb-f8 fa-ff 110-111 119-11a 120-121 146-147",
+     "write": "0-2 20-40 98-9b b7-b8 b9-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 14,
+      "Wc082": 7
+     },
+     "minSP": 228
+    },
+    {
+     "name": "MI.HELLO",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 60-73 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 228
+    },
+    {
+     "name": "HTXT",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 ab-b3 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "BIOS.SUBS",
+     "read": "0-2 20-40 60-61 67-68 97-9c b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 13b-13c 13e-13f 146-147",
+     "write": "0-2 20-40 97-a2 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc081": 2,
+      "Rc052": 1,
+      "Rc054": 1,
+      "Rc057": 1,
+      "Rc050": 1
+     },
+     "minSP": 232
+    },
+    {
+     "name": "TABLES.903C.OBJ",
+     "read": "0-2 60-61 97-98 9b-9c b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 90-95 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "UL",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 10-1b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "II",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 1a-20 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "FL",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 80-8c b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "WII",
+     "read": "0-5 6-7 b-d 10-1b 1c-1d 20-40 42-43 45-46 60-64 67-69 6e-6f 71-73 75-76 88-89 97-9c a2-a3 b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 119-11a 120-121 146-147",
+     "write": "0-2 20-60 68-69 72-73 8c-8f 98-9b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc055": 2,
+      "Rc054": 2
+     },
+     "minSP": 232
+    },
+    {
+     "name": "STD.SUBS.OBJ",
+     "read": "0-2 63-64 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 40-4b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "DNGDRAW.OBJ",
+     "read": "0-2 63-64 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 89-91 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "UPDATE.OBJ",
+     "read": "0-2 63-64 b7-bd bf-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 a9-ab b7-b8 b9-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "SHAPES",
+     "read": "0-2 63-64 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 8-10 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "ULTIMA.II.OBJ",
+     "read": "0-2 20-41 45-46 50-51 97-9d b0-b1 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 50-87 99-9b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 12,
+      "Wc082": 6
+     },
+     "minSP": 230
+    },
+    {
+     "name": "PLAYER",
+     "read": "0-2 4e-4f 50-51 67-68 97-9a 9c-9d ab-ac b7-bc bf-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 4e-4f 67-68 99-9a b7-b8 b9-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 228
+    },
+    {
+     "name": "M/AP.20",
+     "read": "0-2 67-68 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 10-20 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 226
+    },
+    {
+     "name": "M/ON.20",
+     "read": "0-5 6-7 8-10 12-17 1c-1d 22-24 25-28 2a-2c 2e-30 32-34 36-38 3a-3c 3e-41 42-46 47-49 4b-4f 50-56 60-63 67-6d 6e-6f 71-72 75-76 7f-80 88-89 97-9c a0-a3 a9-ab b0-b3 b7-bc bf-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 119-11a 120-121 146-147",
+     "write": "0-2 8-10 20-40 4b-4f 52-53 67-68 98-9b aa-ab b7-b8 b9-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc057": 1,
+      "Rc050": 1
+     },
+     "minSP": 226
+    },
+    {
+     "name": "M/AP.20",
+     "read": "0-2 10-20 67-68 b7-c0 d7-da dc-df e0-e3 e4-e9 eb-f8 fa-ff 110-111 120-121 146-147",
+     "write": "0-2 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 12,
+      "Wc082": 6
+     },
+     "minSP": 226
+    },
+    {
+     "name": "M/ON.20",
+     "read": "0-2 4d-4e 67-68 b7-bd bf-c0 d7-da dc-df e0-e3 e4-e9 eb-f8 fa-ff 110-111 120-121 146-147",
+     "write": "0-2 b7-b8 b9-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 12,
+      "Wc082": 6
+     },
+     "minSP": 226
+    },
+    {
+     "name": "PLAYER",
+     "read": "0-2 8-10 14-17 22-24 26-28 2a-2c 2e-30 32-34 36-38 3a-3c 3e-41 43-46 47-49 4b-4f 50-55 66-6a 6c-6d 7f-80 97-9b a9-ab b0-b3 b7-bd bf-c0 d7-da dc-df e0-e3 e4-e9 eb-f8 fa-ff 110-111 120-121 146-147",
+     "write": "0-2 8-10 15-16 20-40 4b-4f 98-9a aa-ab b7-b8 ba-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 226
+    }
+   ],
+   "calls": [
+    "boot 80 2268 c00 2 ",
+    "boot 80 2268 e00 3 ",
+    "boot 80 2268 1000 4 ",
+    "boot 80 2268 1200 5 ",
+    "boot c8 9f7 2 276 MI.SYSTEM",
+    "MI.SYSTEM ca a02 2000 1676 ",
+    "MI.SYSTEM c8 bae6 ba 187 MI.HELLO",
+    "MI.HELLO ca baf0 6000 4669 ",
+    "MI.HELLO c8 bae6 ba 443 HTXT",
+    "HTXT ca baf0 ab00 2048 ",
+    "HTXT c8 bae6 ba 443 BIOS.SUBS",
+    "BIOS.SUBS ca baf0 9700 2592 ",
+    "BIOS.SUBS c8 bae6 ba 443 TABLES.903C.OBJ",
+    "TABLES.903C.OBJ ca baf0 903c 1220 ",
+    "TABLES.903C.OBJ c8 bae6 ba 443 UL",
+    "UL ca baf0 1000 2617 ",
+    "UL c8 bae6 ba 443 II",
+    "II ca baf0 1a40 1419 ",
+    "II c8 bae6 ba 443 FL",
+    "FL ca baf0 8000 2981 ",
+    "FL c8 bae6 ba 443 WII",
+    "WII ca baf0 8c00 734 ",
+    "WII c8 bae6 ba 443 CREATE",
+    "CREATE ca baf0 6000 1597 ",
+    "CREATE c8 bae6 ba 443 PLAYER",
+    "PLAYER ca baf0 4e00 256 ",
+    "PLAYER c8 bae6 ba 443 PLAYER",
+    "PLAYER cb baf0 4e00 256 ",
+    "PLAYER c8 bae6 ba 443 MI.HELLO",
+    "MI.HELLO ca baf0 6000 4669 ",
+    "MI.HELLO c8 bae6 ba 443 HTXT",
+    "HTXT ca baf0 ab00 2048 ",
+    "HTXT c8 bae6 ba 443 BIOS.SUBS",
+    "BIOS.SUBS ca baf0 9700 2592 ",
+    "BIOS.SUBS c8 bae6 ba 443 TABLES.903C.OBJ",
+    "TABLES.903C.OBJ ca baf0 903c 1220 ",
+    "TABLES.903C.OBJ c8 bae6 ba 443 UL",
+    "UL ca baf0 1000 2617 ",
+    "UL c8 bae6 ba 443 II",
+    "II ca baf0 1a40 1419 ",
+    "II c8 bae6 ba 443 FL",
+    "FL ca baf0 8000 2981 ",
+    "FL c8 bae6 ba 443 WII",
+    "WII ca baf0 8c00 734 ",
+    "WII c8 bae6 ba 443 STD.SUBS.OBJ",
+    "STD.SUBS.OBJ ca baf0 4000 2787 ",
+    "STD.SUBS.OBJ c8 bae6 ba 443 DNGDRAW.OBJ",
+    "DNGDRAW.OBJ ca baf0 8900 1813 ",
+    "DNGDRAW.OBJ c8 bae6 ba 443 UPDATE.OBJ",
+    "UPDATE.OBJ ca baf0 a900 419 ",
+    "UPDATE.OBJ c8 bae6 ba 443 SHAPES",
+    "SHAPES ca baf0 800 2048 ",
+    "SHAPES c8 bae6 ba 443 ULTIMA.II.OBJ",
+    "ULTIMA.II.OBJ ca baf0 5000 13961 ",
+    "ULTIMA.II.OBJ c8 bae6 ba 443 PLAYER",
+    "PLAYER ca baf0 4e00 256 ",
+    "PLAYER c8 bae6 ba 443 M/AP.20",
+    "M/AP.20 ca baf0 1000 4096 ",
+    "M/AP.20 c8 bae6 ba 443 M/ON.20",
+    "M/ON.20 ca baf0 4d00 256 ",
+    "M/ON.20 c8 bae6 ba 443 M/AP.20",
+    "M/AP.20 cb baf0 1000 4096 ",
+    "M/AP.20 c8 bae6 ba 443 M/ON.20",
+    "M/ON.20 cb baf0 4d00 256 ",
+    "M/ON.20 c8 bae6 ba 443 PLAYER",
+    "PLAYER cb baf0 4e00 256 "
+   ],
+   "prodos": {
+    "machine": "b2",
+    "deviceList": "04e060f171bf",
+    "slot3Drive2": "ff00",
+    "auxLauncher": "ffff"
+   }
+  },
+  "village": {
+   "phases": [
+    {
+     "name": "boot",
+     "read": "0-b c-d e-f 10-11 12-13 1e-5c bf-c0 d0-d1 d7-da dc-e4 e5-ea eb-ec f1-f3 f7-f8 fc-ff 101-104 10a-10b 10c-10d 10e-110 138-139 13a-147 183-184 187-188 18b-18c",
+     "write": "0-14 1e-60 bf-c4 d0-100 180-184 187-188 18b-18c 27e-27f",
+     "switches": {
+      "Rc082": 5,
+      "Rc056": 2,
+      "Rc054": 2,
+      "Rc051": 2,
+      "Wc007": 10,
+      "Wc006": 10,
+      "Wc00b": 2,
+      "Wc001": 2,
+      "Wc055": 2,
+      "Wc054": 2,
+      "Wc000": 3,
+      "Wc00a": 4,
+      "Wc00c": 1,
+      "Rc08b": 22,
+      "Wc005": 2,
+      "Wc003": 1,
+      "Wc004": 2,
+      "Wc002": 3,
+      "Rc083": 2,
+      "Wc009": 2,
+      "Wc008": 2,
+      "Rc081": 1
+     },
+     "minSP": 238
+    },
+    {
+     "name": "MI.SYSTEM",
+     "read": "0-3 4-5 9-b 14-18 20-27 38-39 b7-bb bf-c0 d0-d1 d7-da dc-dd de-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 101-103 10a-10b 10c-10d 10e-10f 110-111 120-121 13b-13f 146-147",
+     "write": "0-8 9-b 14-18 20-27 b7-bb bf-c0 d7-da dc-de fe-ff 180-181",
+     "switches": {
+      "Rc08b": 12,
+      "Rc082": 1,
+      "Wc007": 6,
+      "Wc006": 6,
+      "Rc051": 1,
+      "Wc009": 1,
+      "Wc008": 1,
+      "Wc082": 2
+     },
+     "minSP": 236
+    },
+    {
+     "name": "MI.HELLO",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 60-73 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "HTXT",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 ab-b3 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "BIOS.SUBS",
+     "read": "0-2 20-40 60-61 67-68 97-9c b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 13b-13c 13e-13f 146-147",
+     "write": "0-2 20-40 97-a2 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc081": 2,
+      "Rc052": 1,
+      "Rc054": 1,
+      "Rc057": 1,
+      "Rc050": 1
+     },
+     "minSP": 232
+    },
+    {
+     "name": "TABLES.903C.OBJ",
+     "read": "0-2 60-61 97-98 9b-9c b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 90-95 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "UL",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 10-1b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "II",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 1a-20 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "FL",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 80-8c b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "WII",
+     "read": "0-5 6-7 b-d 10-1b 1c-1d 20-64 67-73 75-76 88-89 92-94 97-9c a2-a3 b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 119-11a 120-121 146-147",
+     "write": "0-2 20-60 68-69 72-73 8c-8f 98-9b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc055": 55,
+      "Rc054": 55,
+      "Rc057": 1,
+      "Rc052": 1,
+      "Rc050": 1
+     },
+     "minSP": 232
+    },
+    {
+     "name": "STD.SUBS.OBJ",
+     "read": "0-2 63-64 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 40-4b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "DNGDRAW.OBJ",
+     "read": "0-2 63-64 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 89-91 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "UPDATE.OBJ",
+     "read": "0-2 63-64 b7-bd bf-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 a9-ab b7-b8 b9-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "SHAPES",
+     "read": "0-2 63-64 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 8-10 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "ULTIMA.II.OBJ",
+     "read": "0-2 20-41 45-46 50-51 97-9d b0-b1 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 50-87 99-9b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 12,
+      "Wc082": 6
+     },
+     "minSP": 230
+    },
+    {
+     "name": "PLAYER",
+     "read": "0-2 4e-4f 50-51 67-68 97-9a 9c-9d ab-ac b7-bc bf-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 4e-4f 67-68 99-9a b7-b8 b9-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 228
+    },
+    {
+     "name": "M/AP.20",
+     "read": "0-2 67-68 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 10-20 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 226
+    },
+    {
+     "name": "M/ON.20",
+     "read": "0-5 6-7 8-10 12-13 14-17 1a-1d 22-24 26-28 2a-2c 2e-30 32-34 36-38 3a-3c 3e-41 42-43 44-46 47-49 4b-4f 50-55 60-63 67-6a 6c-6d 6e-6f 71-72 75-77 88-89 97-9b a0-a3 a9-ab b0-b3 b7-bc bf-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 119-11a 120-121 146-147",
+     "write": "0-2 8-10 20-40 4b-4f 52-53 67-68 98-9b aa-ab b7-b8 b9-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc057": 1,
+      "Rc050": 1
+     },
+     "minSP": 226
+    },
+    {
+     "name": "M/AP.20",
+     "read": "0-2 10-20 67-68 b7-c0 d7-da dc-df e0-e3 e4-e9 eb-f8 fa-ff 110-111 120-121 146-147",
+     "write": "0-2 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 12,
+      "Wc082": 6
+     },
+     "minSP": 226
+    },
+    {
+     "name": "M/ON.20",
+     "read": "0-2 4d-4e 67-68 b7-bd bf-c0 d7-da dc-df e0-e3 e4-e9 eb-f8 fa-ff 110-111 120-121 146-147",
+     "write": "0-2 b7-b8 b9-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 12,
+      "Wc082": 6
+     },
+     "minSP": 226
+    },
+    {
+     "name": "PLAYER",
+     "read": "0-2 4e-4f 67-68 76-77 b7-bd bf-c0 d7-da dc-df e0-e3 e4-e9 eb-f8 fa-ff 110-111 120-121 146-147",
+     "write": "0-2 4e-4f 67-68 b7-b8 b9-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 12,
+      "Wc082": 6
+     },
+     "minSP": 226
+    },
+    {
+     "name": "M/AP.21",
+     "read": "0-2 67-68 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 10-20 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 226
+    },
+    {
+     "name": "M/ON.21",
+     "read": "0-2 4e-4f 67-68 76-77 b7-bc bf-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 4d-4e 67-68 b7-b8 b9-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 226
+    },
+    {
+     "name": "TLK.21",
+     "read": "0-5 6-7 8-10 11-15 18-20 22-24 26-28 2a-2c 2e-30 32-34 36-38 3a-3c 3e-41 42-46 47-49 4b-55 57-58 5a-5c 60-63 66-6a 6e-6f 71-72 75-77 81-84 88-89 97-9b a0-a3 a9-ab b0-b3 b7-bc bf-c0 d7-da dc-dd de-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 119-11a 120-121 146-147",
+     "write": "0-2 8-10 11-15 18-1f 20-40 4b-50 52-53 98-9a aa-ab b7-b8 ba-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 8,
+      "Wc082": 4
+     },
+     "minSP": 226
+    }
+   ],
+   "calls": [
+    "boot 80 2268 c00 2 ",
+    "boot 80 2268 e00 3 ",
+    "boot 80 2268 1000 4 ",
+    "boot 80 2268 1200 5 ",
+    "boot c8 9f7 2 276 MI.SYSTEM",
+    "MI.SYSTEM ca a02 2000 1676 ",
+    "MI.SYSTEM c8 bae6 ba 187 MI.HELLO",
+    "MI.HELLO ca baf0 6000 4669 ",
+    "MI.HELLO c8 bae6 ba 443 HTXT",
+    "HTXT ca baf0 ab00 2048 ",
+    "HTXT c8 bae6 ba 443 BIOS.SUBS",
+    "BIOS.SUBS ca baf0 9700 2592 ",
+    "BIOS.SUBS c8 bae6 ba 443 TABLES.903C.OBJ",
+    "TABLES.903C.OBJ ca baf0 903c 1220 ",
+    "TABLES.903C.OBJ c8 bae6 ba 443 UL",
+    "UL ca baf0 1000 2617 ",
+    "UL c8 bae6 ba 443 II",
+    "II ca baf0 1a40 1419 ",
+    "II c8 bae6 ba 443 FL",
+    "FL ca baf0 8000 2981 ",
+    "FL c8 bae6 ba 443 WII",
+    "WII ca baf0 8c00 734 ",
+    "WII c8 bae6 ba 443 STD.SUBS.OBJ",
+    "STD.SUBS.OBJ ca baf0 4000 2787 ",
+    "STD.SUBS.OBJ c8 bae6 ba 443 DNGDRAW.OBJ",
+    "DNGDRAW.OBJ ca baf0 8900 1813 ",
+    "DNGDRAW.OBJ c8 bae6 ba 443 UPDATE.OBJ",
+    "UPDATE.OBJ ca baf0 a900 419 ",
+    "UPDATE.OBJ c8 bae6 ba 443 SHAPES",
+    "SHAPES ca baf0 800 2048 ",
+    "SHAPES c8 bae6 ba 443 ULTIMA.II.OBJ",
+    "ULTIMA.II.OBJ ca baf0 5000 13961 ",
+    "ULTIMA.II.OBJ c8 bae6 ba 443 PLAYER",
+    "PLAYER ca baf0 4e00 256 ",
+    "PLAYER c8 bae6 ba 443 M/AP.20",
+    "M/AP.20 ca baf0 1000 4096 ",
+    "M/AP.20 c8 bae6 ba 443 M/ON.20",
+    "M/ON.20 ca baf0 4d00 256 ",
+    "M/ON.20 c8 bae6 ba 443 M/AP.20",
+    "M/AP.20 cb baf0 1000 4096 ",
+    "M/AP.20 c8 bae6 ba 443 M/ON.20",
+    "M/ON.20 cb baf0 4d00 256 ",
+    "M/ON.20 c8 bae6 ba 443 PLAYER",
+    "PLAYER cb baf0 4e00 256 ",
+    "PLAYER c8 bae6 ba 443 M/AP.21",
+    "M/AP.21 ca baf0 1000 4096 ",
+    "M/AP.21 c8 bae6 ba 443 M/ON.21",
+    "M/ON.21 ca baf0 4d00 256 ",
+    "M/ON.21 c8 bae6 ba 443 TLK.21",
+    "TLK.21 ca baf0 4f00 256 "
+   ],
+   "prodos": {
+    "machine": "b2",
+    "deviceList": "04e060f171bf",
+    "slot3Drive2": "ff00",
+    "auxLauncher": "ffff"
+   }
+  },
+  "dungeon": {
+   "phases": [
+    {
+     "name": "boot",
+     "read": "0-b c-d e-f 10-11 12-13 1e-5c bf-c0 d0-d1 d7-da dc-e4 e5-ea eb-ec f1-f3 f7-f8 fc-ff 101-104 10a-10b 10c-10d 10e-110 138-139 13a-147 183-184 187-188 18b-18c",
+     "write": "0-14 1e-60 bf-c4 d0-100 180-184 187-188 18b-18c 27e-27f",
+     "switches": {
+      "Rc082": 5,
+      "Rc056": 2,
+      "Rc054": 2,
+      "Rc051": 2,
+      "Wc007": 10,
+      "Wc006": 10,
+      "Wc00b": 2,
+      "Wc001": 2,
+      "Wc055": 2,
+      "Wc054": 2,
+      "Wc000": 3,
+      "Wc00a": 4,
+      "Wc00c": 1,
+      "Rc08b": 22,
+      "Wc005": 2,
+      "Wc003": 1,
+      "Wc004": 2,
+      "Wc002": 3,
+      "Rc083": 2,
+      "Wc009": 2,
+      "Wc008": 2,
+      "Rc081": 1
+     },
+     "minSP": 238
+    },
+    {
+     "name": "MI.SYSTEM",
+     "read": "0-3 4-5 9-b 14-18 20-27 38-39 b7-bb bf-c0 d0-d1 d7-da dc-dd de-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 101-103 10a-10b 10c-10d 10e-10f 110-111 120-121 13b-13f 146-147",
+     "write": "0-8 9-b 14-18 20-27 b7-bb bf-c0 d7-da dc-de fe-ff 180-181",
+     "switches": {
+      "Rc08b": 12,
+      "Rc082": 1,
+      "Wc007": 6,
+      "Wc006": 6,
+      "Rc051": 1,
+      "Wc009": 1,
+      "Wc008": 1,
+      "Wc082": 2
+     },
+     "minSP": 236
+    },
+    {
+     "name": "MI.HELLO",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 60-73 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "HTXT",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 ab-b3 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "BIOS.SUBS",
+     "read": "0-2 20-40 60-61 67-68 97-9c b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 13b-13c 13e-13f 146-147",
+     "write": "0-2 20-40 97-a2 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc081": 2,
+      "Rc052": 1,
+      "Rc054": 1,
+      "Rc057": 1,
+      "Rc050": 1
+     },
+     "minSP": 232
+    },
+    {
+     "name": "TABLES.903C.OBJ",
+     "read": "0-2 60-61 97-98 9b-9c b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 90-95 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "UL",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 10-1b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "II",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 1a-20 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "FL",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 80-8c b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "WII",
+     "read": "0-5 6-7 b-d 10-1b 1c-1d 20-64 67-73 75-76 88-89 92-94 97-9c a2-a3 b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 119-11a 120-121 146-147",
+     "write": "0-2 20-60 68-69 72-73 8c-8f 98-9b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc055": 55,
+      "Rc054": 55,
+      "Rc057": 1,
+      "Rc052": 1,
+      "Rc050": 1
+     },
+     "minSP": 232
+    },
+    {
+     "name": "STD.SUBS.OBJ",
+     "read": "0-2 63-64 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 40-4b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "DNGDRAW.OBJ",
+     "read": "0-2 63-64 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 89-91 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "UPDATE.OBJ",
+     "read": "0-2 63-64 b7-bd bf-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 a9-ab b7-b8 b9-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "SHAPES",
+     "read": "0-2 63-64 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 8-10 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "ULTIMA.II.OBJ",
+     "read": "0-2 20-41 45-46 50-51 97-9d b0-b1 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 50-87 99-9b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 12,
+      "Wc082": 6
+     },
+     "minSP": 230
+    },
+    {
+     "name": "PLAYER",
+     "read": "0-2 4e-4f 50-51 67-68 97-9a 9c-9d ab-ac b7-bc bf-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 4e-4f 67-68 99-9a b7-b8 b9-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 228
+    },
+    {
+     "name": "M/AP.20",
+     "read": "0-2 67-68 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 10-20 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 226
+    },
+    {
+     "name": "M/ON.20",
+     "read": "0-5 6-7 8-13 14-17 1c-1d 22-24 26-28 2a-2c 2e-30 32-34 36-38 3a-3c 3e-41 42-43 44-46 47-49 4b-4f 50-55 60-63 67-6a 6c-6d 6e-6f 71-72 75-78 88-89 97-9b a0-a3 a9-ab b0-b3 b7-bc bf-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 119-11a 120-121 146-147",
+     "write": "0-2 8-10 20-40 4b-4f 52-53 67-68 98-9b aa-ab b7-b8 b9-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc057": 1,
+      "Rc050": 1
+     },
+     "minSP": 226
+    },
+    {
+     "name": "M/AP.20",
+     "read": "0-2 10-20 67-68 b7-c0 d7-da dc-df e0-e3 e4-e9 eb-f8 fa-ff 110-111 120-121 146-147",
+     "write": "0-2 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 12,
+      "Wc082": 6
+     },
+     "minSP": 226
+    },
+    {
+     "name": "M/ON.20",
+     "read": "0-2 4d-4e 67-68 b7-bd bf-c0 d7-da dc-df e0-e3 e4-e9 eb-f8 fa-ff 110-111 120-121 146-147",
+     "write": "0-2 b7-b8 b9-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 12,
+      "Wc082": 6
+     },
+     "minSP": 226
+    },
+    {
+     "name": "PLAYER",
+     "read": "0-2 4e-4f 67-68 77-78 b7-bd bf-c0 d7-da dc-df e0-e3 e4-e9 eb-f8 fa-ff 110-111 120-121 146-147",
+     "write": "0-2 4e-4f 67-68 b7-b8 b9-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 12,
+      "Wc082": 6
+     },
+     "minSP": 226
+    },
+    {
+     "name": "M/AP.25",
+     "read": "0-2 67-68 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 10-20 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 226
+    },
+    {
+     "name": "M/ON.25",
+     "read": "0-2 67-68 77-78 b7-bc bf-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 4d-4e b7-b8 b9-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 226
+    },
+    {
+     "name": "MONSTERS.",
+     "read": "0-5 6-7 b-d 10-41 42-43 44-46 47-4b 4d-4f 50-53 57-5b 60-63 6c-6f 71-72 75-76 77-78 79-7a 88-91 97-9b a0-a3 b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 119-11a 120-121 146-147",
+     "write": "0-2 8-10 12-40 4d-4f 52-53 59-5a 90-91 98-9a b7-b8 ba-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 8,
+      "Wc082": 4,
+      "Rc057": 1,
+      "Rc050": 1
+     },
+     "minSP": 228
+    }
+   ],
+   "calls": [
+    "boot 80 2268 c00 2 ",
+    "boot 80 2268 e00 3 ",
+    "boot 80 2268 1000 4 ",
+    "boot 80 2268 1200 5 ",
+    "boot c8 9f7 2 276 MI.SYSTEM",
+    "MI.SYSTEM ca a02 2000 1676 ",
+    "MI.SYSTEM c8 bae6 ba 187 MI.HELLO",
+    "MI.HELLO ca baf0 6000 4669 ",
+    "MI.HELLO c8 bae6 ba 443 HTXT",
+    "HTXT ca baf0 ab00 2048 ",
+    "HTXT c8 bae6 ba 443 BIOS.SUBS",
+    "BIOS.SUBS ca baf0 9700 2592 ",
+    "BIOS.SUBS c8 bae6 ba 443 TABLES.903C.OBJ",
+    "TABLES.903C.OBJ ca baf0 903c 1220 ",
+    "TABLES.903C.OBJ c8 bae6 ba 443 UL",
+    "UL ca baf0 1000 2617 ",
+    "UL c8 bae6 ba 443 II",
+    "II ca baf0 1a40 1419 ",
+    "II c8 bae6 ba 443 FL",
+    "FL ca baf0 8000 2981 ",
+    "FL c8 bae6 ba 443 WII",
+    "WII ca baf0 8c00 734 ",
+    "WII c8 bae6 ba 443 STD.SUBS.OBJ",
+    "STD.SUBS.OBJ ca baf0 4000 2787 ",
+    "STD.SUBS.OBJ c8 bae6 ba 443 DNGDRAW.OBJ",
+    "DNGDRAW.OBJ ca baf0 8900 1813 ",
+    "DNGDRAW.OBJ c8 bae6 ba 443 UPDATE.OBJ",
+    "UPDATE.OBJ ca baf0 a900 419 ",
+    "UPDATE.OBJ c8 bae6 ba 443 SHAPES",
+    "SHAPES ca baf0 800 2048 ",
+    "SHAPES c8 bae6 ba 443 ULTIMA.II.OBJ",
+    "ULTIMA.II.OBJ ca baf0 5000 13961 ",
+    "ULTIMA.II.OBJ c8 bae6 ba 443 PLAYER",
+    "PLAYER ca baf0 4e00 256 ",
+    "PLAYER c8 bae6 ba 443 M/AP.20",
+    "M/AP.20 ca baf0 1000 4096 ",
+    "M/AP.20 c8 bae6 ba 443 M/ON.20",
+    "M/ON.20 ca baf0 4d00 256 ",
+    "M/ON.20 c8 bae6 ba 443 M/AP.20",
+    "M/AP.20 cb baf0 1000 4096 ",
+    "M/AP.20 c8 bae6 ba 443 M/ON.20",
+    "M/ON.20 cb baf0 4d00 256 ",
+    "M/ON.20 c8 bae6 ba 443 PLAYER",
+    "PLAYER cb baf0 4e00 256 ",
+    "PLAYER c8 bae6 ba 443 M/AP.25",
+    "M/AP.25 ca baf0 1000 4096 ",
+    "M/AP.25 c8 bae6 ba 443 M/ON.25",
+    "M/ON.25 ca baf0 4d00 256 ",
+    "M/ON.25 c8 bae6 ba 443 MONSTERS.",
+    "MONSTERS. ca baf0 800 2048 "
+   ],
+   "prodos": {
+    "machine": "b2",
+    "deviceList": "04e060f171bf",
+    "slot3Drive2": "ff00",
+    "auxLauncher": "ffff"
+   }
+  },
+  "galaxy": {
+   "phases": [
+    {
+     "name": "boot",
+     "read": "0-b c-d e-f 10-11 12-13 1e-5c bf-c0 d0-d1 d7-da dc-e4 e5-ea eb-ec f1-f3 f7-f8 fc-ff 101-104 10a-10b 10c-10d 10e-110 138-139 13a-147 183-184 187-188 18b-18c",
+     "write": "0-14 1e-60 bf-c4 d0-100 180-184 187-188 18b-18c 27e-27f",
+     "switches": {
+      "Rc082": 5,
+      "Rc056": 2,
+      "Rc054": 2,
+      "Rc051": 2,
+      "Wc007": 10,
+      "Wc006": 10,
+      "Wc00b": 2,
+      "Wc001": 2,
+      "Wc055": 2,
+      "Wc054": 2,
+      "Wc000": 3,
+      "Wc00a": 4,
+      "Wc00c": 1,
+      "Rc08b": 22,
+      "Wc005": 2,
+      "Wc003": 1,
+      "Wc004": 2,
+      "Wc002": 3,
+      "Rc083": 2,
+      "Wc009": 2,
+      "Wc008": 2,
+      "Rc081": 1
+     },
+     "minSP": 238
+    },
+    {
+     "name": "MI.SYSTEM",
+     "read": "0-3 4-5 9-b 14-18 20-27 38-39 b7-bb bf-c0 d0-d1 d7-da dc-dd de-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 101-103 10a-10b 10c-10d 10e-10f 110-111 120-121 13b-13f 146-147",
+     "write": "0-8 9-b 14-18 20-27 b7-bb bf-c0 d7-da dc-de fe-ff 180-181",
+     "switches": {
+      "Rc08b": 12,
+      "Rc082": 1,
+      "Wc007": 6,
+      "Wc006": 6,
+      "Rc051": 1,
+      "Wc009": 1,
+      "Wc008": 1,
+      "Wc082": 2
+     },
+     "minSP": 236
+    },
+    {
+     "name": "MI.HELLO",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 60-73 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "HTXT",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 ab-b3 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "BIOS.SUBS",
+     "read": "0-2 20-40 60-61 67-68 97-9c b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 13b-13c 13e-13f 146-147",
+     "write": "0-2 20-40 97-a2 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc081": 2,
+      "Rc052": 1,
+      "Rc054": 1,
+      "Rc057": 1,
+      "Rc050": 1
+     },
+     "minSP": 232
+    },
+    {
+     "name": "TABLES.903C.OBJ",
+     "read": "0-2 60-61 97-98 9b-9c b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 90-95 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "UL",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 10-1b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "II",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 1a-20 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "FL",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 80-8c b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "WII",
+     "read": "0-5 6-7 b-d 10-1b 1c-1d 20-64 67-73 75-76 88-89 92-94 97-9c a2-a3 b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 119-11a 120-121 146-147",
+     "write": "0-2 20-60 68-69 72-73 8c-8f 98-9b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc055": 55,
+      "Rc054": 55,
+      "Rc057": 1,
+      "Rc052": 1,
+      "Rc050": 1
+     },
+     "minSP": 232
+    },
+    {
+     "name": "STD.SUBS.OBJ",
+     "read": "0-2 63-64 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 40-4b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "DNGDRAW.OBJ",
+     "read": "0-2 63-64 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 89-91 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "UPDATE.OBJ",
+     "read": "0-2 63-64 b7-bd bf-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 a9-ab b7-b8 b9-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "SHAPES",
+     "read": "0-2 63-64 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 8-10 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "ULTIMA.II.OBJ",
+     "read": "0-2 20-41 45-46 50-51 97-9d b0-b1 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 50-87 99-9b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 12,
+      "Wc082": 6
+     },
+     "minSP": 230
+    },
+    {
+     "name": "PLAYER",
+     "read": "0-2 4e-4f 50-51 67-68 97-9a 9c-9d ab-ac b7-bc bf-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 4e-4f 67-68 99-9a b7-b8 b9-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 228
+    },
+    {
+     "name": "M/AP.20",
+     "read": "0-2 67-68 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 10-20 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 226
+    },
+    {
+     "name": "M/ON.20",
+     "read": "0-5 6-7 8-10 12-13 14-17 1c-1d 22-24 26-28 2a-2c 2e-30 32-34 36-38 3a-3c 3e-41 42-43 44-46 47-49 4b-4f 50-55 60-63 67-6a 6c-6d 6e-6f 71-72 75-76 7a-7c 88-89 97-9b a0-a3 a9-ab b0-b3 b7-bc bf-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 119-11a 120-121 146-147",
+     "write": "0-2 8-10 20-40 4b-4f 52-53 98-9b aa-ab b7-b8 b9-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc057": 1,
+      "Rc050": 1
+     },
+     "minSP": 226
+    },
+    {
+     "name": "STARS.OBJ",
+     "read": "0-2 4e-4f 67-68 7b-7c b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 4e-4f 67-68 89-91 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 228
+    },
+    {
+     "name": "M/AP.20",
+     "read": "0-2 10-20 67-68 b7-c0 d7-da dc-df e0-e3 e4-e9 eb-f8 fa-ff 110-111 120-121 146-147",
+     "write": "0-2 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 12,
+      "Wc082": 6
+     },
+     "minSP": 226
+    },
+    {
+     "name": "M/ON.20",
+     "read": "0-2 4d-4e 67-68 b7-bd bf-c0 d7-da dc-df e0-e3 e4-e9 eb-f8 fa-ff 110-111 120-121 146-147",
+     "write": "0-2 b7-b8 b9-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 12,
+      "Wc082": 6
+     },
+     "minSP": 226
+    },
+    {
+     "name": "PLAYER",
+     "read": "0-5 6-7 b-d 12-13 1c-1d 1f-41 42-43 45-46 47-4b 4e-4f 60-63 67-68 6e-6f 71-72 75-76 7b-7c 88-91 97-9c a0-a3 b0-b3 b7-bd bf-c0 d7-da dc-df e0-e3 e4-e9 eb-f8 fa-ff 110-111 119-11a 120-121 146-147",
+     "write": "0-2 1f-40 4e-4f 67-68 8c-8d 98-9a b7-b8 b9-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 14,
+      "Wc082": 7,
+      "Rc057": 1,
+      "Rc050": 1
+     },
+     "minSP": 226
+    },
+    {
+     "name": "M/AP.10",
+     "read": "0-2 67-68 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 10-20 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 226
+    },
+    {
+     "name": "M/ON.10",
+     "read": "0-2 67-68 7b-7c b7-bc bf-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 4d-4e b7-b8 b9-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 226
+    },
+    {
+     "name": "DNGDRAW.OBJ",
+     "read": "0-2 8-20 40-41 47-49 4b-4d 7b-7c 97-9a 9b-9c a9-ab b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 4b-4d 89-91 98-9a aa-ab b7-b8 ba-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 8,
+      "Wc082": 4
+     },
+     "minSP": 228
+    }
+   ],
+   "calls": [
+    "boot 80 2268 c00 2 ",
+    "boot 80 2268 e00 3 ",
+    "boot 80 2268 1000 4 ",
+    "boot 80 2268 1200 5 ",
+    "boot c8 9f7 2 276 MI.SYSTEM",
+    "MI.SYSTEM ca a02 2000 1676 ",
+    "MI.SYSTEM c8 bae6 ba 187 MI.HELLO",
+    "MI.HELLO ca baf0 6000 4669 ",
+    "MI.HELLO c8 bae6 ba 443 HTXT",
+    "HTXT ca baf0 ab00 2048 ",
+    "HTXT c8 bae6 ba 443 BIOS.SUBS",
+    "BIOS.SUBS ca baf0 9700 2592 ",
+    "BIOS.SUBS c8 bae6 ba 443 TABLES.903C.OBJ",
+    "TABLES.903C.OBJ ca baf0 903c 1220 ",
+    "TABLES.903C.OBJ c8 bae6 ba 443 UL",
+    "UL ca baf0 1000 2617 ",
+    "UL c8 bae6 ba 443 II",
+    "II ca baf0 1a40 1419 ",
+    "II c8 bae6 ba 443 FL",
+    "FL ca baf0 8000 2981 ",
+    "FL c8 bae6 ba 443 WII",
+    "WII ca baf0 8c00 734 ",
+    "WII c8 bae6 ba 443 STD.SUBS.OBJ",
+    "STD.SUBS.OBJ ca baf0 4000 2787 ",
+    "STD.SUBS.OBJ c8 bae6 ba 443 DNGDRAW.OBJ",
+    "DNGDRAW.OBJ ca baf0 8900 1813 ",
+    "DNGDRAW.OBJ c8 bae6 ba 443 UPDATE.OBJ",
+    "UPDATE.OBJ ca baf0 a900 419 ",
+    "UPDATE.OBJ c8 bae6 ba 443 SHAPES",
+    "SHAPES ca baf0 800 2048 ",
+    "SHAPES c8 bae6 ba 443 ULTIMA.II.OBJ",
+    "ULTIMA.II.OBJ ca baf0 5000 13961 ",
+    "ULTIMA.II.OBJ c8 bae6 ba 443 PLAYER",
+    "PLAYER ca baf0 4e00 256 ",
+    "PLAYER c8 bae6 ba 443 M/AP.20",
+    "M/AP.20 ca baf0 1000 4096 ",
+    "M/AP.20 c8 bae6 ba 443 M/ON.20",
+    "M/ON.20 ca baf0 4d00 256 ",
+    "M/ON.20 c8 bae6 ba 443 STARS.OBJ",
+    "STARS.OBJ ca baf0 8900 1899 ",
+    "STARS.OBJ c8 bae6 ba 443 M/AP.20",
+    "M/AP.20 cb baf0 1000 4096 ",
+    "M/AP.20 c8 bae6 ba 443 M/ON.20",
+    "M/ON.20 cb baf0 4d00 256 ",
+    "M/ON.20 c8 bae6 ba 443 PLAYER",
+    "PLAYER cb baf0 4e00 256 ",
+    "PLAYER c8 bae6 ba 443 M/AP.10",
+    "M/AP.10 ca baf0 1000 4096 ",
+    "M/AP.10 c8 bae6 ba 443 M/ON.10",
+    "M/ON.10 ca baf0 4d00 256 ",
+    "M/ON.10 c8 bae6 ba 443 DNGDRAW.OBJ",
+    "DNGDRAW.OBJ ca baf0 8900 1813 "
+   ],
+   "prodos": {
+    "machine": "b2",
+    "deviceList": "04e060f171bf",
+    "slot3Drive2": "ff00",
+    "auxLauncher": "ffff"
+   }
+  },
+  "victory": {
+   "phases": [
+    {
+     "name": "boot",
+     "read": "0-b c-d e-f 10-11 12-13 1e-5c bf-c0 d0-d1 d7-da dc-e4 e5-ea eb-ec f1-f3 f7-f8 fc-ff 101-104 10a-10b 10c-10d 10e-110 138-139 13a-147 183-184 187-188 18b-18c",
+     "write": "0-14 1e-60 bf-c4 d0-100 180-184 187-188 18b-18c 27e-27f",
+     "switches": {
+      "Rc082": 5,
+      "Rc056": 2,
+      "Rc054": 2,
+      "Rc051": 2,
+      "Wc007": 10,
+      "Wc006": 10,
+      "Wc00b": 2,
+      "Wc001": 2,
+      "Wc055": 2,
+      "Wc054": 2,
+      "Wc000": 3,
+      "Wc00a": 4,
+      "Wc00c": 1,
+      "Rc08b": 22,
+      "Wc005": 2,
+      "Wc003": 1,
+      "Wc004": 2,
+      "Wc002": 3,
+      "Rc083": 2,
+      "Wc009": 2,
+      "Wc008": 2,
+      "Rc081": 1
+     },
+     "minSP": 238
+    },
+    {
+     "name": "MI.SYSTEM",
+     "read": "0-3 4-5 9-b 14-18 20-27 38-39 b7-bb bf-c0 d0-d1 d7-da dc-dd de-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 101-103 10a-10b 10c-10d 10e-10f 110-111 120-121 13b-13f 146-147",
+     "write": "0-8 9-b 14-18 20-27 b7-bb bf-c0 d7-da dc-de fe-ff 180-181",
+     "switches": {
+      "Rc08b": 12,
+      "Rc082": 1,
+      "Wc007": 6,
+      "Wc006": 6,
+      "Rc051": 1,
+      "Wc009": 1,
+      "Wc008": 1,
+      "Wc082": 2
+     },
+     "minSP": 236
+    },
+    {
+     "name": "MI.HELLO",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 60-73 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "HTXT",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 ab-b3 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "BIOS.SUBS",
+     "read": "0-2 20-40 60-61 67-68 97-9c b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 13b-13c 13e-13f 146-147",
+     "write": "0-2 20-40 97-a2 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc081": 2,
+      "Rc052": 1,
+      "Rc054": 1,
+      "Rc057": 1,
+      "Rc050": 1
+     },
+     "minSP": 232
+    },
+    {
+     "name": "TABLES.903C.OBJ",
+     "read": "0-2 60-61 97-98 9b-9c b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 90-95 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "UL",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 10-1b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "II",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 1a-20 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "FL",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 80-8c b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "WII",
+     "read": "0-5 6-7 b-d 10-1b 1c-1d 20-64 67-73 75-76 88-89 92-94 97-9c a2-a3 b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 119-11a 120-121 146-147",
+     "write": "0-2 20-60 68-69 72-73 8c-8f 98-9b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc055": 55,
+      "Rc054": 55,
+      "Rc057": 1,
+      "Rc052": 1,
+      "Rc050": 1
+     },
+     "minSP": 232
+    },
+    {
+     "name": "STD.SUBS.OBJ",
+     "read": "0-2 63-64 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 40-4b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "DNGDRAW.OBJ",
+     "read": "0-2 63-64 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 89-91 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "UPDATE.OBJ",
+     "read": "0-2 63-64 b7-bd bf-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 a9-ab b7-b8 b9-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "SHAPES",
+     "read": "0-2 63-64 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 8-10 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "ULTIMA.II.OBJ",
+     "read": "0-2 20-41 45-46 50-51 97-9d b0-b1 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 50-87 99-9b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 12,
+      "Wc082": 6
+     },
+     "minSP": 230
+    },
+    {
+     "name": "PLAYER",
+     "read": "0-2 4e-4f 50-51 67-68 97-9a 9c-9d ab-ac b7-bc bf-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 4e-4f 67-68 99-9a b7-b8 b9-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 228
+    },
+    {
+     "name": "M/AP.20",
+     "read": "0-2 67-68 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 10-20 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 226
+    },
+    {
+     "name": "M/ON.20",
+     "read": "0-2 8-10 14-17 22-24 26-28 2a-2c 2e-30 32-34 36-38 3a-3c 3e-41 44-46 47-49 4b-4f 50-55 67-6a 6c-6d 70-71 97-9b a9-ab b0-b3 b7-bc bf-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 8-10 20-40 4b-4f 98-9b aa-ab b7-b8 b9-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc057": 1,
+      "Rc050": 1
+     },
+     "minSP": 226
+    },
+    {
+     "name": "END",
+     "read": "0-2 8-20 22-24 26-28 2a-2c 2e-30 32-34 36-38 3a-3c 3e-41 43-46 47-49 4b-4d 89-8a 97-9a 9b-9c a9-ab b0-b2 b7-bd bf-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 10-40 44-45 4b-4d 89-8b 98-9a aa-ab b7-b8 b9-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 226
+    },
+    {
+     "name": "M/AP.30",
+     "read": "0-2 8-20 22-24 26-28 2a-2c 2e-30 32-34 36-38 3a-3c 3e-41 44-45 47-49 4b-4d 89-8b 97-9a 9b-9c a9-ab b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 10-40 44-45 4b-4d 98-9a aa-ab b7-b8 ba-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 8,
+      "Wc082": 4
+     },
+     "minSP": 222
+    }
+   ],
+   "calls": [
+    "boot 80 2268 c00 2 ",
+    "boot 80 2268 e00 3 ",
+    "boot 80 2268 1000 4 ",
+    "boot 80 2268 1200 5 ",
+    "boot c8 9f7 2 276 MI.SYSTEM",
+    "MI.SYSTEM ca a02 2000 1676 ",
+    "MI.SYSTEM c8 bae6 ba 187 MI.HELLO",
+    "MI.HELLO ca baf0 6000 4669 ",
+    "MI.HELLO c8 bae6 ba 443 HTXT",
+    "HTXT ca baf0 ab00 2048 ",
+    "HTXT c8 bae6 ba 443 BIOS.SUBS",
+    "BIOS.SUBS ca baf0 9700 2592 ",
+    "BIOS.SUBS c8 bae6 ba 443 TABLES.903C.OBJ",
+    "TABLES.903C.OBJ ca baf0 903c 1220 ",
+    "TABLES.903C.OBJ c8 bae6 ba 443 UL",
+    "UL ca baf0 1000 2617 ",
+    "UL c8 bae6 ba 443 II",
+    "II ca baf0 1a40 1419 ",
+    "II c8 bae6 ba 443 FL",
+    "FL ca baf0 8000 2981 ",
+    "FL c8 bae6 ba 443 WII",
+    "WII ca baf0 8c00 734 ",
+    "WII c8 bae6 ba 443 STD.SUBS.OBJ",
+    "STD.SUBS.OBJ ca baf0 4000 2787 ",
+    "STD.SUBS.OBJ c8 bae6 ba 443 DNGDRAW.OBJ",
+    "DNGDRAW.OBJ ca baf0 8900 1813 ",
+    "DNGDRAW.OBJ c8 bae6 ba 443 UPDATE.OBJ",
+    "UPDATE.OBJ ca baf0 a900 419 ",
+    "UPDATE.OBJ c8 bae6 ba 443 SHAPES",
+    "SHAPES ca baf0 800 2048 ",
+    "SHAPES c8 bae6 ba 443 ULTIMA.II.OBJ",
+    "ULTIMA.II.OBJ ca baf0 5000 13961 ",
+    "ULTIMA.II.OBJ c8 bae6 ba 443 PLAYER",
+    "PLAYER ca baf0 4e00 256 ",
+    "PLAYER c8 bae6 ba 443 M/AP.20",
+    "M/AP.20 ca baf0 1000 4096 ",
+    "M/AP.20 c8 bae6 ba 443 M/ON.20",
+    "M/ON.20 ca baf0 4d00 256 ",
+    "M/ON.20 c8 bae6 ba 443 END",
+    "END ca baf0 8900 316 ",
+    "END c8 bae6 ba 443 M/AP.30",
+    "M/AP.30 ca baf0 1000 4096 "
+   ],
+   "prodos": {
+    "machine": "b2",
+    "deviceList": "04e060f171bf",
+    "slot3Drive2": "ff00",
+    "auxLauncher": "ffff"
+   }
+  },
+  "used-save": {
+   "phases": [
+    {
+     "name": "boot",
+     "read": "0-b c-d e-f 10-11 12-13 1e-5c bf-c0 d0-d1 d7-da dc-e4 e5-ea eb-ec f1-f3 f7-f8 fc-ff 101-104 10a-10b 10c-10d 10e-110 138-139 13a-147 183-184 187-188 18b-18c",
+     "write": "0-14 1e-60 bf-c4 d0-100 180-184 187-188 18b-18c 27e-27f",
+     "switches": {
+      "Rc082": 5,
+      "Rc056": 2,
+      "Rc054": 2,
+      "Rc051": 2,
+      "Wc007": 10,
+      "Wc006": 10,
+      "Wc00b": 2,
+      "Wc001": 2,
+      "Wc055": 2,
+      "Wc054": 2,
+      "Wc000": 3,
+      "Wc00a": 4,
+      "Wc00c": 1,
+      "Rc08b": 22,
+      "Wc005": 2,
+      "Wc003": 1,
+      "Wc004": 2,
+      "Wc002": 3,
+      "Rc083": 2,
+      "Wc009": 2,
+      "Wc008": 2,
+      "Rc081": 1
+     },
+     "minSP": 238
+    },
+    {
+     "name": "MI.SYSTEM",
+     "read": "0-3 4-5 9-b 14-18 20-27 38-39 b7-bb bf-c0 d0-d1 d7-da dc-dd de-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 101-103 10a-10b 10c-10d 10e-10f 110-111 120-121 13b-13f 146-147",
+     "write": "0-8 9-b 14-18 20-27 b7-bb bf-c0 d7-da dc-de fe-ff 180-181",
+     "switches": {
+      "Rc08b": 12,
+      "Rc082": 1,
+      "Wc007": 6,
+      "Wc006": 6,
+      "Rc051": 1,
+      "Wc009": 1,
+      "Wc008": 1,
+      "Wc082": 2
+     },
+     "minSP": 236
+    },
+    {
+     "name": "MI.HELLO",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 60-73 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "HTXT",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 ab-b3 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "BIOS.SUBS",
+     "read": "0-2 20-40 60-61 67-68 97-9c b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 13b-13c 13e-13f 146-147",
+     "write": "0-2 20-40 97-a2 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc081": 2,
+      "Rc052": 1,
+      "Rc054": 1,
+      "Rc057": 1,
+      "Rc050": 1
+     },
+     "minSP": 232
+    },
+    {
+     "name": "TABLES.903C.OBJ",
+     "read": "0-2 60-61 97-98 9b-9c b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 90-95 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "UL",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 10-1b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "II",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 1a-20 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "FL",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 80-8c b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "WII",
+     "read": "0-5 6-7 b-d 10-1b 1c-1d 20-64 67-73 75-76 88-89 92-94 97-9c a2-a3 b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 119-11a 120-121 146-147",
+     "write": "0-2 20-60 68-69 72-73 8c-8f 98-9b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc055": 55,
+      "Rc054": 55,
+      "Rc057": 1,
+      "Rc052": 1,
+      "Rc050": 1
+     },
+     "minSP": 232
+    },
+    {
+     "name": "CREATE",
+     "read": "0-2 20-40 60-61 97-9b b0-b1 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 60-67 99-9b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 12,
+      "Wc082": 6
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PLAYER",
+     "read": "0-5 6-7 b-d 12-13 1c-1d 42-43 45-46 4e-4f 60-63 65-67 6e-6f 71-72 75-76 88-89 97-9c a2-a3 b0-b3 b7-bc bf-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 119-11a 120-121 146-147",
+     "write": "0-2 22-23 26-27 2a-2b 2e-2f 32-33 36-37 3a-3b 3e-3f 4e-4f 98-9a b7-b8 b9-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 12,
+      "Wc082": 6
+     },
+     "minSP": 228
+    },
+    {
+     "name": "MI.HELLO",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 60-73 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 228
+    },
+    {
+     "name": "HTXT",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 ab-b3 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "BIOS.SUBS",
+     "read": "0-2 20-40 60-61 67-68 97-9c b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 13b-13c 13e-13f 146-147",
+     "write": "0-2 20-40 97-a2 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc081": 2,
+      "Rc052": 1,
+      "Rc054": 1,
+      "Rc057": 1,
+      "Rc050": 1
+     },
+     "minSP": 232
+    },
+    {
+     "name": "TABLES.903C.OBJ",
+     "read": "0-2 60-61 97-98 9b-9c b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 90-95 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "UL",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 10-1b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "II",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 1a-20 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "FL",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 80-8c b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "WII",
+     "read": "0-2 10-1b 20-40 60-62 67-69 71-73 97-9c b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-60 68-69 72-73 8c-8f 98-9b b7-b8 ba-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 8,
+      "Wc082": 4,
+      "Rc055": 1,
+      "Rc054": 1
+     },
+     "minSP": 232
+    }
+   ],
+   "calls": [
+    "boot 80 2268 c00 2 ",
+    "boot 80 2268 e00 3 ",
+    "boot 80 2268 1000 4 ",
+    "boot 80 2268 1200 5 ",
+    "boot c8 9f7 2 276 MI.SYSTEM",
+    "MI.SYSTEM ca a02 2000 1676 ",
+    "MI.SYSTEM c8 bae6 ba 187 MI.HELLO",
+    "MI.HELLO ca baf0 6000 4669 ",
+    "MI.HELLO c8 bae6 ba 443 HTXT",
+    "HTXT ca baf0 ab00 2048 ",
+    "HTXT c8 bae6 ba 443 BIOS.SUBS",
+    "BIOS.SUBS ca baf0 9700 2592 ",
+    "BIOS.SUBS c8 bae6 ba 443 TABLES.903C.OBJ",
+    "TABLES.903C.OBJ ca baf0 903c 1220 ",
+    "TABLES.903C.OBJ c8 bae6 ba 443 UL",
+    "UL ca baf0 1000 2617 ",
+    "UL c8 bae6 ba 443 II",
+    "II ca baf0 1a40 1419 ",
+    "II c8 bae6 ba 443 FL",
+    "FL ca baf0 8000 2981 ",
+    "FL c8 bae6 ba 443 WII",
+    "WII ca baf0 8c00 734 ",
+    "WII c8 bae6 ba 443 CREATE",
+    "CREATE ca baf0 6000 1597 ",
+    "CREATE c8 bae6 ba 443 PLAYER",
+    "PLAYER ca baf0 4e00 256 ",
+    "PLAYER c8 bae6 ba 443 MI.HELLO",
+    "MI.HELLO ca baf0 6000 4669 ",
+    "MI.HELLO c8 bae6 ba 443 HTXT",
+    "HTXT ca baf0 ab00 2048 ",
+    "HTXT c8 bae6 ba 443 BIOS.SUBS",
+    "BIOS.SUBS ca baf0 9700 2592 ",
+    "BIOS.SUBS c8 bae6 ba 443 TABLES.903C.OBJ",
+    "TABLES.903C.OBJ ca baf0 903c 1220 ",
+    "TABLES.903C.OBJ c8 bae6 ba 443 UL",
+    "UL ca baf0 1000 2617 ",
+    "UL c8 bae6 ba 443 II",
+    "II ca baf0 1a40 1419 ",
+    "II c8 bae6 ba 443 FL",
+    "FL ca baf0 8000 2981 ",
+    "FL c8 bae6 ba 443 WII",
+    "WII ca baf0 8c00 734 "
+   ],
+   "prodos": {
+    "machine": "b2",
+    "deviceList": "04e060f171bf",
+    "slot3Drive2": "ff00",
+    "auxLauncher": "ffff"
+   }
+  },
+  "stats": {
+   "phases": [
+    {
+     "name": "boot",
+     "read": "0-b c-d e-f 10-11 12-13 1e-5c bf-c0 d0-d1 d7-da dc-e4 e5-ea eb-ec f1-f3 f7-f8 fc-ff 101-104 10a-10b 10c-10d 10e-110 138-139 13a-147 183-184 187-188 18b-18c",
+     "write": "0-14 1e-60 bf-c4 d0-100 180-184 187-188 18b-18c 27e-27f",
+     "switches": {
+      "Rc082": 5,
+      "Rc056": 2,
+      "Rc054": 2,
+      "Rc051": 2,
+      "Wc007": 10,
+      "Wc006": 10,
+      "Wc00b": 2,
+      "Wc001": 2,
+      "Wc055": 2,
+      "Wc054": 2,
+      "Wc000": 3,
+      "Wc00a": 4,
+      "Wc00c": 1,
+      "Rc08b": 22,
+      "Wc005": 2,
+      "Wc003": 1,
+      "Wc004": 2,
+      "Wc002": 3,
+      "Rc083": 2,
+      "Wc009": 2,
+      "Wc008": 2,
+      "Rc081": 1
+     },
+     "minSP": 238
+    },
+    {
+     "name": "MI.SYSTEM",
+     "read": "0-3 4-5 9-b 14-18 20-27 38-39 b7-bb bf-c0 d0-d1 d7-da dc-dd de-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 101-103 10a-10b 10c-10d 10e-10f 110-111 120-121 13b-13f 146-147",
+     "write": "0-8 9-b 14-18 20-27 b7-bb bf-c0 d7-da dc-de fe-ff 180-181",
+     "switches": {
+      "Rc08b": 12,
+      "Rc082": 1,
+      "Wc007": 6,
+      "Wc006": 6,
+      "Rc051": 1,
+      "Wc009": 1,
+      "Wc008": 1,
+      "Wc082": 2
+     },
+     "minSP": 236
+    },
+    {
+     "name": "MI.HELLO",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 60-73 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "HTXT",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 ab-b3 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "BIOS.SUBS",
+     "read": "0-2 20-40 60-61 67-68 97-9c b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 13b-13c 13e-13f 146-147",
+     "write": "0-2 20-40 97-a2 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc081": 2,
+      "Rc052": 1,
+      "Rc054": 1,
+      "Rc057": 1,
+      "Rc050": 1
+     },
+     "minSP": 232
+    },
+    {
+     "name": "TABLES.903C.OBJ",
+     "read": "0-2 60-61 97-98 9b-9c b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 90-95 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "UL",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 10-1b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "II",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 1a-20 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "FL",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 80-8c b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "WII",
+     "read": "0-5 6-7 b-d 10-1b 1c-1d 20-64 67-73 75-76 88-89 92-94 97-9c a2-a3 b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 119-11a 120-121 146-147",
+     "write": "0-2 20-60 68-69 72-73 8c-8f 98-9b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc055": 55,
+      "Rc054": 55,
+      "Rc057": 1,
+      "Rc052": 1,
+      "Rc050": 1
+     },
+     "minSP": 232
+    },
+    {
+     "name": "STD.SUBS.OBJ",
+     "read": "0-2 63-64 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 40-4b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "DNGDRAW.OBJ",
+     "read": "0-2 63-64 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 89-91 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "UPDATE.OBJ",
+     "read": "0-2 63-64 b7-bd bf-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 a9-ab b7-b8 b9-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "SHAPES",
+     "read": "0-2 63-64 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 8-10 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "ULTIMA.II.OBJ",
+     "read": "0-2 20-41 45-46 50-51 97-9d b0-b1 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 50-87 99-9b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 12,
+      "Wc082": 6
+     },
+     "minSP": 230
+    },
+    {
+     "name": "PLAYER",
+     "read": "0-2 4e-4f 50-51 67-68 97-9a 9c-9d ab-ac b7-bc bf-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 4e-4f 67-68 99-9a b7-b8 b9-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 228
+    },
+    {
+     "name": "M/AP.20",
+     "read": "0-2 67-68 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 10-20 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 226
+    },
+    {
+     "name": "M/ON.20",
+     "read": "0-5 6-7 8-10 12-13 14-17 1c-1d 20-46 47-49 4b-4f 50-55 60-63 67-6a 6c-6d 6e-6f 71-72 75-76 86-87 88-89 97-9c 9d-a3 a9-ac b0-b3 b7-bc bf-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 119-11a 120-121 146-147",
+     "write": "0-2 8-10 20-40 41-42 4b-4f 52-53 98-9b aa-ab b7-b8 ba-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 8,
+      "Wc082": 4,
+      "Rc057": 1,
+      "Rc050": 1
+     },
+     "minSP": 226
+    }
+   ],
+   "calls": [
+    "boot 80 2268 c00 2 ",
+    "boot 80 2268 e00 3 ",
+    "boot 80 2268 1000 4 ",
+    "boot 80 2268 1200 5 ",
+    "boot c8 9f7 2 276 MI.SYSTEM",
+    "MI.SYSTEM ca a02 2000 1676 ",
+    "MI.SYSTEM c8 bae6 ba 187 MI.HELLO",
+    "MI.HELLO ca baf0 6000 4669 ",
+    "MI.HELLO c8 bae6 ba 443 HTXT",
+    "HTXT ca baf0 ab00 2048 ",
+    "HTXT c8 bae6 ba 443 BIOS.SUBS",
+    "BIOS.SUBS ca baf0 9700 2592 ",
+    "BIOS.SUBS c8 bae6 ba 443 TABLES.903C.OBJ",
+    "TABLES.903C.OBJ ca baf0 903c 1220 ",
+    "TABLES.903C.OBJ c8 bae6 ba 443 UL",
+    "UL ca baf0 1000 2617 ",
+    "UL c8 bae6 ba 443 II",
+    "II ca baf0 1a40 1419 ",
+    "II c8 bae6 ba 443 FL",
+    "FL ca baf0 8000 2981 ",
+    "FL c8 bae6 ba 443 WII",
+    "WII ca baf0 8c00 734 ",
+    "WII c8 bae6 ba 443 STD.SUBS.OBJ",
+    "STD.SUBS.OBJ ca baf0 4000 2787 ",
+    "STD.SUBS.OBJ c8 bae6 ba 443 DNGDRAW.OBJ",
+    "DNGDRAW.OBJ ca baf0 8900 1813 ",
+    "DNGDRAW.OBJ c8 bae6 ba 443 UPDATE.OBJ",
+    "UPDATE.OBJ ca baf0 a900 419 ",
+    "UPDATE.OBJ c8 bae6 ba 443 SHAPES",
+    "SHAPES ca baf0 800 2048 ",
+    "SHAPES c8 bae6 ba 443 ULTIMA.II.OBJ",
+    "ULTIMA.II.OBJ ca baf0 5000 13961 ",
+    "ULTIMA.II.OBJ c8 bae6 ba 443 PLAYER",
+    "PLAYER ca baf0 4e00 256 ",
+    "PLAYER c8 bae6 ba 443 M/AP.20",
+    "M/AP.20 ca baf0 1000 4096 ",
+    "M/AP.20 c8 bae6 ba 443 M/ON.20",
+    "M/ON.20 ca baf0 4d00 256 "
+   ],
+   "prodos": {
+    "machine": "b2",
+    "deviceList": "04e060f171bf",
+    "slot3Drive2": "ff00",
+    "auxLauncher": "ffff"
+   }
+  },
+  "empty-player": {
+   "phases": [
+    {
+     "name": "boot",
+     "read": "0-b c-d e-f 10-11 12-13 1e-5c bf-c0 d0-d1 d7-da dc-e4 e5-ea eb-ec f1-f3 f7-f8 fc-ff 101-104 10a-10b 10c-10d 10e-110 138-139 13a-147 183-184 187-188 18b-18c",
+     "write": "0-14 1e-60 bf-c4 d0-100 180-184 187-188 18b-18c 27e-27f",
+     "switches": {
+      "Rc082": 5,
+      "Rc056": 2,
+      "Rc054": 2,
+      "Rc051": 2,
+      "Wc007": 10,
+      "Wc006": 10,
+      "Wc00b": 2,
+      "Wc001": 2,
+      "Wc055": 2,
+      "Wc054": 2,
+      "Wc000": 3,
+      "Wc00a": 4,
+      "Wc00c": 1,
+      "Rc08b": 22,
+      "Wc005": 2,
+      "Wc003": 1,
+      "Wc004": 2,
+      "Wc002": 3,
+      "Rc083": 2,
+      "Wc009": 2,
+      "Wc008": 2,
+      "Rc081": 1
+     },
+     "minSP": 238
+    },
+    {
+     "name": "MI.SYSTEM",
+     "read": "0-3 4-5 9-b 14-18 20-27 38-39 b7-bb bf-c0 d0-d1 d7-da dc-dd de-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 101-103 10a-10b 10c-10d 10e-10f 110-111 120-121 13b-13f 146-147",
+     "write": "0-8 9-b 14-18 20-27 b7-bb bf-c0 d7-da dc-de fe-ff 180-181",
+     "switches": {
+      "Rc08b": 12,
+      "Rc082": 1,
+      "Wc007": 6,
+      "Wc006": 6,
+      "Rc051": 1,
+      "Wc009": 1,
+      "Wc008": 1,
+      "Wc082": 2
+     },
+     "minSP": 236
+    },
+    {
+     "name": "MI.HELLO",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 60-73 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "HTXT",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 ab-b3 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "BIOS.SUBS",
+     "read": "0-2 20-40 60-61 67-68 97-9c b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 13b-13c 13e-13f 146-147",
+     "write": "0-2 20-40 97-a2 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc081": 2,
+      "Rc052": 1,
+      "Rc054": 1,
+      "Rc057": 1,
+      "Rc050": 1
+     },
+     "minSP": 232
+    },
+    {
+     "name": "TABLES.903C.OBJ",
+     "read": "0-2 60-61 97-98 9b-9c b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 90-95 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "UL",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 10-1b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "II",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 1a-20 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "FL",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 80-8c b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "WII",
+     "read": "0-5 6-7 b-d 10-1b 1c-1d 20-64 67-73 75-76 88-89 92-94 97-9c a2-a3 b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 119-11a 120-121 146-147",
+     "write": "0-2 20-60 68-69 72-73 8c-8f 98-9b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc055": 55,
+      "Rc054": 55,
+      "Rc057": 1,
+      "Rc052": 1,
+      "Rc050": 1
+     },
+     "minSP": 232
+    },
+    {
+     "name": "STD.SUBS.OBJ",
+     "read": "0-2 63-64 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 40-4b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "DNGDRAW.OBJ",
+     "read": "0-2 63-64 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 89-91 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "UPDATE.OBJ",
+     "read": "0-2 63-64 b7-bd bf-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 a9-ab b7-b8 b9-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "SHAPES",
+     "read": "0-2 63-64 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 8-10 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "ULTIMA.II.OBJ",
+     "read": "0-2 20-41 45-46 50-51 97-9d b0-b1 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 50-87 99-9b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 12,
+      "Wc082": 6
+     },
+     "minSP": 230
+    },
+    {
+     "name": "PLAYER",
+     "read": "0-5 6-7 b-d 12-13 1c-1d 20-41 42-43 45-46 4e-4f 50-51 60-63 6e-6f 71-72 75-76 88-89 97-9d a2-a3 b0-b3 b7-bc bf-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 119-11a 120-121 146-147",
+     "write": "0-2 20-40 4e-4f 98-9b b7-b8 b9-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 12,
+      "Wc082": 6
+     },
+     "minSP": 228
+    },
+    {
+     "name": "PLAYER",
+     "read": "0-2 40-41 45-46 4e-4f 50-51 97-9c b0-b3 b7-bc bf-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 22-23 26-27 2a-2b 2e-2f 32-33 36-37 3a-3b 3e-3f 4e-4f 98-9a b7-b8 ba-bd bf-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 8,
+      "Wc082": 4
+     },
+     "minSP": 228
+    }
+   ],
+   "calls": [
+    "boot 80 2268 c00 2 ",
+    "boot 80 2268 e00 3 ",
+    "boot 80 2268 1000 4 ",
+    "boot 80 2268 1200 5 ",
+    "boot c8 9f7 2 276 MI.SYSTEM",
+    "MI.SYSTEM ca a02 2000 1676 ",
+    "MI.SYSTEM c8 bae6 ba 187 MI.HELLO",
+    "MI.HELLO ca baf0 6000 4669 ",
+    "MI.HELLO c8 bae6 ba 443 HTXT",
+    "HTXT ca baf0 ab00 2048 ",
+    "HTXT c8 bae6 ba 443 BIOS.SUBS",
+    "BIOS.SUBS ca baf0 9700 2592 ",
+    "BIOS.SUBS c8 bae6 ba 443 TABLES.903C.OBJ",
+    "TABLES.903C.OBJ ca baf0 903c 1220 ",
+    "TABLES.903C.OBJ c8 bae6 ba 443 UL",
+    "UL ca baf0 1000 2617 ",
+    "UL c8 bae6 ba 443 II",
+    "II ca baf0 1a40 1419 ",
+    "II c8 bae6 ba 443 FL",
+    "FL ca baf0 8000 2981 ",
+    "FL c8 bae6 ba 443 WII",
+    "WII ca baf0 8c00 734 ",
+    "WII c8 bae6 ba 443 STD.SUBS.OBJ",
+    "STD.SUBS.OBJ ca baf0 4000 2787 ",
+    "STD.SUBS.OBJ c8 bae6 ba 443 DNGDRAW.OBJ",
+    "DNGDRAW.OBJ ca baf0 8900 1813 ",
+    "DNGDRAW.OBJ c8 bae6 ba 443 UPDATE.OBJ",
+    "UPDATE.OBJ ca baf0 a900 419 ",
+    "UPDATE.OBJ c8 bae6 ba 443 SHAPES",
+    "SHAPES ca baf0 800 2048 ",
+    "SHAPES c8 bae6 ba 443 ULTIMA.II.OBJ",
+    "ULTIMA.II.OBJ ca baf0 5000 13961 ",
+    "ULTIMA.II.OBJ c8 bae6 ba 443 PLAYER",
+    "PLAYER ca baf0 4e00 256 ",
+    "PLAYER c8 bae6 ba 443 PLAYER",
+    "PLAYER ca baf0 4e00 256 "
+   ],
+   "prodos": {
+    "machine": "b2",
+    "deviceList": "04e060f171bf",
+    "slot3Drive2": "ff00",
+    "auxLauncher": "ffff"
+   }
+  },
+  "boot-error": {
+   "phases": [
+    {
+     "name": "boot",
+     "read": "0-b c-d e-f 10-11 12-13 1e-5c bf-c0 d0-d1 d7-da dc-e4 e5-ea eb-ec f1-f3 f7-f8 fc-ff 101-104 10a-10b 10c-10d 10e-110 138-139 13a-147 183-184 187-188 18b-18c",
+     "write": "0-14 1e-60 bf-c4 d0-100 180-184 187-188 18b-18c 27e-27f",
+     "switches": {
+      "Rc082": 5,
+      "Rc056": 2,
+      "Rc054": 2,
+      "Rc051": 2,
+      "Wc007": 10,
+      "Wc006": 10,
+      "Wc00b": 2,
+      "Wc001": 2,
+      "Wc055": 2,
+      "Wc054": 2,
+      "Wc000": 3,
+      "Wc00a": 4,
+      "Wc00c": 1,
+      "Rc08b": 22,
+      "Wc005": 2,
+      "Wc003": 1,
+      "Wc004": 2,
+      "Wc002": 3,
+      "Rc083": 2,
+      "Wc009": 2,
+      "Wc008": 2,
+      "Rc081": 1
+     },
+     "minSP": 238
+    },
+    {
+     "name": "MI.SYSTEM",
+     "read": "0-3 4-5 9-b 14-18 20-27 38-39 b7-bb bf-c0 d0-d1 d7-da dc-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 101-103 10a-10b 10c-10d 10e-10f 110-111 120-121 13b-13f 146-147",
+     "write": "0-8 9-b 14-18 20-27 b7-bb bf-c0 d7-da dc-de fe-ff 180-181",
+     "switches": {
+      "Rc08b": 14,
+      "Rc082": 1,
+      "Wc007": 10,
+      "Wc006": 9,
+      "Rc051": 1,
+      "Wc009": 1,
+      "Wc008": 1,
+      "Wc082": 3
+     },
+     "minSP": 236
+    }
+   ],
+   "calls": [
+    "boot 80 2268 c00 2 ",
+    "boot 80 2268 e00 3 ",
+    "boot 80 2268 1000 4 ",
+    "boot 80 2268 1200 5 ",
+    "boot c8 9f7 2 276 MI.SYSTEM",
+    "MI.SYSTEM ca a02 2000 1676 "
+   ],
+   "prodos": {
+    "machine": "b2",
+    "deviceList": "04e060f171bf",
+    "slot3Drive2": "ff00",
+    "auxLauncher": "ffff"
+   }
+  },
+  "demo": {
+   "phases": [
+    {
+     "name": "boot",
+     "read": "0-b c-d e-f 10-11 12-13 1e-5c bf-c0 d0-d1 d7-da dc-e4 e5-ea eb-ec f1-f3 f7-f8 fc-ff 101-104 10a-10b 10c-10d 10e-110 138-139 13a-147 183-184 187-188 18b-18c",
+     "write": "0-14 1e-60 bf-c4 d0-100 180-184 187-188 18b-18c 27e-27f",
+     "switches": {
+      "Rc082": 5,
+      "Rc056": 2,
+      "Rc054": 2,
+      "Rc051": 2,
+      "Wc007": 10,
+      "Wc006": 10,
+      "Wc00b": 2,
+      "Wc001": 2,
+      "Wc055": 2,
+      "Wc054": 2,
+      "Wc000": 3,
+      "Wc00a": 4,
+      "Wc00c": 1,
+      "Rc08b": 22,
+      "Wc005": 2,
+      "Wc003": 1,
+      "Wc004": 2,
+      "Wc002": 3,
+      "Rc083": 2,
+      "Wc009": 2,
+      "Wc008": 2,
+      "Rc081": 1
+     },
+     "minSP": 238
+    },
+    {
+     "name": "MI.SYSTEM",
+     "read": "0-3 4-5 9-b 14-18 20-27 38-39 b7-bb bf-c0 d0-d1 d7-da dc-dd de-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 101-103 10a-10b 10c-10d 10e-10f 110-111 120-121 13b-13f 146-147",
+     "write": "0-8 9-b 14-18 20-27 b7-bb bf-c0 d7-da dc-de fe-ff 180-181",
+     "switches": {
+      "Rc08b": 12,
+      "Rc082": 1,
+      "Wc007": 6,
+      "Wc006": 6,
+      "Rc051": 1,
+      "Wc009": 1,
+      "Wc008": 1,
+      "Wc082": 2
+     },
+     "minSP": 236
+    },
+    {
+     "name": "MI.HELLO",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 60-73 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "HTXT",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 ab-b3 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "BIOS.SUBS",
+     "read": "0-2 20-40 60-61 67-68 97-9c b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 13b-13c 13e-13f 146-147",
+     "write": "0-2 20-40 97-a2 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc081": 2,
+      "Rc052": 1,
+      "Rc054": 1,
+      "Rc057": 1,
+      "Rc050": 1
+     },
+     "minSP": 232
+    },
+    {
+     "name": "TABLES.903C.OBJ",
+     "read": "0-2 60-61 97-98 9b-9c b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 90-95 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "UL",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 10-1b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "II",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 1a-20 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "FL",
+     "read": "0-2 60-61 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 80-8c b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "WII",
+     "read": "0-5 6-7 b-d 10-1b 1c-1d 20-65 67-73 75-76 88-89 92-94 97-9c a2-a3 b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 119-11a 120-121 146-147",
+     "write": "0-2 20-60 68-69 72-73 8c-8f 98-9b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc055": 56,
+      "Rc054": 55,
+      "Rc057": 1,
+      "Rc052": 1,
+      "Rc050": 1
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.OUT",
+     "read": "0-2 64-65 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.OUT",
+     "read": "0-2 64-65 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.OUT",
+     "read": "0-2 20-40 64-65 67-68 72-73 97-9a 9b-9c b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-60 72-73 98-9a b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc054": 1,
+      "Rc055": 1
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.TWN",
+     "read": "0-2 64-65 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.TWN",
+     "read": "0-2 64-65 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.TWN",
+     "read": "0-2 20-40 64-66 67-68 72-73 97-9a 9b-9c b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-60 72-73 98-9a b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc054": 1,
+      "Rc055": 1
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.CAS",
+     "read": "0-2 65-66 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.CAS",
+     "read": "0-2 65-66 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.CAS",
+     "read": "0-2 20-40 65-66 67-68 72-73 97-9a 9b-9c b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-60 72-73 98-9a b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc054": 1,
+      "Rc055": 1
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.DNG",
+     "read": "0-2 65-66 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.DNG",
+     "read": "0-2 65-66 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.DNG",
+     "read": "0-2 20-40 65-68 72-73 97-9a 9b-9c b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-60 72-73 98-9a b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc054": 1,
+      "Rc055": 1
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.SPA",
+     "read": "0-2 66-67 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.SPA",
+     "read": "0-2 66-67 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.SPA",
+     "read": "0-2 20-40 66-68 72-73 97-9a 9b-9c b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-60 72-73 98-9a b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc054": 1,
+      "Rc055": 1
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.MIN",
+     "read": "0-2 66-67 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.MIN",
+     "read": "0-2 66-67 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.MIN",
+     "read": "0-2 10-65 66-73 80-8f 92-94 97-9c b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-60 68-69 72-73 98-9b b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc054": 55,
+      "Rc055": 55,
+      "Rc057": 1,
+      "Rc052": 1,
+      "Rc050": 1
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.OUT",
+     "read": "0-2 64-65 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.OUT",
+     "read": "0-2 64-65 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.OUT",
+     "read": "0-2 20-40 64-65 67-68 72-73 97-9a 9b-9c b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-60 72-73 98-9a b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc054": 1,
+      "Rc055": 1
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.TWN",
+     "read": "0-2 64-65 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.TWN",
+     "read": "0-2 64-65 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.TWN",
+     "read": "0-2 20-40 64-66 67-68 72-73 97-9a 9b-9c b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-60 72-73 98-9a b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc054": 1,
+      "Rc055": 1
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.CAS",
+     "read": "0-2 65-66 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.CAS",
+     "read": "0-2 65-66 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.CAS",
+     "read": "0-2 20-40 65-66 67-68 72-73 97-9a 9b-9c b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-60 72-73 98-9a b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc054": 1,
+      "Rc055": 1
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.DNG",
+     "read": "0-2 65-66 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.DNG",
+     "read": "0-2 65-66 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.DNG",
+     "read": "0-2 20-40 65-68 72-73 97-9a 9b-9c b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-60 72-73 98-9a b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc054": 1,
+      "Rc055": 1
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.SPA",
+     "read": "0-2 66-67 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.SPA",
+     "read": "0-2 66-67 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.SPA",
+     "read": "0-2 20-40 66-68 72-73 97-9a 9b-9c b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-60 72-73 98-9a b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5,
+      "Rc054": 1,
+      "Rc055": 1
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.MIN",
+     "read": "0-2 66-67 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.MIN",
+     "read": "0-2 66-67 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-40 b7-b8 b9-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 10,
+      "Wc082": 5
+     },
+     "minSP": 232
+    },
+    {
+     "name": "PIC.MIN",
+     "read": "0-2 10-1b 20-62 66-73 92-94 97-9c b0-b3 b7-c0 d7-da dc-df e0-e3 e5-e9 eb-f3 f4-f6 f7-f8 fb-ff 110-111 120-121 146-147",
+     "write": "0-2 20-60 68-69 72-73 98-9b b7-b8 ba-c0 d7-da dc-de fe-ff",
+     "switches": {
+      "Rc08b": 8,
+      "Wc082": 4,
+      "Rc054": 54,
+      "Rc055": 54,
+      "Rc057": 1,
+      "Rc052": 1,
+      "Rc050": 1
+     },
+     "minSP": 232
+    }
+   ],
+   "calls": [
+    "boot 80 2268 c00 2 ",
+    "boot 80 2268 e00 3 ",
+    "boot 80 2268 1000 4 ",
+    "boot 80 2268 1200 5 ",
+    "boot c8 9f7 2 276 MI.SYSTEM",
+    "MI.SYSTEM ca a02 2000 1676 ",
+    "MI.SYSTEM c8 bae6 ba 187 MI.HELLO",
+    "MI.HELLO ca baf0 6000 4669 ",
+    "MI.HELLO c8 bae6 ba 443 HTXT",
+    "HTXT ca baf0 ab00 2048 ",
+    "HTXT c8 bae6 ba 443 BIOS.SUBS",
+    "BIOS.SUBS ca baf0 9700 2592 ",
+    "BIOS.SUBS c8 bae6 ba 443 TABLES.903C.OBJ",
+    "TABLES.903C.OBJ ca baf0 903c 1220 ",
+    "TABLES.903C.OBJ c8 bae6 ba 443 UL",
+    "UL ca baf0 1000 2617 ",
+    "UL c8 bae6 ba 443 II",
+    "II ca baf0 1a40 1419 ",
+    "II c8 bae6 ba 443 FL",
+    "FL ca baf0 8000 2981 ",
+    "FL c8 bae6 ba 443 WII",
+    "WII ca baf0 8c00 734 ",
+    "WII c8 bae6 ba 443 PIC.OUT",
+    "PIC.OUT ca baf0 2000 8184 ",
+    "PIC.OUT c8 bae6 ba 443 PIC.OUT",
+    "PIC.OUT ca baf0 2000 8184 ",
+    "PIC.OUT c8 bae6 ba 443 PIC.OUT",
+    "PIC.OUT ca baf0 2000 8184 ",
+    "PIC.OUT c8 bae6 ba 443 PIC.TWN",
+    "PIC.TWN ca baf0 2000 8184 ",
+    "PIC.TWN c8 bae6 ba 443 PIC.TWN",
+    "PIC.TWN ca baf0 2000 8184 ",
+    "PIC.TWN c8 bae6 ba 443 PIC.TWN",
+    "PIC.TWN ca baf0 2000 8184 ",
+    "PIC.TWN c8 bae6 ba 443 PIC.CAS",
+    "PIC.CAS ca baf0 2000 8184 ",
+    "PIC.CAS c8 bae6 ba 443 PIC.CAS",
+    "PIC.CAS ca baf0 2000 8184 ",
+    "PIC.CAS c8 bae6 ba 443 PIC.CAS",
+    "PIC.CAS ca baf0 2000 8184 ",
+    "PIC.CAS c8 bae6 ba 443 PIC.DNG",
+    "PIC.DNG ca baf0 2000 8184 ",
+    "PIC.DNG c8 bae6 ba 443 PIC.DNG",
+    "PIC.DNG ca baf0 2000 8184 ",
+    "PIC.DNG c8 bae6 ba 443 PIC.DNG",
+    "PIC.DNG ca baf0 2000 8184 ",
+    "PIC.DNG c8 bae6 ba 443 PIC.SPA",
+    "PIC.SPA ca baf0 2000 8184 ",
+    "PIC.SPA c8 bae6 ba 443 PIC.SPA",
+    "PIC.SPA ca baf0 2000 8184 ",
+    "PIC.SPA c8 bae6 ba 443 PIC.SPA",
+    "PIC.SPA ca baf0 2000 8184 ",
+    "PIC.SPA c8 bae6 ba 443 PIC.MIN",
+    "PIC.MIN ca baf0 2000 8184 ",
+    "PIC.MIN c8 bae6 ba 443 PIC.MIN",
+    "PIC.MIN ca baf0 2000 8184 ",
+    "PIC.MIN c8 bae6 ba 443 PIC.MIN",
+    "PIC.MIN ca baf0 2000 8184 ",
+    "PIC.MIN c8 bae6 ba 443 PIC.OUT",
+    "PIC.OUT ca baf0 2000 8184 ",
+    "PIC.OUT c8 bae6 ba 443 PIC.OUT",
+    "PIC.OUT ca baf0 2000 8184 ",
+    "PIC.OUT c8 bae6 ba 443 PIC.OUT",
+    "PIC.OUT ca baf0 2000 8184 ",
+    "PIC.OUT c8 bae6 ba 443 PIC.TWN",
+    "PIC.TWN ca baf0 2000 8184 ",
+    "PIC.TWN c8 bae6 ba 443 PIC.TWN",
+    "PIC.TWN ca baf0 2000 8184 ",
+    "PIC.TWN c8 bae6 ba 443 PIC.TWN",
+    "PIC.TWN ca baf0 2000 8184 ",
+    "PIC.TWN c8 bae6 ba 443 PIC.CAS",
+    "PIC.CAS ca baf0 2000 8184 ",
+    "PIC.CAS c8 bae6 ba 443 PIC.CAS",
+    "PIC.CAS ca baf0 2000 8184 ",
+    "PIC.CAS c8 bae6 ba 443 PIC.CAS",
+    "PIC.CAS ca baf0 2000 8184 ",
+    "PIC.CAS c8 bae6 ba 443 PIC.DNG",
+    "PIC.DNG ca baf0 2000 8184 ",
+    "PIC.DNG c8 bae6 ba 443 PIC.DNG",
+    "PIC.DNG ca baf0 2000 8184 ",
+    "PIC.DNG c8 bae6 ba 443 PIC.DNG",
+    "PIC.DNG ca baf0 2000 8184 ",
+    "PIC.DNG c8 bae6 ba 443 PIC.SPA",
+    "PIC.SPA ca baf0 2000 8184 ",
+    "PIC.SPA c8 bae6 ba 443 PIC.SPA",
+    "PIC.SPA ca baf0 2000 8184 ",
+    "PIC.SPA c8 bae6 ba 443 PIC.SPA",
+    "PIC.SPA ca baf0 2000 8184 ",
+    "PIC.SPA c8 bae6 ba 443 PIC.MIN",
+    "PIC.MIN ca baf0 2000 8184 ",
+    "PIC.MIN c8 bae6 ba 443 PIC.MIN",
+    "PIC.MIN ca baf0 2000 8184 ",
+    "PIC.MIN c8 bae6 ba 443 PIC.MIN",
+    "PIC.MIN ca baf0 2000 8184 "
+   ],
+   "prodos": {
+    "machine": "b2",
+    "deviceList": "04e060f171bf",
+    "slot3Drive2": "ff00",
+    "auxLauncher": "ffff"
+   }
+  }
+ }
+}

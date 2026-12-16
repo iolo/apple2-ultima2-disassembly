@@ -32,6 +32,8 @@ The raw image has 1,600 ProDOS blocks of 512 bytes. Keep the volume name `U2`. T
 
 To test a fresh image with the Apple2TS setup below, run `python3 tools/replay.py --single build/ultima_ii_rewrite.hdv`. It boots an in-memory copy and checks creation, movement, save and reload, village, dungeon, Galactic landing and ending routines. The later scenarios use injected states.
 
+The [Korean edition](korean/README.md) has a separate build, translation catalog, approved wording and Apple2TS replay results.
+
 ## Try an edit
 
 In [TLK.21](assets/2/TLK.21.txt), replace `Grendel` with `Visitor`. Run `python3 tools/build.py --output build/edited`. Only the Player disk should change. Use that disk for character creation, since a previously saved disk contains its own dialogue. Restore the seven letters and run the strict build. Keep encoded file lengths fixed. Resizing files or shifting code can break the recorded allocation or absolute references.

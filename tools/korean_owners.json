@@ -1,0 +1,24 @@
+{
+ "units":"Half-open hexadecimal pages in Apple2TS backing memory. Main 00-100 (C0-D0 LC2, D0-E0 LC1), ROM/cards 100-17F, aux 17F-27F subtract 17F. Each phase begins at MLI OPEN, name is requested file. minSP is minimum sampled S, including OS. calls are previous phase, command, params, buffer, decimal count or OPEN residue, name.",
+ "limits":"CPU memGet/memSet and mapped block helpers. Raw fetches, video and host fixture writes are not guaranteed to hit these functions. Reserve entire load extents regardless of hits. No gaps approved.",
+ "main":{
+  "00-04":"ZP, stack including $0100-0196 launcher, paths, system vectors",
+  "04-08":"TEXT pages and firmware workspace",
+  "08-10":"Boot, then SHAPES or MONSTERS.",
+  "10-20":"UL/II then AP map",
+  "20-60":"Boot PRODOS $2000-5C7C and MI.SYSTEM $2000-268B then HGR 1+2",
+  "40-4B":"play STD.SUBS.OBJ replacing HGR2",
+  "4B-50":"view caches, ON, PLAYER, TLK in play",
+  "50-87":"ULTIMA.II.OBJ through $8688 replacing intro and CREATE at $6000",
+  "80-91":"intro FL/WII, then $8900 overlays DNGDRAW, STARS or END",
+  "90-95":"intro tables from $903C, partial STARS overlap later",
+  "97-A2":"BIOS.SUBS through $A11F",
+  "A9-AB":"UPDATE.OBJ",
+  "AB-B3":"HTXT",
+  "B7-BB":"MI.SYSTEM resident API",
+  "BB-BF":"MLI OPEN buffer",
+  "BF-C0":"ProDOS global page and MLI",
+  "C0-100":"LC/ProDOS and ROM mapping. BIOS reads C081 twice (ROM reads, LC write enable), not a reservation."
+ },
+ "aux":"Reserve all pages pending /RAM ownership proof. MI.SYSTEM after BF98 test writes FF to aux $0100/0101 between C009 and C008. ALTZP also changes LC selection. This does not free auxiliary memory."
+}

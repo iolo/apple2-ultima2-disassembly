@@ -1,0 +1,666 @@
+{"id":"MI.HELLO/602C","source":"03137317cbbb4f7fe5490f24e5582b70222e4daccdc73e5ee6876af622a46e51","ko":"울티마 ][\r"}
+{"id":"MI.HELLO/605D","source":"57154641cde253da80f8e439f9a79090649b288279e170fa6f1713c5a1c102b2","ko":"울티마 ][ 시작\r"}
+{"id":"MI.HELLO/60B5","source":"7d9960c48be75d700a89a60cfb42606a78a9b994c2f82e93bc84b4290069711c","ko":"오리진 시스템즈가"}
+{"id":"MI.HELLO/60CE","source":"050f05045c4467d62410a7aea7a59af3b4ba384b817992612a691009c60c8840","ko":"자랑스럽게 선보입니다\r"}
+{"id":"MI.HELLO/6102","source":"4b6580b80eb47efd391338491c37475194957ef79d1043f1bf5b552265d40b0e","ko":"제2편"}
+{"id":"MI.HELLO/6114","source":"8e0932ed377cdbecf0cece743268d346e8bfef3ad9610f0cdc4459197fda0e48","ko":"판매 1위에 빛나는"}
+{"id":"MI.HELLO/6135","source":"9398edbb4b1ac7e4c7512b80fc25bed5e70744b82e702bf31f07add7f17889f8","ko":"판타지 롤플레잉 게임"}
+{"id":"MI.HELLO/6159","source":"c4f99db4a4b87bf9a5ce86f3a826007c4925e05a0ca40141babe0e90668093e2","ko":"로드 브리티시 작품\r"}
+{"id":"MI.HELLO/6252","source":"437fec7ea5d79f304f9569b65228a1da6dd6c4f719ddbf37bbfc2c89c4895ddd","ko":"울티마 ][\n\n"}
+{"id":"MI.HELLO/6265","source":"743481271210323d2a8d41d81ca259f1ce14db8bf174915bd3f26314ffb3e11c","ko":"마녀\n\n"}
+{"id":"MI.HELLO/6276","source":"3b166b1ad6e210a5853567ffb8dcb3feea782db493a30f23ad0a7d4b6e42fb47","ko":"미낙스의\n\n"}
+{"id":"MI.HELLO/6287","source":"64f195b4ef0002a6dbd793dab98bd0bfe265298124fa58d81a9c4c67b65a0c98","ko":"복수"}
+{"id":"MI.HELLO/629E","source":"3f9905caa98691aa4bc7b233d06e7c103bee2a5349a737f858a000ecb0e37bc0","ko":"\n(C)-1982,1989 로드 브리티시"}
+{"id":"MI.HELLO/62C4","source":"d598f2b81725c676117eba7fe0eda1fc03d051770277677cd0d54a578199458c","ko":"\n및 오리진 시스템즈"}
+{"id":"MI.HELLO/62E3","source":"4a3b1389c549e0f8e772c22cabe1a5a9efc1365522874b85c09654035cd0e48f","ko":"\n키 입력 -"}
+{"id":"MI.HELLO/62F2","source":"9ca6de827c82dc94e100909936b9933b16aaeb7f16d1930cbcf99514b55d0c66","ko":"\n\n'D' - 시범 보기"}
+{"id":"MI.HELLO/6315","source":"15adea5db44146dc98ce0dc48b7948970f58232e54d3b1c1835acc88390e2bbc","ko":"\n\n'P' - 울티마 ][ 시작"}
+{"id":"MI.HELLO/633D","source":"d7059143232d636068ae21f600ebfa2874481604a4220489c5bf4b59843e97f3","ko":"\n\n'C' - 새 인물 만들기"}
+{"id":"MI.HELLO/6363","source":"0b204abbd7251e0d6330b165091b791cd714bf7c971b41e5188112a547473b14","ko":"\n\n선택:"}
+{"id":"MI.HELLO/63F8","source":"2ea0be8ebcee40a7ef83e7d94a1cdc7aed80eacac1f832bc93690541c02a8928","ko":"울티마 ][\r"}
+{"id":"MI.HELLO/6438","source":"ac56219c69089a94b8c1775b0c3fb04ce6097bd75536cf1da6b0ebcf58b3d2bd","ko":"               지구 곳곳을 누비며\r              기이한 생물들과 싸워라\r"}
+{"id":"MI.HELLO/64BF","source":"5522d014408ce5a3105657408cdbc3ce3bafd6dc1ad008ca39b0f7d490093c7b","ko":"             동네 주점에서 무심코 흘린\r            말 한마디에서 단서를 찾아라\r"}
+{"id":"MI.HELLO/6548","source":"664d5d055e76802b2610a3fb2f239fa3976479930716bb061ff002eb7a78cf81","ko":"              중세의 왕들을 찾아가\r                도움을 청하라\r"}
+{"id":"MI.HELLO/65C9","source":"94bd3cd0b8d4f56a3694219e2f6ebb01033a95d17f8b80daead9b693558e2fcb","ko":"           죽음이 도사린 깊고 어두운 던전과\r           하늘 높이 솟은 공포의 탑을 지나\r"}
+{"id":"MI.HELLO/6654","source":"a52408449216ffc2daf68b13aededebadd7e73f16352ccb38d87d9d7a726d994","ko":"               은하계를 가로질러\r             태양계의 행성들을 여행하라\r"}
+{"id":"MI.HELLO/66E0","source":"24ab358c833c19d799d3e4d38e7e965b43a1e7f109f58966eb05d53d7bfd537e","ko":"              그리고 시간마저 정복해\r              마녀 미낙스와 맞서라!\r"}
+{"id":"CREATE/6017","source":"ce5430660a4aa4d02c672eff84d6b464f9165a6f4a6a926d316ab8391c45c475","ko":"저장 불가 - ESC를 누르시오"}
+{"id":"CREATE/605B","source":"abce2231267e9be8611766c8b9263b44f97bc86ffc39d76c01bcf8b2463304ce","ko":"               인물 만들기"}
+{"id":"CREATE/607B","source":"c61c71966ac9874dac146f98e9c1202d5cbedf257b02e403065b89e0a54b697e","ko":"\r\n                     남은 능력치 점수 : "}
+{"id":"CREATE/60B2","source":"169a652aa46b70d50e30d0c9eec959ab244fd9ed100c7d6fcfc7643886943a81","ko":"\r\n           힘..............\r           민첩성............\r           지구력............\r           매력.............\r           지혜.............\r           지능.............\r\n             성별 M/F-\r                 종족-\r                 직업-\r                 이름-\r\n                이대로 할까요(Y/N)-\r\n        종족:          직업:\r         1-인간         1-전사\r         2-엘프         2-성직자\r         3-드워프       3-마법사\r         4-호빗         4-도적"}
+{"id":"CREATE/62E1","source":"aed8f9ce146d8c7485a62214d9586b7734e61c807390ef76464c5c7b4dac25a4","ko":"남자"}
+{"id":"CREATE/6308","source":"ff42416312861407be5ba80b336dab64eb218b2a5df2a26203a373b7d110ad3b","ko":"여자"}
+{"id":"CREATE/633B","source":"c1a55152dabe7f285cf4d8f0bb37bee263d93f2288ab67f7052d9e7c33b6f502","ko":"인간"}
+{"id":"CREATE/6363","source":"468eeb162d022bfe9390d7bfb60c9e0843abd0bbebe1caf064d3f5aff0238c25","ko":"엘프"}
+{"id":"CREATE/6389","source":"0e13309e1dbe00b5a8a913c1825d949979eedb3513ca15a3f4604eab1121355a","ko":"드워프"}
+{"id":"CREATE/63B4","source":"8427d2abd2db9486d0822dd9f2a2fa755e527b789aebec64336b8ab32cec78dc","ko":"호빗"}
+{"id":"CREATE/63F0","source":"72b10083d2f322c9fbc8d0db7821ad7da903cd16f01c22db84aaf48e0b716a1c","ko":"전사"}
+{"id":"CREATE/641A","source":"ffc4021b11bcfcde56d9b48d9ea41bb1d20c16a8869381ac34e9d97d68fc0638","ko":"성직자"}
+{"id":"CREATE/6443","source":"a676fffc875c713ad3fa851890395fcabec6c9e4255a1bd91c492645e3f58919","ko":"마법사"}
+{"id":"CREATE/646F","source":"f582bd073c3073d4d6e873c169fea53a3857e2d95ca609a82c999618898edc28","ko":"도적"}
+{"id":"CREATE/652B","source":"cc8b563282715379943c321fe1b121d4c1c87adebf45a515f8dfd9b041594e15","ko":"울티마 II를 하려면"}
+{"id":"CREATE/6547","source":"606e58ac869a936b24152972da66dfb28279c10640ec0130d7fb9945dfad42ad","ko":"ESC로 메뉴에 돌아가시오"}
+{"id":"STD.SUBS.OBJ/40D6","source":"a1949ad0cf47df4209e2bac155882dadd5699f2233d8fb2231e796e6b9c4fd85","ko":"남자"}
+{"id":"STD.SUBS.OBJ/40DF","source":"cafd14a57fab56d6a4f8d110aa006ce6c961727c7db88e4f14148a655885cbaf","ko":"여자"}
+{"id":"STD.SUBS.OBJ/4502","source":"913501819185372737783e7c519d1f0dbcba1a89265d496220c31d5b222f9000","ko":"생명력  "}
+{"id":"STD.SUBS.OBJ/4523","source":"21d884a193826fccadd7bb04d126f4bf5e97b136d948275e4ec6d0d6edcd9b3f","ko":"\n식량   "}
+{"id":"STD.SUBS.OBJ/4545","source":"b3efd0fe0995498f6fa193299a2cf3dda8cbb2aa7d924d522bbfafe9fb72167a","ko":"\n경험치  "}
+{"id":"STD.SUBS.OBJ/455F","source":"f585ecd5bad57fec2c8bf08d02f43fb4ec8fcfafa74f09e14e409daf181a8050","ko":"\n소지금  "}
+{"id":"STD.SUBS.OBJ/item-13","source":"a99f0a321f61f39c3fe9441883bb6e95a6711dac51991a0988a641f46031274d","ko":"맨손"}
+{"id":"STD.SUBS.OBJ/item-14","source":"cfaece25fa24d0eaf2a3fc5c0d145cb062fe0d6f650719f02d955a61c2d729a0","ko":"단검"}
+{"id":"STD.SUBS.OBJ/item-15","source":"7be907e93ddb05371c32ef16f36e87fc6f084ce8ab6218b431f81f528a9ce49f","ko":"철퇴"}
+{"id":"STD.SUBS.OBJ/item-16","source":"3f99e19d1353ada0d63fce05dba3cd5ee929799613fadf7ff28bf8eadcab7085","ko":"도끼"}
+{"id":"STD.SUBS.OBJ/item-17","source":"21c181dac4a337568149134df7ddf40ebd6dec9998f7fbcb67fe3172b2becb3b","ko":"활"}
+{"id":"STD.SUBS.OBJ/item-18","source":"6ba09deebb1ea1490383b67097911824ecfc0383dc1cce2a969315ef0c584f32","ko":"검"}
+{"id":"STD.SUBS.OBJ/item-19","source":"d962b0413c1983175ad1d50cbdc3b3b641edd72a151061cbca503e0f77b73979","ko":"대검"}
+{"id":"STD.SUBS.OBJ/item-1A","source":"dea2cac419e67692ac57c594ad487cf6a1620bc695ba0a97f41404ad97243822","ko":"광선검"}
+{"id":"STD.SUBS.OBJ/item-1B","source":"7188f133a1f0f79d07ccf239b4984a1ef45d7365a6f19fbe107a426e020a419a","ko":"페이저"}
+{"id":"STD.SUBS.OBJ/item-1C","source":"02a98acf82a28a0859b301c4569fd482fea8c99dd733420e21a0126dc5f0bf56","ko":"쾌검"}
+{"id":"STD.SUBS.OBJ/item-1D","source":"acc1e31426e0bd64ffc5cadae70c8f4cf80e2028959a27694a60e7af7fe50f39","ko":"맨몸"}
+{"id":"STD.SUBS.OBJ/item-1E","source":"eba7c2f970e3a80be9c9096702ef65c324af90b02ed4d173b4884070dd08101a","ko":"천옷"}
+{"id":"STD.SUBS.OBJ/item-1F","source":"6ca6d2ae6cf18a7d3ebb1ca2f0affe76fc46629a03be179977d9f85c03d5437e","ko":"가죽 갑옷"}
+{"id":"STD.SUBS.OBJ/item-20","source":"6719919ef8718ac963b3d9654c8af86c50d0506316174b165598bccf8e588531","ko":"사슬 갑옷"}
+{"id":"STD.SUBS.OBJ/item-21","source":"06645d27b92ef0c0717c86487a35c5b881a7434bebf2ff814f698642add5db97","ko":"판금 갑옷"}
+{"id":"STD.SUBS.OBJ/item-22","source":"b4a9cb97c1b5027ba898420e16e5b51fd9f06891fecaf8fea4c1a82a5e2f10ae","ko":"반사복"}
+{"id":"STD.SUBS.OBJ/item-23","source":"502179620316145ea5ae6f3afd5f9ea12fe0b4830c6ca3b93faf1e1674540253","ko":"강화복"}
+{"id":"STD.SUBS.OBJ/item-24","source":"258e984a0f445d6855e3084e6343648258665bd4effdcab65bf311dfe01a8243","ko":"없음"}
+{"id":"STD.SUBS.OBJ/item-25","source":"a23f77054171793161059f8295848abb554036710c9c8a58b35b5069b543a8b8","ko":"빛"}
+{"id":"STD.SUBS.OBJ/item-26","source":"18464572288ace2d608a55944dcfb3dcb3034f4982e3beff9331871e0a0b8724","ko":"내려갈 사다리"}
+{"id":"STD.SUBS.OBJ/item-27","source":"cc264bdc7b8e738a171335c6a8e339f7b184d5b7373292879866ff473fa7967d","ko":"올라갈 사다리"}
+{"id":"STD.SUBS.OBJ/item-28","source":"9a595b5b3fcf01c3b0661a81bdf262aa57bf404d0ef7a13d18abf9f6c4ddad09","ko":"벽 통과"}
+{"id":"STD.SUBS.OBJ/item-29","source":"38c4ea7cf11d2726d6b01a0fee592c165b9aac0a9ece6c9cab2f7e5ccc627cdb","ko":"지상 귀환"}
+{"id":"STD.SUBS.OBJ/item-2A","source":"44a355beebc39b0fc23eb2765c2e38d406faeb2ccfcc755af6963d37bced23d9","ko":"기도"}
+{"id":"STD.SUBS.OBJ/item-2B","source":"3089ab48625fd404ed380368be23f5273bbed94058094696ecccf66097fd77a7","ko":"마법 화살"}
+{"id":"STD.SUBS.OBJ/item-2C","source":"4a440b0fef8dbf6c67606b7681a6126cde42806638882d4e66d1073c4e5feb36","ko":"순간이동"}
+{"id":"STD.SUBS.OBJ/item-2D","source":"381bcfd34c4aeebc84260f1ee7012f2680a4516518d49eee0095c4e07b851b2f","ko":"즉사"}
+{"id":"STD.SUBS.OBJ/item-2E","source":"088883134ff41860074eea066d4035ad67791fe19f9d14719378aa905cc17c54","ko":"반지"}
+{"id":"STD.SUBS.OBJ/item-2F","source":"e04cf8700e7862c1283f2afa82142c76216e845f75e7e21756d1a2ad2f1bd4b3","ko":"마법봉"}
+{"id":"STD.SUBS.OBJ/item-30","source":"7ae211a021b097650685f8adc86fc4184f2b22e6a0346ac3757c64f6c4da8ea6","ko":"지팡이"}
+{"id":"STD.SUBS.OBJ/item-31","source":"3eee00e8cd821c1c47ccced5807af68ae47378326e6f97c6b5e82ff809021da1","ko":"장화"}
+{"id":"STD.SUBS.OBJ/item-32","source":"023a4402b6b8bc932763c4b81d6d2fef82e0116b5d4662d24e15a093a5fdeb8e","ko":"망토"}
+{"id":"STD.SUBS.OBJ/item-33","source":"99b102a16266133161eca01ee8115a87950e084e723e26eec6dad3003b885aa4","ko":"투구"}
+{"id":"STD.SUBS.OBJ/item-34","source":"fec0a396905e6349a4642a65be6a96e21d523d95d94ec10d0883664a4dd5d90f","ko":"보석"}
+{"id":"STD.SUBS.OBJ/item-35","source":"d44d1b2f8be47daee25a04f072c656476d2f8a6cdbe80ef01171507fac3d0f91","ko":"앙크"}
+{"id":"STD.SUBS.OBJ/item-36","source":"db22f524e86cf6e9973f34fc5291fc97dd7108fe4ed3ed392dd7d4cf7e842cc8","ko":"붉은 보석"}
+{"id":"STD.SUBS.OBJ/item-37","source":"61d787f91f171b4e022ce37762fe29825125ac69e1da008a9f2dfa0de0c806a2","ko":"해골 열쇠"}
+{"id":"STD.SUBS.OBJ/item-38","source":"9fdaee45fcb75b0478d94d2d8c0061748853bb58acddf2c18843c0367e11356d","ko":"초록 보석"}
+{"id":"STD.SUBS.OBJ/item-39","source":"892582f18a892d905d0de2b300512f953851684c045f02365184a20e030ea956","ko":"황동 단추"}
+{"id":"STD.SUBS.OBJ/item-3A","source":"110e4e45cd8383784e393a0a420a1e8f3f1d66d6e132471ee9e6119dee63c2e4","ko":"푸른 술"}
+{"id":"STD.SUBS.OBJ/item-3B","source":"78817834d6e7680db029dde63027950b98282960c4c8cda0972ccd6248b51061","ko":"기묘한 동전"}
+{"id":"STD.SUBS.OBJ/item-3C","source":"af312bb5f839a8d2dfd62246c85c375c958fe01d13ef1433fc67fe949a1eaa13","ko":"초록 우상"}
+{"id":"STD.SUBS.OBJ/item-3D","source":"57ec9d1e3597d6335db8f54ba529c177185556f067b6eacc7ff3c1355afb55b1","ko":"트리리튬"}
+{"id":"STD.SUBS.OBJ/item-3E","source":"61c37e1816d4cc5b0c5931b0af94107c65fc1025854a19467acba937ee5c0349","ko":"힘"}
+{"id":"STD.SUBS.OBJ/item-3F","source":"84099b62549ead3bbdb44a9320ffbda832e703278d9c6d4dc758f43f1e241cb9","ko":"민첩성"}
+{"id":"STD.SUBS.OBJ/item-40","source":"682c63532a0149191c5eebf4d661b7e3b9da0101a6507766487127f18ce9a2b2","ko":"지구력"}
+{"id":"STD.SUBS.OBJ/item-41","source":"fcc72b3c4e14ae41798eb3f541657a8063addc99832cce0f0b2c63280dfa1b17","ko":"매력"}
+{"id":"STD.SUBS.OBJ/item-42","source":"acfde3723481d0c0becef38e91d4a81d65fad894e00d97030d0f43f0e72392fe","ko":"지혜"}
+{"id":"STD.SUBS.OBJ/item-43","source":"831d1a9c524635687dbbb83f5b2a79d325e53e8fd237fc7ac95d09aba945a900","ko":"지능"}
+{"id":"STD.SUBS.OBJ/item-44","source":"c9194069c023e328c6b5de6b0569eaae9472c68efea2959e16aae8ddfe275776","ko":"인간"}
+{"id":"STD.SUBS.OBJ/item-45","source":"46763d67541e74aee9fe8831a9eb5c5efd5308a6ae23960e1d9df51434a4bd08","ko":"엘프"}
+{"id":"STD.SUBS.OBJ/item-46","source":"e847ac1a10d5db57e06b1ba8b877c4d25e6bb7b623fa97f6655795dee0017841","ko":"드워프"}
+{"id":"STD.SUBS.OBJ/item-47","source":"5c3d76d459327ca73b92911b589585cc2476f842db10370d76ba5d2afe31d0c7","ko":"호빗"}
+{"id":"STD.SUBS.OBJ/item-48","source":"d68a6c20466c38d3cca1f72327b52567a3b5443722d8d12a9b42857ef3e458b6","ko":"전사"}
+{"id":"STD.SUBS.OBJ/item-49","source":"e289a37aff183dc28b0fd578d9cf113e98301b1dc8bef1bde8f698892bfbabab","ko":"성직자"}
+{"id":"STD.SUBS.OBJ/item-4A","source":"4779ba52c3c2f35fd6c6b97524e3860e379f62a376f3b7b28746299e806eb354","ko":"마법사"}
+{"id":"STD.SUBS.OBJ/item-4B","source":"6e70ab9b4f8f6001de31f6affe4363810af9726829792a699ec772dafdc10aa5","ko":"도적"}
+{"id":"BIOS.SUBS/9BF3","source":"1c3a50d4a09fea838d2959681f2d418a90edea2bf8b3ed4b1ee0cc4f18a9a544","ko":"(플레이어 디스크 삽입)"}
+{"id":"BIOS.SUBS/9C31","source":"f0798345b39f12acbe5499fab0cfe02cc819681e7dbc617a2e4b154c7f5d0872","ko":"(은하 디스크 삽입)"}
+{"id":"BIOS.SUBS/9DB8","source":"a0774f14990ceb8ec8811ea10c38fd9dfe53414f120c1494965d798b31ded16e","ko":"상태"}
+{"id":"BIOS.SUBS/9E15","source":"bbf717a43823f9ea0e061a7cb61a1c4cc563e95e1dec1ac1f068f8efabdb8ca9","ko":"레벨 "}
+{"id":"BIOS.SUBS/9E4B","source":"c567a8833d5feab6d7b1542c66ab5dc59697ab5ab1da9b7d92879cb54cabeba0","ko":"\r\r 무기: "}
+{"id":"BIOS.SUBS/9E67","source":"dda2cb019b60cde9c4968abf7bc73e2da3767032e50ee454c81459201fdcf704","ko":"횃불-"}
+{"id":"BIOS.SUBS/9E79","source":"3e6a3b39e0cd6e50d0af29bdf064320677bf74e11a1a89575a51db02ac508799","ko":"\r 갑옷: "}
+{"id":"BIOS.SUBS/9E94","source":"ddc48787371d87bddee53b568959783bff54c4a839fbe0770602b2fe5cf9759a","ko":"열쇠-"}
+{"id":"BIOS.SUBS/9EA3","source":"a9ed542a7da69a8ddd2f88b4c3b2b4ad894cee1a97709505d631799368391c15","ko":"\r 주문: "}
+{"id":"BIOS.SUBS/9EBE","source":"d769e01d3ffdcf703894804136c841e682389eabf205d9055f731e2e4abd9dbf","ko":"도구-"}
+{"id":"BIOS.SUBS/9ECE","source":"b78d51c1eb61c4f56d265c9b893fea51f6001ab7f12b6c0fa1613c4d077055b7","ko":"\r\r        힘-         민첩성-         지혜-\r       매력-         지구력-         지능-"}
+{"id":"BIOS.SUBS/9F3E","source":"0e1a3f70a29426c2b29ee647736a186dd00ace44c4d83d3fe65f783aa1c70b3a","ko":" 무기: "}
+{"id":"BIOS.SUBS/9F54","source":"4d7c9cd2381d4a109a976d02ce9856ea7591a45a03823236921bfaacd7e1c32c","ko":" 갑옷: "}
+{"id":"BIOS.SUBS/9F8C","source":"f6f7162919208aa89b2c463a6730679957d1e51e2c9102b4c42e089a7cb41fae","ko":"-"}
+{"id":"BIOS.SUBS/A007","source":"f3c6494b74e1b61d2704a6396481868c10178cef114e61e123c159b89bc308a2","ko":"  소지품과 주문  "}
+{"id":"BIOS.SUBS/A048","source":"7ab814225a1530de3145dbc9c609748112d3935c67525ac9f000cd0b0f0aaa88","ko":"-"}
+{"id":"BIOS.SUBS/A07A","source":"9a794f546945c16810d39b2728c575b2aee99fac7378ab3565effc04ab45efab","ko":"-"}
+{"id":"ULTIMA.II.OBJ/5025","source":"31bbee83c0efaf2ca50ab4f1eae6c5dcd4a4334707012234ae26b3452b34e0b4","ko":"디스크에 인물이 없다"}
+{"id":"ULTIMA.II.OBJ/50B8","source":"26ccea465770404bf04161e1e9156460788cbcbf037a0439ed8f7bbb775976db","ko":"명령: "}
+{"id":"ULTIMA.II.OBJ/50E0","source":"8865590ca2264878a709a4b0f2ffb35b873e72b8e53772ffbe1198b56301c143","ko":"Z"}
+{"id":"ULTIMA.II.OBJ/5126","source":"20bfd6e260aa5b522122e4d26125d2a5c137cb1bbaa3f2f756e32a7b12fa9dab","ko":"대기"}
+{"id":"ULTIMA.II.OBJ/5165","source":"38ff5d39a7e6fc7c4728c3eb56521ca615f9b750375b5bce6273b843dce60bb2","ko":"대기"}
+{"id":"ULTIMA.II.OBJ/5176","source":"f69e5767e3e998d1c43e905b114db380dc6dede4fdf824c0b6ef1e0e5890a9c0","ko":"북쪽"}
+{"id":"ULTIMA.II.OBJ/5196","source":"b39ede13cd34431971d3f58bf7c7f38b03e873073a95bfc376e75cd8bf631c20","ko":"남쪽"}
+{"id":"ULTIMA.II.OBJ/51B6","source":"776fbd954007128b7ef0a4efc144c209f564e2e3ccd3e4f01251df5d2d18dcae","ko":"서쪽"}
+{"id":"ULTIMA.II.OBJ/51D5","source":"522fa3ac7ffd64ea53b33179d00fdd97b9b5bb1a5cca2b32741077e6ca50285c","ko":"동쪽"}
+{"id":"ULTIMA.II.OBJ/5204","source":"8aecea52b645636d4433ea579ec6fdbfb4df2a84a91c3e56294ec3d38fa4e9d5","ko":"--갈 수 없다!\u0007"}
+{"id":"ULTIMA.II.OBJ/5440","source":"9a1524de41d76439e86ad1cb0622dbcf53b7c210a204c488c68fcfc60ef66776","ko":" 사망!\r"}
+{"id":"ULTIMA.II.OBJ/5580","source":"e0f0f3ae0dabb46746c2b6c630b769b3e99ddb9ab8ca55d3549b6e5bdade6cb6","ko":"다리가 마비됐다!\r"}
+{"id":"ULTIMA.II.OBJ/55A9","source":"b16bb9f030d1c0026e0d21291227dfd17a1737fa8bd98ea40ad2bb64928b3a24","ko":"마법 장화 덕에 살았다!\r"}
+{"id":"ULTIMA.II.OBJ/55CE","source":"f363a85306d46ad694ebee3f5764f9f53f35a071744fc3685a8561d02844126f","ko":"팔이 마비됐다!\r"}
+{"id":"ULTIMA.II.OBJ/55F7","source":"67d6ac76e86d7d724bbde4c6bce531ac2bd5728a2e03600ac9835cb260876017","ko":"마법 망토 덕에 살았다!\r"}
+{"id":"ULTIMA.II.OBJ/561C","source":"a6d583c76c6757d3ff1098845e1ae509a475e6bc084f79e63f93cd987d246724","ko":"마법 화살!\r"}
+{"id":"ULTIMA.II.OBJ/5648","source":"2e01ed2308440004d1af91ed3f2bb3acfdfadd7d5930049ccd4c71a6014ffde7","ko":"수면 주문!\r"}
+{"id":"ULTIMA.II.OBJ/566E","source":"76c780e01c04804230d4354f4b066c061e4ce743d095599478a57686c76c0159","ko":"우상 덕에 살았다!\r"}
+{"id":"ULTIMA.II.OBJ/568A","source":"8aa9246e00f2a42140eda83cb6fe4690c463e3484e232339e9bc626ebc41eb0b","ko":"미낙스의 외침: 죽어라, 바보야!\r"}
+{"id":"ULTIMA.II.OBJ/56E5","source":"9e58a57d4aa0aec89f541c71293d5dae627d3c1dae01bffc40b8cd11bca90eb3","ko":"도적이 뭔가 훔쳐 갔다!\r"}
+{"id":"ULTIMA.II.OBJ/58BC","source":"8aaeaf7694ddb4a282069e065034f21432461e4d5aa9c30bba4bcb9c197c395a","ko":"깜깜하다!\r"}
+{"id":"ULTIMA.II.OBJ/58D2","source":"b249e83b69d7bf7518308a790c1937586d35eba3b6b29b65d62e674cb21dcfed","ko":"횃불이 다 탔다!\u0007\r"}
+{"id":"ULTIMA.II.OBJ/59C5","source":"c849ef6badc19e7322fe9c57eb22b327ef9fbf8a2f20166b286d53ebbf1ebe86","ko":"바람에 횃불이 꺼졌다!\u0007\r"}
+{"id":"ULTIMA.II.OBJ/59EA","source":"09ce23263820c08c8f6266790f8687c26cd68d0e40538e5169694fa2d23345d8","ko":"그렘린이 식량을 훔쳐 갔다!\u0007\r"}
+{"id":"ULTIMA.II.OBJ/5A1D","source":"c7633246848c7a19a3043fc20823362b925af26a599cdd2fb3c80558b3f90f2e","ko":"강한 마력이 느껴진다!\u0007\r"}
+{"id":"ULTIMA.II.OBJ/5B6C","source":"0b486b65a03204499016b686764d832ce5d7e7dcf07ecd59cba06275214d0049","ko":"주점에 잘 오셨소!\r1-술 사기, 2-팁 주기 --- "}
+{"id":"ULTIMA.II.OBJ/5BAE","source":"5bbd5a33a09d4e209e222739389e6d5bbaf599725f21bd79512ccd7480c31567","ko":"자, 독한 걸로 한잔하시오!\r"}
+{"id":"ULTIMA.II.OBJ/5BD5","source":"43d32b45c5adb05994341d8eb0a94d910d585750bf9e5496f90bdfded70c771a","ko":"팁을 얼마나 주겠소? "}
+{"id":"ULTIMA.II.OBJ/5C06","source":"4bb92102cb6cefb6d0f690be2ca634baa268ef9b2917fcf806453731cf4691dc","ko":"주점 주인이 말한다:\r"}
+{"id":"ULTIMA.II.OBJ/5D0E","source":"26e9014e4e92f16bd9e3b66afbd90eaae8d19e16ea6ed08c35ee8c8e64a86b2f","ko":"식량 100개의 값은 "}
+{"id":"ULTIMA.II.OBJ/5D32","source":"ee31bad19d7f67151efe70fd7e7e68c64d09e7f9f5636141093cad333fa78e5c","ko":"\r금이오. 사겠소? (Y/N) "}
+{"id":"ULTIMA.II.OBJ/5D56","source":"208824cb63efc8f230b338a2bfbe492fce972c576a99ff9309d7b7c04f9964c1","ko":"아니요"}
+{"id":"ULTIMA.II.OBJ/5D5F","source":"00fe2a38b6965ecb2440440edfabe1be23b2f66fef943820279d40cb5347ebb2","ko":"예,\r양파 빼고 포장해 주시오!\r"}
+{"id":"ULTIMA.II.OBJ/5D92","source":"bc4cef45656c5952290e64e73e05faad1e000bf28a48e55d0b992de998452f94","ko":"고맙소, 또 오시오!"}
+{"id":"ULTIMA.II.OBJ/5DB9","source":"49241d145b3fbeeaa6097c1555df3b3b54a2c9b9e3b85fda2590bc981c35cb6d","ko":", 그대는 성직자가 아니오!"}
+{"id":"ULTIMA.II.OBJ/5DD6","source":"dec3e46c237e0db320e263ddba45e671cb143d6ce54b3e8257fe0414da0097bd","ko":"어서 오시오, "}
+{"id":"ULTIMA.II.OBJ/5DE9","source":"c8fbde13b9eb17837a82559769ed1dc762ee004d43515fe29f01f512f6401cfe","ko":"형제 "}
+{"id":"ULTIMA.II.OBJ/5DF8","source":"939b2302e8d8a35d2d1be6efc4886a67a3561ce47e08001f9c51bda74c3b6529","ko":"자매 "}
+{"id":"ULTIMA.II.OBJ/5E06","source":"5618be8c6cb77dda47b9c683a0d6edfac526f8189dce6ee56956f3fc08ec9813","ko":"\r1-빛, 2-하행 사다리, 3-상행 사다리\r4-벽 통과, 5-지상 귀환, 6-기도\r무엇을 찾으시오? "}
+{"id":"ULTIMA.II.OBJ/5E5A","source":"b8f98d9db5efd754aa2c891b7f528c654be61eeee44fc92d7d6400fd6ea5242c","ko":"빛을 따르시오, 벗이여!"}
+{"id":"ULTIMA.II.OBJ/5E7C","source":"d1c49df57a7ef9ae3071e03f1c4e24d62494e6e1456e3c5291c3933d55dc072e","ko":"주문 "}
+{"id":"ULTIMA.II.OBJ/5E8D","source":"4daf7caa5069e21303ef1b014067eb3f7374bbc0946016ee5d4ed71ce64743cf","ko":" 5개에 "}
+{"id":"ULTIMA.II.OBJ/5EA3","source":"3a83c443fc8b899dd55439e86a886f5713e7a3f070c38cd86d7b2d8c7e521441","ko":"\r사겠소, 벗이여? (Y/N) "}
+{"id":"ULTIMA.II.OBJ/5EC1","source":"8b666a6b86e25bbc6547973f6505737d57e6ed84bc0841c0e14ef8fe52b890e6","ko":"아니요\r미안하오. 잘 가시오!"}
+{"id":"ULTIMA.II.OBJ/5EDF","source":"7eb2389c23502a6f4038cfc9bd38204227b6f01cd5e738c631e475ed51af2df8","ko":"예,\r5개 사겠소!"}
+{"id":"ULTIMA.II.OBJ/5F13","source":"74fb65ae803867698f3918f8862f042933bba29f4197ef71ff337efcc8c2153e","ko":", 그대는 마법사가 아니오!"}
+{"id":"ULTIMA.II.OBJ/5F31","source":"8bded0b1c47f36622aaf5410ec7f473e01534ee1f17ed6c91b4fdced3ba1f3bd","ko":", 만나서 반갑소!\r1-빛, 2-하행 사다리, 3-상행 사다리\r4-마법 화살, 5-순간이동, 6-즉사\r하나 둘 셋...? "}
+{"id":"ULTIMA.II.OBJ/5F93","source":"6ab7395674fecfa7e01cb311d67d1096e903aa24bbfddf2d1f7cd9cde0213365","ko":"\r행운을 비오!"}
+{"id":"ULTIMA.II.OBJ/5FB1","source":"bf8275d9c4d884ecccd7bc7ee5f12dcbfe570f1faf28a9d09700f828f26eebb8","ko":"주문 "}
+{"id":"ULTIMA.II.OBJ/5FC2","source":"964c3dc4421205cfb42eb3e52c95c31ec276787004e047cf9567e5f88e662ced","ko":" 5개에 "}
+{"id":"ULTIMA.II.OBJ/5FD8","source":"5a9ec6d600f83af8af5410d33fc4e61e7879718813858cead5d50a0f5267c73a","ko":"\r사 주시겠소? (Y/N) "}
+{"id":"ULTIMA.II.OBJ/5FF6","source":"a141d5c49f3192524e14e2ccf3ecf2923771aadf48c4901ce9f81065be8d7690","ko":"아니요!"}
+{"id":"ULTIMA.II.OBJ/6000","source":"a7b8e509c029cba3dac34ce4b02cea8b6904a68407c9dbf5b50ade347e7e4fae","ko":"예\r"}
+{"id":"ULTIMA.II.OBJ/6018","source":"6c6c5b423c920b17e9be32367816bb41b83e7d8932052209a56d04639fdff419","ko":"안녕히 가시오!"}
+{"id":"ULTIMA.II.OBJ/6029","source":"4e671c41afde9cae0851f12f65f98547e476c41c01095c49e96435c7a34339e0","ko":"오랜 여정에 지혜를 얻었지.\r금으로 단서를 사시오! 얼마요(*100)? "}
+{"id":"ULTIMA.II.OBJ/6269","source":"05ab22a8f2038081fa01ecec805d6398a327ba2e980a3b8563c4418d23dd33b9","ko":"       갑옷 가게\r1-천옷, 2-가죽, 3-사슬\r4-판금, 5-반사복, 6-강화복\r어느 걸 보시겠소? "}
+{"id":"ULTIMA.II.OBJ/62DA","source":"0076e8934b73a77ec0f36d3674a2f273b6e06947ca00839f4ec97eca886fba0f","ko":"들러 줘서 고맙소..."}
+{"id":"ULTIMA.II.OBJ/62FA","source":"fb45de93fc3e332b0f7ab0484ba8a95b0fd8d25c063cd269a96e55de0f50f713","ko":"아! 좋소! "}
+{"id":"ULTIMA.II.OBJ/630F","source":"65a5054e7999670a136c0f08bde3efc7308886de6c38422d1558b5eeeb4562e6","ko":"\r그대에겐 단돈 "}
+{"id":"ULTIMA.II.OBJ/632F","source":"335a696d7735c383e8f895af0c2211e32bfd62b74ffae9db0da2408f5b61f81e","ko":"! \r어떻소? (Y/N) "}
+{"id":"ULTIMA.II.OBJ/635B","source":"5ecb667607a7c81eed660fea08853be8e7a9fb5fd53f84e47f7f1349f41c306a","ko":"뭐, 할 수 없지."}
+{"id":"ULTIMA.II.OBJ/636E","source":"3e2e1c61f6aec16c1480a032feea589044675640b7ee86d0df43f014fdb519b0","ko":"팔렸소!"}
+{"id":"ULTIMA.II.OBJ/6387","source":"d364021d93693b018a6ed2811ab92553220d3d660c9866f001acbc0869c2cf27","ko":"       무기 가게\r1-단검, 2-철퇴, 3-도끼, 4-활\r5-검, 6-대검, 7-광선검, 8-페이저\r어느 걸 보시겠소? "}
+{"id":"ULTIMA.II.OBJ/63EC","source":"7ab84ccda5bd248f961138a1e9db00c090ef0ab315e1066cce723173cb1a4a13","ko":"들러 줘서 고맙소..."}
+{"id":"ULTIMA.II.OBJ/640C","source":"9db8bee0efb5d0dff5b9427836f35231f82a866acdb7385a527b7bf7f8323d97","ko":"아, 좋소!"}
+{"id":"ULTIMA.II.OBJ/6432","source":"25c6ba448db6c9543444538e95c121df6671da81b1e5a9089e083bde92d57146","ko":"\r그대에겐 단돈 "}
+{"id":"ULTIMA.II.OBJ/6451","source":"452c085735ba726f80dcdfad5348d404a917fd64325e857ddd98a27e262c0e1c","ko":"! \r어떻소? (Y/N) "}
+{"id":"ULTIMA.II.OBJ/647D","source":"98710398a59bd75e10250b3f9c36d8a1347ae698bea67ad96bb630598da5f12d","ko":"뭐, 할 수 없지."}
+{"id":"ULTIMA.II.OBJ/6490","source":"45c5fa5064388695eb65d9c09b4eb2a3ba1379bd276f3ab7bfdf9b2ed0d4725e","ko":"팔렸소!"}
+{"id":"ULTIMA.II.OBJ/64A9","source":"f25d70bf6ce05bf2963d6fa781ae3db07e3986bec899c3f5d13aa38686a68c4c","ko":"탈것 가게에 잘 오셨소!\r말 한 필에 "}
+{"id":"ULTIMA.II.OBJ/64EC","source":"cada0ea46e3ea9e253d7ebcea2dbba3ebe1a121b633ed5e249ed9926d3445094","ko":"\r금이오. 사겠소? (Y/N) "}
+{"id":"ULTIMA.II.OBJ/651E","source":"4059c74ce395b0d31f40a57d49f81c2d4193a31e90fa4c0c066891d87a98ad28","ko":"\r알겠소. 잘 가시오..."}
+{"id":"ULTIMA.II.OBJ/6539","source":"bd7ef901350bfa90be30f4737b3947fdcc0cefe63a90a769b57560cc38e47aaa","ko":"\r힘차게 달리시오!"}
+{"id":"ULTIMA.II.OBJ/65A1","source":"7f97a7fa63322ee6de86947269eb8baa6901980852973e55f782af42fab71464","ko":"그만큼 가진 게 없다!\u0007"}
+{"id":"ULTIMA.II.OBJ/6714","source":"90e2251c06c9a3d3e4a3f04679c7f660796728aff4ecfc7a2c8957a65b7c0df0","ko":"\u0007-잘못된 명령!"}
+{"id":"ULTIMA.II.OBJ/67F9","source":"8cf0943ca7298dfeb2fa3f774ed1da0723f4232ec7bd92038bba6a4500018ef3","ko":"\u0007대기"}
+{"id":"ULTIMA.II.OBJ/681B","source":"94e419e5767832c366d91f941b919074de89a36d78a220afc515bd14ae4e1754","ko":"북쪽"}
+{"id":"ULTIMA.II.OBJ/6827","source":"98ab36eb111b761139630fd3dff6c0eb3a23e2fb4e77adf454e22c5d436e458a","ko":"남쪽"}
+{"id":"ULTIMA.II.OBJ/6833","source":"62e2abd43c57acaad0fa6d6aa89997a596f78bb05880b95a4c8b6ad90d0c5f26","ko":"동쪽"}
+{"id":"ULTIMA.II.OBJ/683E","source":"7abaf28b10143f6bf0989e22f592d33500e052f885d3ce5ddbca19f47515f500","ko":"서쪽"}
+{"id":"ULTIMA.II.OBJ/6A42","source":"442eb6a2fc13365b1dfab401afb60bbc8be17fbc58dcb7142e5bf66578ac53f0","ko":"\r반지가 역장을 막았다!"}
+{"id":"ULTIMA.II.OBJ/6A66","source":"d58d606ea91553f574be192d98602f1008e42dc1ee8ae09f98768f7d9d3ca066","ko":"\r역장에 1000 피해를 입었다!"}
+{"id":"ULTIMA.II.OBJ/6AA6","source":"7ec1383f9c1f7f3baea6ecc5e66608c878c971a02219d8525005456ac3356204","ko":"--마비됐다!\r"}
+{"id":"ULTIMA.II.OBJ/6CB5","source":"dfcd00c8f773d91b513cd7c4ca47baf23189edd6fbcc96878b07d56cbce4ea21","ko":"명령: "}
+{"id":"ULTIMA.II.OBJ/6CC2","source":"512e93c6771f134302fc1ac274be9f759bea5b415fd0766dfd1347e7b3a7b01f","ko":"Z"}
+{"id":"ULTIMA.II.OBJ/6CD5","source":"7b79303bfd53f11c890baf1bbf94619368064cff980320febfa547efe0bbb3be","ko":"명령: "}
+{"id":"ULTIMA.II.OBJ/6CF9","source":"98c8f4f90d55275468c82012ef218dcb14b975f70e6ea223c917946197fcd814","ko":"대기"}
+{"id":"ULTIMA.II.OBJ/6D2D","source":"ccc9d1ede69e730956246a364a9a95c34da7a70bd252f4fd2fc0b7873952b907","ko":"전진"}
+{"id":"ULTIMA.II.OBJ/6D3E","source":"1295252757765c2c87952db6a267c4a53a6496d4af0788b61c17ad7867d53549","ko":"-막혔다!\u0007"}
+{"id":"ULTIMA.II.OBJ/6D78","source":"49de172f18d7835c35518de8dc23b72e5aa218c0cb1c294c1f352f49f619d999","ko":"\r으악! 함정이다!\r"}
+{"id":"ULTIMA.II.OBJ/6DB4","source":"2ffa15562ef949b9dba65be8c491493623bdef14af67335246769aac6ecd85d3","ko":"도구로 빠져나왔다!"}
+{"id":"ULTIMA.II.OBJ/6DDF","source":"42f6d336fc2d8a3856ddbbad0215119dc456020ca873e2e7489f5cc404f7ea1c","ko":"왼쪽으로 돌기"}
+{"id":"ULTIMA.II.OBJ/6E05","source":"4537e4d540401fcf36868c817e1975aceb37b3f2ad610c3bcb89cfb68b3dd742","ko":"오른쪽으로 돌기"}
+{"id":"ULTIMA.II.OBJ/6E2C","source":"bfe3f98d6ceb11b8d680ea85d7f6281315db6f008f6715861c3934de0b9e5a10","ko":"후퇴"}
+{"id":"ULTIMA.II.OBJ/6E3D","source":"39ae4daa7c71667c1752c0efbd042c73d471f8ae8e61e66b918d10d67468a46d","ko":"-막혔다!\u0007"}
+{"id":"ULTIMA.II.OBJ/6E63","source":"ed6cf77e4eb4d3ea152f91c0fda62233c68de6d17b47a084c960a0a07be46dc0","ko":"대기"}
+{"id":"ULTIMA.II.OBJ/6F6E","source":"51b12b1dd45bb08699ab384d9f61cb24898df390753df028d80059e4799f0b5d","ko":"공격--"}
+{"id":"ULTIMA.II.OBJ/6F88","source":"c84022838c27a539d39e040e514a0eea0da44ebe475a23e8321dd8155a313e66","ko":"마비됐다!\u0007"}
+{"id":"ULTIMA.II.OBJ/6FBE","source":"8277bb6fcf77e35e39db41e090c1c3c31807b812fcd45721905254b4b43f52f5","ko":"--명중!!!"}
+{"id":"ULTIMA.II.OBJ/702F","source":"78291c540ec898d7d87141bf65005f04883e3e3efefdcd8dad71bb3c35620371","ko":"\r그녀가 사라졌다!!!"}
+{"id":"ULTIMA.II.OBJ/7111","source":"c6bc17b587d874a3361552ab0120dece69683a1eeb64600e9205abc9ca851343","ko":"\r처치--소지금+"}
+{"id":"ULTIMA.II.OBJ/7148","source":"c8efa3021db2a97f2cb29b096e6f0ed17bc76cb9d3b55cde5b363f410becb2c2","ko":"--경험치+"}
+{"id":"ULTIMA.II.OBJ/7178","source":"4b38ddf81198520c7c97a77d922b4d1993292c842343bb39eb5bc7dce12c40b4","ko":"--빗나갔다"}
+{"id":"ULTIMA.II.OBJ/71D3","source":"082dbbfa30edd9d1cf23a56220bc77e661ea32359f4a933278a1630b211a6558","ko":"명중!"}
+{"id":"ULTIMA.II.OBJ/7221","source":"81558cf466adc5efebd4bd48e297a12b9e0a56132cbb54e29691e64222abb5cc","ko":"\r처치--소지금+"}
+{"id":"ULTIMA.II.OBJ/7258","source":"a3606a85bf5ddaad735af75daf0ea39d1b4ecc2691513e704dfb728b92bf815f","ko":"--경험치+"}
+{"id":"ULTIMA.II.OBJ/7283","source":"415c725d2917991ced37fcf71e6f71f8eaa98957eac3ef421fca9935063bd962","ko":"빗나갔다"}
+{"id":"ULTIMA.II.OBJ/728E","source":"f6ffdec0a63c2763fc4cc4686f493741616f7444393c14c8defe3ccfc58d513d","ko":"탑승"}
+{"id":"ULTIMA.II.OBJ/729E","source":"021e1cb617420083bd25280c921b139f453dd6fa115f69cc0444976159d5bb33","ko":"\r\u0007다시 생각하라, "}
+{"id":"ULTIMA.II.OBJ/72DA","source":"d1e92a1c9ebc1334fa6a51bf204021adc636ba7549b527d9eb2f73fe9ae2399c","ko":" 무엇에?\u0007"}
+{"id":"ULTIMA.II.OBJ/72F1","source":"fd9ab27abb902497f74f535fbe6af40d80ee15e24466a3ff51be30b7d97b9b73","ko":" 말"}
+{"id":"ULTIMA.II.OBJ/730D","source":"824fd9772885b4fb521dd7f67a342bb5264572957ebaa6c935eefeb966040694","ko":" 배\r선원들이 그대를\r태워 주지 않는다!\u0007"}
+{"id":"ULTIMA.II.OBJ/7348","source":"5c0b808fc93dbccc81c6fcb559be7148578e423b20bb9775a97f73265a8639c6","ko":" 호위함"}
+{"id":"ULTIMA.II.OBJ/7365","source":"6f4a4009e3b7f903d648e36997be17c5b2fa07fc151b83ea9fdbe15f6b36d305","ko":" 비행기\r이상하게도 탈 수 없다!\u0007"}
+{"id":"ULTIMA.II.OBJ/738D","source":"267da34ac53b184d4e3a2226e01615ce3cb31a19fe7adc996ae215841bd3c86c","ko":" 비행기"}
+{"id":"ULTIMA.II.OBJ/73A4","source":"9784d92cfc19aa14377923d0f7afb9356b7d9e4f16c628056747b384c0ff0263","ko":" 로켓"}
+{"id":"ULTIMA.II.OBJ/73B4","source":"bcbe70e7e4d1b0ac52de1250288e73ca7ef9b2f9dd76807eddb511212fdf0ce0","ko":"! 금속성 목소리의 명령:\r앙크가 있어야 한다!\u0007"}
+{"id":"ULTIMA.II.OBJ/73FA","source":"65f3934e89d36cb910509e21594c6cf73a8373a9cd1fa54b23bd34068db6a1de","ko":"주문-"}
+{"id":"ULTIMA.II.OBJ/7415","source":"0a4ab678a80b72d94e82fe6569ffd1236b70f1773cf308484dfe3daeaebb63f0","ko":"\r마법봉이나 지팡이가 필요하다!"}
+{"id":"ULTIMA.II.OBJ/7441","source":"c7f2fbb82d55b1e03258743d43ad745342fd04fa6a23fb9eb5d2a07cbd025cf2","ko":"\r주문이 없다!"}
+{"id":"ULTIMA.II.OBJ/746D","source":"f7aa860ed4ef20bdb671b5f58a7d1a62628e7df9f7d9de4f7e048b4fbdcfb0f1","ko":"-실패!"}
+{"id":"ULTIMA.II.OBJ/74CA","source":"e0cfd57a7edd6e08dfb0a61e716caf4e021c561be36faf3032fa9a8061f29d2e","ko":"-실패!"}
+{"id":"ULTIMA.II.OBJ/75A8","source":"d5806ca5e41fe20a7d1b4492c6cf38bd62e3dfb826d6d51d516190574aaca865","ko":"내려가기"}
+{"id":"ULTIMA.II.OBJ/75BE","source":"0e795c0f2285925949c6bd4cc6106004bcc668ad5f5902345bbaf6ec3e4f501c","ko":" 어디로?\u0007"}
+{"id":"ULTIMA.II.OBJ/75E1","source":"3c4eb28384a4bf497d475e438dc135126cdb6dce71bdeff771f465fb85d63dde","ko":"진입"}
+{"id":"ULTIMA.II.OBJ/75EF","source":"2b66c499a55925a3ce34aae734d33fe863361b7850b1351b5419db793e8396b8","ko":" 어디로?"}
+{"id":"ULTIMA.II.OBJ/7602","source":"0ace42a80efcd5988a9e4f867174b6fa823b70fb5d95a13b0267693448a4a682","ko":"-걸어야 한다!\u0007"}
+{"id":"ULTIMA.II.OBJ/7646","source":"45946623b1611084b8d8a430057dd0eea58be5d1b35f1a9da0793ed27d8367fb","ko":" 어디로?"}
+{"id":"ULTIMA.II.OBJ/7653","source":"7b5b6c90328768b8a65689eb7f3eb191e5e73c559ee44284a04dda6ab3b45d33","ko":" 마을"}
+{"id":"ULTIMA.II.OBJ/7686","source":"4339552a9c112827edd4206a083441779c89c6f9fce05c50f2116a052f10f00c","ko":" 도시"}
+{"id":"ULTIMA.II.OBJ/76B6","source":"678084d55260554c9de2f14bfecb8253f75fbd8c30016c69f02825d779885acb","ko":" 탑"}
+{"id":"ULTIMA.II.OBJ/76F5","source":"38b104ab3f9b3a77d807a283c37e9175ba9c2be4eaacf32db4933fb87f109a2c","ko":" 성"}
+{"id":"ULTIMA.II.OBJ/7727","source":"8995a6a5196a14679fe6b5aa4266f2a3c23035c6c2bd7c54b824ddfa3786cbe5","ko":" 던전"}
+{"id":"ULTIMA.II.OBJ/7766","source":"6fcad6504c465ce82d7c5ea194a0555620e850e75f771e99e5c39da1047e8c19","ko":"-표지판 문구:\r"}
+{"id":"ULTIMA.II.OBJ/7789","source":"ef4792c56c600abfe622f370e4505d1ba60708e55be642af715e2143a19f09c1","ko":"연대: 서기 2112년"}
+{"id":"ULTIMA.II.OBJ/779F","source":"db73519a9ef70e5ed21861f2a2ad8086fbc936a8d9b9dc6be8bb134a7da3fdd6","ko":"연대: 전설의 시대!"}
+{"id":"ULTIMA.II.OBJ/77B4","source":"e6f5c08be3579f2cd9e287a305360ca49851d9749a4596990591de58629e1d35","ko":"연대: 기원전 9,000,000년"}
+{"id":"ULTIMA.II.OBJ/77CF","source":"9ae3a5b14da3c811f5e65f51eea390128d4d74cd124b85a519afbe572be253bf","ko":"연대: 기원전 1423년"}
+{"id":"ULTIMA.II.OBJ/77E5","source":"57657cde69a13fe777a6b8dc4a664481e1a6aab8252f892e2ed738d36b8244a9","ko":"연대: 서기 1990년"}
+{"id":"ULTIMA.II.OBJ/77FB","source":"3dab30ce1ea8f59c43edb269920785b42c1a2b38491a24e487d1636bf6dd5758","ko":"발사"}
+{"id":"ULTIMA.II.OBJ/7809","source":"96627430be8de28a687b97c92482e89c368776925be44051c34a1dc01d59c223","ko":" 무엇을?\u0007"}
+{"id":"ULTIMA.II.OBJ/7817","source":"ef2c37d691d2d8a2bdc00df79d67be00652c0d74e8c66d31d60cf5d307f29c6f","ko":" 방향-"}
+{"id":"ULTIMA.II.OBJ/7869","source":"a4563d6a1180922d6cf5cee4b42afaf1faa718cfd1ce559042e390362224ac2e","ko":"줍기"}
+{"id":"ULTIMA.II.OBJ/7884","source":"6406a30c90a5db8dad54f8ad19ad161b981b81f4147c956ef8fbc519ebd12f1b","ko":" 무엇을?"}
+{"id":"ULTIMA.II.OBJ/7891","source":"90bab119ff0c84b9f5fdb464a5a361c278ea9cd571f6c98877535c660e62e894","ko":" 무기"}
+{"id":"ULTIMA.II.OBJ/78B5","source":"740fa597e3c9d3fd56db6320621a5fd228e41caea79b3afa1c25cf3f6da1e561","ko":" - 비었다!"}
+{"id":"ULTIMA.II.OBJ/78C5","source":"dc37e78aa3c286708b105524cb4d0be6c4d60f9969064699a0b31f8a3c6fd8b9","ko":" 갑옷"}
+{"id":"ULTIMA.II.OBJ/78EF","source":"3957feceed29c37a4bbafe5902a2faf2e9bb668abfecdfc8092a1df30380130c","ko":" 무엇을?"}
+{"id":"ULTIMA.II.OBJ/78FC","source":"0afc3d44d3dd42625fb7c2c0f3d3b00037f157a803be29907b6bbbc998c927e2","ko":" 상자!\r내용물:"}
+{"id":"ULTIMA.II.OBJ/7931","source":"1499a59ae556c644f5b6e97677de75f83d0b98bbe1a88b4ea56dcfccab03780a","ko":" 금!"}
+{"id":"ULTIMA.II.OBJ/7968","source":"14f0a695277dda64444546d6583dbd7f96d13171c5518e6706fd4206c69619f7","ko":" 한 자루,"}
+{"id":"ULTIMA.II.OBJ/7971","source":"69ebb71e01188f85d8cb8af0d0ac80c344a9bbf4b585369f5c83728a644cb49f","ko":" 트리리튬!"}
+{"id":"ULTIMA.II.OBJ/7990","source":"eb3df79ab9674dfa72acd8f6ee3eee6e6b6e3455fdce3950cf91a13c9066f53d","ko":"초공간 뭐라고?"}
+{"id":"ULTIMA.II.OBJ/79A2","source":"73a8239ee3d36ab4b71e418060cfbb95c354fefee2a3ccb8096400f7923798da","ko":"횃불 켜기"}
+{"id":"ULTIMA.II.OBJ/79C1","source":"de46dff5020d48e093267cae699d7bebcd7c581fa5c3834c98387cba2ad29bf1","ko":"\r가진 게 없다!\u0007"}
+{"id":"ULTIMA.II.OBJ/79E7","source":"ddd014fc3005f883456932f1cf7f814a8265007db670e3fd5857f297db943da1","ko":"점프...야호..."}
+{"id":"ULTIMA.II.OBJ/79FC","source":"ca32fec2b4847bdc54230e28732e8fb978d4201c083eb3abb4e328da9457c83f","ko":"올라가기"}
+{"id":"ULTIMA.II.OBJ/7A10","source":"4ba6cebed9bd5822ea07306bab15df1f54ef330048c02ad8950e0e68a736ec1c","ko":" 어디로?"}
+{"id":"ULTIMA.II.OBJ/7A31","source":"436b93216508afc16a64344f262c736dc5fab078858b96680b5f5b3f2cf7c12a","ko":"\r층: "}
+{"id":"ULTIMA.II.OBJ/7AB1","source":"fdb5fc4ddb1ce4e859d50afaae23890794cceffb6a67139b3fd6e2f620ec6bcc","ko":"무엇을 발진시킬까?"}
+{"id":"ULTIMA.II.OBJ/7AC4","source":"4b864d3a334a4cf55427f10700428a43c2fc02c44e55be3fb5d02abf99ab4dc6","ko":"로켓 발진!"}
+{"id":"ULTIMA.II.OBJ/7ADB","source":"e5075eaa87e03f3f53314d6d968efe150cde70309b15d711244af06b073411d1","ko":"\r금속성 목소리:\r이 우주선은 발진할 수 없다!"}
+{"id":"ULTIMA.II.OBJ/7B13","source":"82124ec63081bdc78dc4de1db088a9e95e6d556c2ad4fdc8593aca1e450a3887","ko":"\r발진 준비!\r"}
+{"id":"ULTIMA.II.OBJ/7B7D","source":"87a7006be172a03f012cd192f0b83f3f4d4983f2bebcdea6247c34f0b7b8814a","ko":"(아무 키나 누르시오)"}
+{"id":"ULTIMA.II.OBJ/7BEB","source":"167f846a2284140e72bee0eff0d99fb71f74ad812bf811f40ce90804a1da5f42","ko":"비행기 이륙!"}
+{"id":"ULTIMA.II.OBJ/7C01","source":"6acf7eedd40a305ad7cb9480dfa46e3790b0b07a679bdd2a02daef0653692546","ko":"\r이상하다. 이 비행기엔\r황동 단추가 없다!\u0007"}
+{"id":"ULTIMA.II.OBJ/7C3E","source":"82b718daa12673956eab6efc924a03baacdde726b821bdb50434c091288c970a","ko":"\r명령: "}
+{"id":"ULTIMA.II.OBJ/7CA7","source":"e3f45022c0c0f856b65ea5d5a393d36998c4badd7cdce56bec7374697b6338fe","ko":"북쪽\r명령: "}
+{"id":"ULTIMA.II.OBJ/7CC1","source":"ed24e7e293f756167445805a0e42fe6c4f3ab2c0dcc8e6c0b0601e21f35ad7bd","ko":"남쪽\r명령: "}
+{"id":"ULTIMA.II.OBJ/7CDB","source":"1f1db24eb82a0faa29bc84be7829b80e79c7977d4e28d996544148046fa8a353","ko":"동쪽\r명령: "}
+{"id":"ULTIMA.II.OBJ/7CF4","source":"01c1ede76f4b67afff9c22efdfe1549d85079406e1e84a116c8af84dc3308f32","ko":"서쪽\r명령: "}
+{"id":"ULTIMA.II.OBJ/7D14","source":"dd01e195c8f71b1a47a128490e211a35a53708affba84fcc7c94185dd880f289","ko":"비행기 착륙."}
+{"id":"ULTIMA.II.OBJ/7D26","source":"e9eef283569b2b31f20cf40a0c6df294244917b213aa338b09b4c0c6c87ac422","ko":"착륙--여기는 안 된다!\r명령: "}
+{"id":"ULTIMA.II.OBJ/7D47","source":"e1078ce2024d6865a087da02959114326e4873c22cfd1f8c6f13143da95f8b42","ko":"준비할 주문 번호 "}
+{"id":"ULTIMA.II.OBJ/7D64","source":"2573814bb3e4ce71550ba3e1d73214b01f48376b45f564bf7af98c10c0e0f8ba","ko":"주문 준비 => "}
+{"id":"ULTIMA.II.OBJ/7D83","source":"aa3f7c0a7196bae6233affb571fccaca8b6ffa8c8fc97350b191ff8d9568f4f8","ko":"시간 정지"}
+{"id":"ULTIMA.II.OBJ/7D97","source":"afe5d063cdd5f39241b8851376bbe93eede761f998ea330fa06939e5d8469c23","ko":" 어떻게?\r그대가 아인슈타인도 아닌데"}
+{"id":"ULTIMA.II.OBJ/7DC2","source":"52ea9b19675e7e3fdb8199fb1e5cc859a436609a576bc2b39e56abbe15ea207e","ko":"\r동전을 문지른다...."}
+{"id":"ULTIMA.II.OBJ/7DE0","source":"591be8e91e59dd457cec63635d625b9f30cad44f6d9d01b06cd9c7f064752895","ko":"금 바칠 방향-"}
+{"id":"ULTIMA.II.OBJ/7E07","source":"01e902786759f68ad2c82fe421599d009d8ff23058fc3644d96e6acc7d199069","ko":"누구에게 바칠까?"}
+{"id":"ULTIMA.II.OBJ/7E1C","source":"b4834dfe90d60bab0c9225d7d2ac7e7f4dac21d48dad458c4d0b44fdcc89126d","ko":"얼마나 (*100)? "}
+{"id":"ULTIMA.II.OBJ/7E56","source":"bf91e2ba303dd8c5fb4b138284530deac1fe3988363da08c2c6cdf85fba9c403","ko":"정말 고맙소!"}
+{"id":"ULTIMA.II.OBJ/7E8B","source":"3997fad013e8a402ad589dd6bdcfa3c8c9a24e86da23d0f16bc657479539c606","ko":"에닐노(ENILNO)는 그대 것이오!"}
+{"id":"ULTIMA.II.OBJ/7EB2","source":"929a5accb6a339b56b3d91929ce6a296dc756608a79386797554536145e35be6","ko":"반지를 받을 자격을 얻어 오시오!"}
+{"id":"ULTIMA.II.OBJ/7EC7","source":"5da04b9bf90a60b2e02805bd82fca974cbab11ad76cee3b503a936af6eff3e50","ko":"반지는 그대 것이오!"}
+{"id":"ULTIMA.II.OBJ/7EF7","source":"ba8dfd64eeb3a2421f5722d512046d710c3a5fd488593842657e6efde00fc6c4","ko":"자, 받으시오!"}
+{"id":"ULTIMA.II.OBJ/7F2F","source":"69a8b8ec92c046de9bd1b504d6bed62af86520cf225423133d47120d87837c00","ko":"알라카잠!"}
+{"id":"ULTIMA.II.OBJ/7F3F","source":"de4003a497b3c5f73e9b4ec79d5d6cb12a1fa0876a5fcfaac56abd66e0ea4bea","ko":"대기"}
+{"id":"ULTIMA.II.OBJ/7F4A","source":"11bbbe33a6f0acb3bd3b6f36cc450bbcd2585752e51645c7f3ed6145c041adda","ko":"종료 또는 저장."}
+{"id":"ULTIMA.II.OBJ/7F65","source":"4e34af7a263ca42276bdc52bfe32ee0ce79643967840aeeda3a75d23d51507e2","ko":"\r야외에서만 가능하다!\u0007"}
+{"id":"ULTIMA.II.OBJ/7F81","source":"f488cdb6160e9f50cda6f4f52a7cd945fe4a207b0ce4577322267ab93099171b","ko":"\r지구에서만 가능하다!\u0007"}
+{"id":"ULTIMA.II.OBJ/7F9E","source":"18561d80089afa562ca04c0dde1ed2c0548999242b062be83a103adb25f0a9cd","ko":"\r걸을 때만 가능하다!\u0007"}
+{"id":"ULTIMA.II.OBJ/7FB4","source":"bf6c58241a3c5a5ac56da6ed9703f310d975abb108f1c5abf70686f6316d524a","ko":"\r잠시 기다리시오!"}
+{"id":"ULTIMA.II.OBJ/7FD1","source":"28f85cf54b8a962e4d7d1a0bb6fdf2bef4ecae0939fe605162593b48c2d79a35","ko":"무기 선택:\r1-단검, 2-철퇴, 3-도끼, 4-활\r5-검, 6-대검, 7-광선검, 8-페이저\r9-쾌검. 어느 것? "}
+{"id":"ULTIMA.II.OBJ/8036","source":"6e6e43ce33313a6d3ccebcfb840c1303638574f6b133109725fd2b07342e3b2e","ko":" 없음!\u0007"}
+{"id":"ULTIMA.II.OBJ/8053","source":"3e3a6d8e3010b75d70e36e1bd2994267634b96fd92e01d8b5f9264780c82c0b2","ko":" <-이 무기를 쓰기엔\r민첩성이 부족하다!"}
+{"id":"ULTIMA.II.OBJ/8081","source":"bcae645d2f9ead04a4dcc744d61af3c77c826cdeec837fc9ba8c2a9ba2c87dc6","ko":" 준비 완료."}
+{"id":"ULTIMA.II.OBJ/8094","source":"68cbca092b20c4b8ca8929661a69a61da32c488ed4f14f725d5263902df78bc2","ko":"훔칠 방향-"}
+{"id":"ULTIMA.II.OBJ/80DC","source":"4239fb60058602769cae3fcc3c9e10cb9bd0a625cd639f5764500d4444a0e948","ko":"운이 없었다!"}
+{"id":"ULTIMA.II.OBJ/8133","source":"fdfa29b6139d20bc33f670a3104f659d56db19bfe93cfe84cecf02e6d01951f9","ko":"식량을 훔쳤다!"}
+{"id":"ULTIMA.II.OBJ/8150","source":"fd3460e34a1f01d68ac1e3cca645b47ced986c33ad8352a013e762ea5c1cb8e9","ko":"갑옷을 훔쳤다!"}
+{"id":"ULTIMA.II.OBJ/8176","source":"64333e9a261251b90e01baec745570219c360010281752023af15fe817e48cfd","ko":"무기를 훔쳤다!"}
+{"id":"ULTIMA.II.OBJ/819D","source":"823b862efe7b382d1072fe448f0338b6cb84f979030f50f77de0fe34c8dc6dfb","ko":"거래-"}
+{"id":"ULTIMA.II.OBJ/81E1","source":"f693956783cc495f942c1acde0bab58e651c4a795b308eb6ce9fdc1da4deafc7","ko":"이상하다. 대답이 없다!"}
+{"id":"ULTIMA.II.OBJ/8216","source":"a32fc2631d8fbb8bc97f774fb465c354bd7c87cf5d91a753ce8f915d0a6243df","ko":"경비병의 명령:\r세금을 내라!"}
+{"id":"ULTIMA.II.OBJ/8240","source":"03b865993cfd8061fbed568f59b7a598bceaa6f27fbbd8505ae70cce3e390680","ko":"광대의 노래:\r호 호 호!"}
+{"id":"ULTIMA.II.OBJ/8270","source":"67017d6b6f75ad48485e968c98e62b6bea2a656af5be469f2040ed2744498be2","ko":"상인이 묻는다:\r사과 좀 사시겠소?"}
+{"id":"ULTIMA.II.OBJ/82A3","source":"4c219862a0a5d77ff809cadbe487f264e97263d3bd235e482ef9cb093e9cd4c2","ko":"리처드 개리엇이 신음한다:\r존 마일스는 해고야!"}
+{"id":"ULTIMA.II.OBJ/82DA","source":"39ad5663a0aa01539e233dfa672a99454840c5a5cca7e2790ee9fefffc0b2ae8","ko":"전사가 말한다:\r으악! 나 세다!"}
+{"id":"ULTIMA.II.OBJ/8303","source":"003f10583f156106446f0d361d9313bf9e951cb9b688339dcd6e9fa73b071a5e","ko":"성직자가 말한다:\r믿으시오!"}
+{"id":"ULTIMA.II.OBJ/8325","source":"5a94040bd75eb774f109d74f5374c3682a12200cba15521e0007a8046656dd4d","ko":"마법사가 말한다:\r저주야 저주야 네게 붙어라!"}
+{"id":"ULTIMA.II.OBJ/8354","source":"97ba571919e34caedc29e5ee6c7142b5d207b1d4e014e7a3cc546909c8d72096","ko":"도적이 속삭인다:\r이봐, 시계 하나 살래?"}
+{"id":"ULTIMA.II.OBJ/83B6","source":"8887baa2c6f06fb0cacbbd9c349fb34bc78e9a4bed74154fb57a7cb3035e6532","ko":"어서 오게, 내 아이야 "}
+{"id":"ULTIMA.II.OBJ/83CF","source":"8cc39b225bdf689c5b154bc1f5c0e168dbfe4372fecbdd68a1704debf6050ef6","ko":"\r먼저 조공 50금을 바치게!\r"}
+{"id":"ULTIMA.II.OBJ/83F7","source":"8aac01ac12354a4ec47ed3b139d39642c32a4dc2b73c68b9ad187b45005c99b4","ko":"그 보답으로 생명력 +"}
+{"id":"ULTIMA.II.OBJ/8440","source":"fe14d5ae1805d827a5a62eb6c447b10f7984124f86bf9b061bd6e25739e02250","ko":"잠금 해제 방향-"}
+{"id":"ULTIMA.II.OBJ/845C","source":"5e8e772596e442366a90f6c3f6ae4a404812be8e8c3f205912003af7b78df974","ko":"\r거기엔 문이 없다!\u0007"}
+{"id":"ULTIMA.II.OBJ/848A","source":"1a552345801e59e6b14dc53b196a4d31926bf0a1326dd928c0df9a308e5ae890","ko":"\r맞는 열쇠가 없다!\u0007"}
+{"id":"ULTIMA.II.OBJ/84C1","source":"f35ecc108e0ef402b2c8fedbd37f68345b5ca26a809692d1dcbc02d3b225ae42","ko":"무엇을 볼까?"}
+{"id":"ULTIMA.II.OBJ/84D2","source":"5c5a7051807f3843c6211600deba74aa65bf720abe9f9be1dfcb429267703fe7","ko":"주변 보기\r마법 투구를 쓴다!"}
+{"id":"ULTIMA.II.OBJ/8532","source":"3576400d21fd09c2d1ab1f694a8a39bb10bd84b1cf661a64c6997c3c4b1c4d34","ko":"갑옷 선택:\r1-천옷, 2-가죽, 3-사슬\r4-판금, 5-반사복, 6-강화복\r어느 것? "}
+{"id":"ULTIMA.II.OBJ/85A2","source":"82ff47a909b4c5daa7afbcea8a96baa78d39acb75b98a3b8fe9294f8ddd53a0d","ko":" 없음!"}
+{"id":"ULTIMA.II.OBJ/85BE","source":"9facc438111223beefc01c01e472cfe6d788f35b623f54d648c319f82f6d0be4","ko":" <-이 갑옷을 입기엔\r힘이 부족하다!"}
+{"id":"ULTIMA.II.OBJ/85EB","source":"18ec77a661464341a1ce50b3e9d53727c433435d7c143973fafed7674a9e1ecc","ko":" 착용."}
+{"id":"ULTIMA.II.OBJ/85FD","source":"d43ff0eb8d11338a1e3a6afc1f5dc4bd0c5dc4f8c9b0715db09e08c4e41ff376","ko":"내리기"}
+{"id":"ULTIMA.II.OBJ/860B","source":"d19823291314b1764a14e8f9ebad87e09c6d353fa819f9098cd8d2a80c3a49c0","ko":" 어디서?\u0007"}
+{"id":"ULTIMA.II.OBJ/8634","source":"d3db6934731a93c4abb2ab354a5a1fb5150ed5d8d2beabba290e15701cd6d146","ko":"-여기는 안 된다!\u0007"}
+{"id":"ULTIMA.II.OBJ/8659","source":"dfc4e00c32a50c4cb614d03eabc25cc17bc4a6eb1ccdcdd6821777b9a9955656","ko":"뭐라고 외칠까?\r"}
+{"id":"ULTIMA.II.OBJ/pub-1","source":"980a60575bf0ccc38db02835eed3991edc9e06ea5b9fa151d08d6c0c039c382c","ko":"콜록..."}
+{"id":"ULTIMA.II.OBJ/pub-2","source":"30f73fbec3bf8e2b78f23fb5971be61df8d23bbd69d765398793961b35bf738d","ko":"참 멋진 게임 아니오?"}
+{"id":"ULTIMA.II.OBJ/pub-3","source":"afc6779d60417299fd3de9a13950be24775908a846e78b8d2c3e479e9fb19064","ko":"흐음..."}
+{"id":"ULTIMA.II.OBJ/pub-4","source":"f3c9b0b8d4452007d373f2495cb105f36995ec54b21629fe23fcf6511a981b7c","ko":"마법 투구를 쓴 전사도 있소!"}
+{"id":"ULTIMA.II.OBJ/pub-5","source":"c0a5a41c4f4114eef6d5f1a4e262391f83a7510125b8007ab1ffe99e57640546","ko":"비행사는 해골 열쇠를 쓰오!"}
+{"id":"ULTIMA.II.OBJ/pub-6","source":"909976aa7767fd6bc8236fe198b09302cd512d4fed2779ce524978bb7dd66211","ko":"뱃사람은 푸른 술을 달고 다니오!"}
+{"id":"ULTIMA.II.OBJ/pub-7","source":"85a806554f175220271735362218c191d85e4868f9398bb77e1855d04af879d8","ko":"마법사는 마법봉이나 지팡이를 지녔소!"}
+{"id":"ULTIMA.II.OBJ/pub-8","source":"6fea8a8a7fd60bbca532fbeec8aa2a2a0fc14d36315ef92980e6f7c3b1d43517","ko":"경비병은 열쇠를 갖고 있소!"}
+{"id":"ULTIMA.II.OBJ/pub-9","source":"9b1eb006256837d2797503f0abd3085e7998e031ea8b28054d46d906669df5f0","ko":"앙크가 우주를 열어 주오!"}
+{"id":"ULTIMA.II.OBJ/pub-10","source":"7d8fc44a2eff764be396eeb88a5a3205227ba6e8f3f01d39ca04474dbc05ad2e","ko":"비행기엔 황동 단추가 필요하오!"}
+{"id":"ULTIMA.II.OBJ/clue-1","source":"b515c58742d8f3c8e4b1df811e281be7cd448663cf0b8aa5dcb31e36ea7a2077","ko":"묻지 않으면\r거짓도 말하지 않지."}
+{"id":"ULTIMA.II.OBJ/clue-2","source":"c3b4033bca2db7eac9cad06fe43ffc666fc1a81e6e1d2fbc0e3976a9f452d5af","ko":"왕비가 곧 왕이고\r왕은 첩자라네."}
+{"id":"ULTIMA.II.OBJ/clue-3","source":"cbce46223fb4e07d5df7728ffdddadd6cd9af8fbac4eac6b8c47095b39f40b03","ko":"인간이 저지르는 악은\r참으로 끔찍하지..."}
+{"id":"ULTIMA.II.OBJ/clue-4","source":"033ad509bb0cbc5fc5f3e2592bdcea3bef799482a782ecbe0dda6ea3ffc979ae","ko":"허나 그걸 풀려면\r반드시 반지가 있어야 해."}
+{"id":"ULTIMA.II.OBJ/clue-5","source":"2ad8a37e1ad54474f468925f8bfed20a004f03c342331ca064bd0847bab36127","ko":"반지가 어디 있는지는\r말해 줄 수 없네만..."}
+{"id":"ULTIMA.II.OBJ/clue-6","source":"bf66b69645071d021ffb4496fbbe1ed92897155866cc062b07555437f03e6654","ko":"지금 이 말만은 해 주지.\r다른 길은 없다네."}
+{"id":"ULTIMA.II.OBJ/clue-7","source":"e237848dd9eae69100b03197e39ba72192f84923e7db25b22c6c50eb8ddf91fe","ko":"듣자 하니 물이\r자유로이 흐르는 도시에..."}
+{"id":"ULTIMA.II.OBJ/clue-8","source":"b347fb6373163b45ffaee823dfb25f85dee33ef34de194f20062ccd3fa677925","ko":"나무 아래 사는\r노인이 하나 있다네."}
+{"id":"ULTIMA.II.OBJ/clue-9","source":"886fa210c9a3b8acc7e0019f2904604a95c6639ae2c6f948be80bbe01916a492","ko":"이름은 없지만\r단서는 갖고 있지..."}
+{"id":"ULTIMA.II.OBJ/clue-10","source":"3143e535bc530ad0b9807b1645171a84d0e1f638d19177ce737f11ee1a8d1274","ko":"그를 찾아낸다면\r알려 줄지도 모르지!"}
+{"id":"PLY/STARS.OBJ/893E","source":"a78ca89a1999ae835e3e9e4fb1c97190d09c6b381b265175a959ab45eb6b8234","ko":"연료=  "}
+{"id":"PLY/STARS.OBJ/894E","source":"afa30a749c5c3a25d42aa5d03063d6579fc87540ad4bb982d01a1b841b654dc8","ko":"제노=  "}
+{"id":"PLY/STARS.OBJ/895E","source":"74e944e36ce5c5c4dd001bef8fdf30e5ce341834ebe8acad152b8507e3502cde","ko":"야코=  "}
+{"id":"PLY/STARS.OBJ/896E","source":"4a24b53981f9087f1b81c9d1f62805b859e66f11756be7f8459f15459e528e32","ko":"자보=  "}
+{"id":"PLY/STARS.OBJ/898B","source":"c4ce20fa813fe41820c2fbf970d139284a44b8c57b0dbf9238f045ee99d8cb32","ko":"\r폭발했다!\r\r"}
+{"id":"PLY/STARS.OBJ/89AA","source":"47b76c11384bfe2b26b1b12a8a60939c494136647f5a1c421b7f5ef759d3b777","ko":"명령: "}
+{"id":"PLY/STARS.OBJ/89F8","source":"1fd37eae88dd4ff4e3275bc31e8da7f22b78dc7ed702e5afb8d9c15d31e2604d","ko":"왼쪽\r"}
+{"id":"PLY/STARS.OBJ/8A11","source":"8d58e32f2b294e832f1ccec11358a6609d7e01ef639b0f502bf4034055ffa9fa","ko":"오른쪽\r"}
+{"id":"PLY/STARS.OBJ/8A2B","source":"8b81fd1bace41f03d0eb9437e3242be78674bd85c2ac82a63fd0a935574954dd","ko":"상승\r"}
+{"id":"PLY/STARS.OBJ/8A45","source":"6265c2d1ddee87c5a075f7dc0a708d988097a7f7991dfff41e8c3752a10525f9","ko":"급강하\r"}
+{"id":"PLY/STARS.OBJ/8C94","source":"cb986fe888584cef8fbc5d53fc732b4e38e86ba0c38ae4f8ab188a5d2ff7a731","ko":"초공간 도약 개시!\r"}
+{"id":"PLY/STARS.OBJ/8CF1","source":"8d6817dddb29ac95534cf0b343d34780bfbf229a667c935b4e79bbacab639094","ko":"항로를 벗어났다!\r"}
+{"id":"PLY/STARS.OBJ/8D27","source":"56b1f6c051d063c6769eab1d5063e6362822ad29170532808d28fcdf4504828a","ko":"연료가 없다!\u0007\r"}
+{"id":"PLY/STARS.OBJ/8D4D","source":"373ae3c80211ad561bd74346aa7c651730f72ae0e2880ee74f61e98f0f1617b9","ko":"초공간 도약 목적지:\r제노="}
+{"id":"PLY/STARS.OBJ/8D6A","source":"d00a05ff3957d7403029d7da0a737d13286fe5b666b9996f8cd9f3275797a339","ko":" 야코="}
+{"id":"PLY/STARS.OBJ/8D7A","source":"cfc0b45f139590fc1d40c5d89b54be4b922d8e1ca86c25d002d8130d8dd1554c","ko":" 자보="}
+{"id":"PLY/STARS.OBJ/8D8A","source":"4ed33bb7158540e4bca0d59106261b90aeda3398b11e7efd801c38d41b0a7a29","ko":"\r초공간 도약 준비!\r"}
+{"id":"PLY/STARS.OBJ/8E6B","source":"888a7f9793f6498632f48de497b05e979c48bc31edcab4a354136594e1e7cbfb","ko":"\r\r태양에 충돌했다!\r"}
+{"id":"PLY/STARS.OBJ/8EA5","source":"c7f29ce61a2a80c9acf2001d88c3e688465262a1ac5218807f66640e85b9d4db","ko":"깊은 우주에 있다.\r"}
+{"id":"PLY/STARS.OBJ/8ECC","source":"615a7bfa2648a713a7041e5bd4a4a8901bb2e371b298776b02f3e9b8617de4a5","ko":"선회 중인 궤도: "}
+{"id":"PLY/STARS.OBJ/8F0B","source":"47f5ed61fe00717b32cfa5a78317404d711e2e7b997ab94f7cb8b8d128d93ade","ko":"지구.\r"}
+{"id":"PLY/STARS.OBJ/8F19","source":"3c8c69823af3b742c5243db8a9ff2d5ce478497e283e2c16cc1b00bc898ac2a8","ko":"수성.\r"}
+{"id":"PLY/STARS.OBJ/8F29","source":"b8e6b5ece7721ecaefa259017dcd5cb62fbcaa3b248d3d0de4653b6309e27c57","ko":"금성.\r"}
+{"id":"PLY/STARS.OBJ/8F37","source":"f01fbd34ba40bbb90855c05b5994109ed36a2aa4d4e1afb18a30588499801794","ko":"화성.\r"}
+{"id":"PLY/STARS.OBJ/8F44","source":"c5b4206b0b27c85c7622e3e806d5239b519036bf7d18e91af609e23de64e5e8a","ko":"목성.\r"}
+{"id":"PLY/STARS.OBJ/8F54","source":"b081c759b99a83967fcaad1926a31fa65d03c61dc63b2c9189349793e328dbe0","ko":"토성.\r"}
+{"id":"PLY/STARS.OBJ/8F63","source":"65c55975c36ea4b0553e4111e5fe9584158f60628e1ee9146fe4aaed7f335a29","ko":"천왕성.\r"}
+{"id":"PLY/STARS.OBJ/8F72","source":"ed90267cdc6cf292e31e1a176d322716cab4aa3c9efed0a4096b73f533ab02d2","ko":"해왕성.\r"}
+{"id":"PLY/STARS.OBJ/8F82","source":"cd33a7f599d41c83d06bc34bb57681194e7c7e5b600a16299261a17425d9ab52","ko":"명왕성.\r"}
+{"id":"PLY/STARS.OBJ/8F90","source":"2b9647fcc756acb29e0203426b511eba76b358fb63f5d2a40e28100495e9aba2","ko":"행성 X.\r"}
+{"id":"PLY/STARS.OBJ/8FA8","source":"f599047ebf0f36bdc19c4720828355434789c89d490f3f8fb3d507048a7d9ff1","ko":"착륙 요청!\r"}
+{"id":"PLY/STARS.OBJ/8FC9","source":"d21f7990561828cfe1a3a6522cbb1b78c177aafc30307add184ff898a5d84439","ko":"요청 거부!\r"}
+{"id":"PLY/STARS.OBJ/8FE6","source":"8b89d510a8339b5e9441aaf250ea79d32a25e91ddff69d1ea81058528bd95346","ko":"(플레이어 디스크 삽입)\r"}
+{"id":"PLY/STARS.OBJ/9026","source":"b50955cdb4fd2a334217331a7843aba0a954a4c0301f135fa525e8dc2d77cead","ko":"(은하 디스크 삽입)\r"}
+{"id":"PLY/END/8900","source":"bb622de490a29dba28e2a0d94099fa0176dc52eee3ad9a8c43278e03463c2650","ko":"\r\r     미낙스가 죽었다!!\r그녀가 이룬 모든 것이 사라지리라!\r"}
+{"id":"PLY/END/896B","source":"1935f445adfd5a32b2fe2cb4ff73e563fe27bda9782601ea99ba80e243b723ef","ko":"\r기묘한 힘이 느껴진다!"}
+{"id":"PLY/END/899A","source":"b4a73aec6506e9ab4b5c9b332758665a5b1cc7116e4a8794c0e71df49eb3b5cb","ko":"\r\r그대는 우주를 구하고\r울티마 ][를 끝마쳤다!\r이제 울티마 III에서\r"}
+{"id":"PLY/END/89F9","source":"41f77ff5d4025e57b0731141776f8e76cc25f29fa56d375c1cdb51dc61b1c979","ko":"사악한 엑소더스를 무찔러라!"}
+{"id":"PLY/M/AP.03/26-0","source":"c1466f48cc7f836cbdb77ab468396c081ab492a52baecf12d93fc3928e8559af","ko":"그림자 요새"}
+{"id":"PLY/M/AP.03/52-0","source":"64dc6cacb476773709ea3492b74cdda514666f2e59679484c3172874ade42c7a","ko":"제1실"}
+{"id":"PLY/M/AP.03/15-29","source":"2daedd7d9f66798f9ef1b50ec216495de9ef1332f3955b5640e8451aa4a053fe","ko":"시간"}
+{"id":"PLY/M/AP.03/23-29","source":"ca1416072d42f8837c1dc73e9ae5dd47dbf71d0bf6cc6742cf437b88784a3ce3","ko":"지대"}
+{"id":"PLY/M/AP.03/40-29","source":"7bd4ec23e9a369e26f87ed36698b45f5977d97e8dbb358027e382d5c4ac92fd9","ko":"박물관"}
+{"id":"PLY/M/AP.03/35-34","source":"55e77e91e27025dd512288e39ea2a20a3613ae29d87e33615e732d9522b4bec1","ko":"고문실"}
+{"id":"PLY/M/AP.03/16-36","source":"78e19c7c95d1533f7634d3757696530e154347096bbdcb9ebfaf226ea1d98f66","ko":"약방"}
+{"id":"PLY/M/AP.03/20-46","source":"94cd0de36c19b25a8df0405aeea89706567d14329a934789f4c2a676caaf90ee","ko":"도적"}
+{"id":"PLY/M/AP.03/38-46","source":"08e8eac0a249c9f31475e536aad349d228394d19aada3b853d6ae8e4b9619935","ko":"시체 안치소"}
+{"id":"PLY/M/AP.03/21-48","source":"e7e2b87b9d3eb7ba200e9b8e0300ff9604bc65c10a4ea09307a46b9d3d737537","ko":"길드"}
+{"id":"PLY/M/AP.03/55-62","source":"423b0067b806165204a9a966b706c193fe90c12df9c0bb86e38c6dd646c49618","ko":"악마"}
+{"id":"PLY/M/AP.03/1-63","source":"0c5f1228baa502f8fa669f35f54dba336ece3d4a1f9952156447302f3d890ff6","ko":"제2실"}
+{"id":"PLY/M/AP.03/54-63","source":"0af2d2e60530a9553cc57a189b4f6c9f01d306be2aaa0fc4f3f2ef638cbc1122","ko":"숭배"}
+{"id":"PLY/M/AP.11/13-17","source":"f322e9d4f81a77bf84b2945d36bb57fc5fee8c78c378f2ea8ec6d1468ee85d7a","ko":"신탁"}
+{"id":"PLY/M/AP.11/45-17","source":"6c806179fe850d48b853b4c4d87910060d0b5fa020ccd4101e203d16766d3f50","ko":"식료품점"}
+{"id":"PLY/M/AP.11/28-35","source":"60f672a18acc6434d779bb1e2c45fb5d4c58e8094a83298d76cc6c52803ed67a","ko":"바라딘의"}
+{"id":"PLY/M/AP.11/30-36","source":"4831f8042c09e81b3f2c4e4c7b73b41ed3d25f3637d190b1d1077306b7bff5ba","ko":"마을"}
+{"id":"PLY/M/AP.11/14-46","source":"8b0d9c56cabea0c3fd66ef7eadc7a3291500acc968b51374f6a550032e212737","ko":"마법사"}
+{"id":"PLY/M/AP.11/45-47","source":"a651bd07779c29a6c6770fdc97a5f7433fbb264fdb4d3b1fc55dc093a9a349fa","ko":"성직자"}
+{"id":"PLY/M/AP.11/14-50","source":"acb970daa65f7bec1061fae075d39814f354f628799805233764a3ea327b2d53","ko":"마법"}
+{"id":"PLY/M/AP.21/26-6","source":"81e7cb7bc5b8478740068c8a17bebc2c220e190e2ae6de43aba8b0cb2d1aaa43","ko":"고리키"}
+{"id":"PLY/M/AP.21/45-15","source":"7a7659f2aa40d0f5cf6f56df9827adf6f5d04722771e57c0cc3f67ee3786b522","ko":"앨프리드의"}
+{"id":"PLY/M/AP.21/43-17","source":"ffea16e7b80e3bb3a284e1905be6feabb9e7db65c2dd19ebab1a054b917383c3","ko":"생선과 감자튀김"}
+{"id":"PLY/M/AP.21/27-37","source":"0925ec4382c4a597572615e55570d81006c027f548edea45c6a05851e78d6dc3","ko":"광대"}
+{"id":"PLY/M/AP.21/13-47","source":"b0bf770f0f759d55c6609eff8b897cd506184a097661dfa6b0977a5d19968920","ko":"마법술"}
+{"id":"PLY/M/AP.21/43-47","source":"635c264bbea7bd8157af3f64437af7980e06f34b5a27079d4ac5bf3b1b4def86","ko":"신성 주문"}
+{"id":"PLY/M/AP.22/9-11","source":"5e4fd776cb19b39ccd129aa0e7f44105730d78ae5e539dd4716a9c43b2074521","ko":"무기점"}
+{"id":"PLY/M/AP.22/46-13","source":"6c6c978a904a26a21e5c75d5d0096637bd4905033857466ce2967904b1fc8f08","ko":"갑옷점"}
+{"id":"PLY/M/AP.22/7-50","source":"dd10fe654c0b697b3ea2d06950adb077cf61542cf834304a9a365d653622248d","ko":"바르그 주점"}
+{"id":"PLY/M/AP.22/47-52","source":"fb4038d4cf1b514cf5197cf9b8726c543fbc72492c4c0b64f8801b32a5c6acad","ko":"탈것 가게"}
+{"id":"PLY/M/AP.22/24-63","source":"0e141f8ec76bbef0fa49fac330373bc243694fe907593e2d78c8ffd14506c968","ko":"도시"}
+{"id":"PLY/M/AP.22/35-63","source":"77358671d77b9fa68a8ee66964caa8be7a549233380dde00791494a66a604c7c","ko":"린다"}
+{"id":"PLY/M/AP.23/16-10","source":"2309979cbd63c2b20e37e34fadc2d66c43d502dc9340c59118e5334a5cc39c49","ko":"금고"}
+{"id":"PLY/M/AP.23/26-10","source":"ce3fbe2ea05a903ff6ba36988a39b0d19a0fdee5b3b1210a32474cb01364e818","ko":"로드 브리티시"}
+{"id":"PLY/M/AP.23/42-10","source":"151ae9b86691bc677b42a7ec1b192d9256ea33b396325084fdf2653512fcc340","ko":"주방"}
+{"id":"PLY/M/AP.23/44-29","source":"d66a87625303bcc47f764f07d0dac8f9180b7df1e708c2088c37027f5a22972b","ko":"식당"}
+{"id":"PLY/M/AP.23/14-34","source":"deab156439df7d8a901c2835a70ac810ea17b80596f1cb425067495a9b460218","ko":"감옥"}
+{"id":"PLY/M/AP.23/43-34","source":"e3602e446474660dea8706bdfb3d9a854a7b0c46c957e5efc5dc70112e873b03","ko":"예배당"}
+{"id":"PLY/M/AP.31/1-0","source":"78713fbbae4ec075693080528f4f1100e6cd8b56d08815dd9ab20adad81ed1e9","ko":"보이는 게 다가 아니다"}
+{"id":"PLY/M/AP.31/37-0","source":"f3d903f30fe42dd6a059791e5f01bc8d0b2914a3f4b468ddc88f4ccb34341320","ko":"북쪽 수로로 배를 몰아 나가라"}
+{"id":"PLY/M/AP.31/50-13","source":"1f25707d9f5dffb2a64e1695ad864825c1b18a53e7d5d29fb378a658b85fe653","ko":"화장"}
+{"id":"PLY/M/AP.31/13-14","source":"6bef0e473c5dc406f1842fc4415f1b206ae2aa5285751d09b09ec0f33111208e","ko":"예언자"}
+{"id":"PLY/M/AP.31/50-14","source":"b5e6ce6c2d15197fa8d783dc492e4c8b7b795146d032b73dad3a56a3868e4487","ko":"실"}
+{"id":"PLY/M/AP.31/50-20","source":"f98d9e82e750dcb1c42699de33a2dad3d01a9e32de37c68f9283626dff9b555f","ko":"포장 판매"}
+{"id":"PLY/M/AP.31/44-26","source":"b2aa41c01490afaf162739ed988416c5c784278638501c680a070056399deb22","ko":"맥"}
+{"id":"PLY/M/AP.31/51-26","source":"b62fbb123f3a578baba752c2fdb8ea4c62a104c8f8a38fb0ec634f3ce07da2c7","ko":"도널스"}
+{"id":"PLY/M/AP.31/7-30","source":"5744581f4ba952d672288ed70c72d2d8708ca5569ab9f42e9c99901116fb6f21","ko":"보니피스 항"}
+{"id":"PLY/M/AP.31/14-45","source":"29b5f7a937c033b488d155006a70a31c08f85f8978ba6fb61669f49f9e2f0b31","ko":"채드"}
+{"id":"PLY/M/AP.31/43-45","source":"e4b25469f0f56a39062012c40c90805cc92da2f34752d4d7004a666cc380fbef","ko":"기다리면 즉석 결혼"}
+{"id":"PLY/M/AP.31/14-49","source":"2d48559b019034689d8f9656e69f32611d8b62c79371c3ae9de24c09ea7c2f0f","ko":"매즈"}
+{"id":"PLY/M/AP.31/43-55","source":"bd47c8921d69bff2659dea6424d6d94c401b332801f87168c38329b1b5996b28","ko":"십자로"}
+{"id":"PLY/M/AP.31/54-55","source":"3859941c80b21b4a36c456c6441fc16e1e2e917bc64390159250b675b933e2c6","ko":"예배당"}
+{"id":"PLY/M/AP.31/25-57","source":"82a044c6d7e6970fdbbb8fb89201d3e59a2968bde56fb1da77c1329af1b4597e","ko":"보니피스 항"}
+{"id":"PLY/M/AP.32/23-0","source":"b30411d1efac4ab0ddec238c71584d76067fb099bc679ff65b32dfc471ea70fd","ko":"나무 한 그루"}
+{"id":"PLY/M/AP.32/37-2","source":"0cf2ce889e3fc5191dcc80ce6c17e39e8f4b2ee45a06679a8208c65d0e9569d7","ko":"갑옷"}
+{"id":"PLY/M/AP.32/35-4","source":"77083f8d11544e387ba5ffbcdfa90b80e1087757eb13340cd348d998199974a1","ko":"가게"}
+{"id":"PLY/M/AP.32/1-13","source":"3e03b34fdf0d53a56752dd32682288c6df043afa29c7924be98d8ab4a21cd2d1","ko":"공항"}
+{"id":"PLY/M/AP.32/36-15","source":"39094ae41179940bf46fd9629fd3687375fdfe70e7fad8825e8f8f559abab163","ko":"이올로"}
+{"id":"PLY/M/AP.32/54-18","source":"667e36f8973877cb830fc9afaf5f631a7f8ec0088641f7e8bb313864e79afd75","ko":"감옥"}
+{"id":"PLY/M/AP.32/36-19","source":"fddbaa92a07a7e051fbe53920aae22d4066a392868582a347ca99ee1698fed38","ko":"그웬"}
+{"id":"PLY/M/AP.32/5-21","source":"8835bd782acd780fdde84cc4918905641caf38e1aab8bb241af653e14712b866","ko":"죽음"}
+{"id":"PLY/M/AP.32/7-23","source":"cecde59f4f95c59c3941b0fa02f46b4c5ede390ec38cb1233b9f5f2770cfc44e","ko":"과"}
+{"id":"PLY/M/AP.32/4-25","source":"d45886d3cadaf65b5492c9fe466af4f60a0a98e237c62c485978c2f22f12fe7a","ko":"파괴"}
+{"id":"PLY/M/AP.32/41-26","source":"48aea9cfb7c505525bd66129c53ea88b7d1090f13ab1fa80ee3e0d27fc29bdb0","ko":"수영장"}
+{"id":"PLY/M/AP.32/5-38","source":"34df52489a73389c8b3b255ac2a9da56e8fd09524f32bbd515d195ff68713474","ko":"검객들"}
+{"id":"PLY/M/AP.32/41-38","source":"244c26c5bbe1f61a9889593c78c619254cd12119b76fcc49960f519f62b9af99","ko":"수영은 본인 책임"}
+{"id":"PLY/M/AP.32/5-40","source":"5cc3d6550751f91da13fe72d38aa06291d8866a4500fe54d892387267518d7ee","ko":"맥주와 피자"}
+{"id":"PLY/M/AP.32/52-47","source":"6328f5b84af05bb0b210a387ae94e9e8ad8cee295a7874bd22da23a4426c2725","ko":"탈것 가게"}
+{"id":"PLY/M/AP.32/38-55","source":"e99db56f4f2ad3681de1f44dd283ba3465666f8e991b1b8cc155ff82883c5250","ko":"세관"}
+{"id":"PLY/M/AP.32/12-58","source":"6bbd5e3f7fd7ee9c39c87fe3f2c61f172373eb9775d29f2e07392ab374b650fc","ko":"접수대"}
+{"id":"PLY/M/AP.32/53-59","source":"fba7576b6e27263c7a577d8fcdca6a44ae6427994b80c4fe96ef7e132508fbcd","ko":"마구간"}
+{"id":"PLY/M/AP.32/7-60","source":"b654ff8c3fa9598e1345243766136cc7dc3167edbb151ed72835a1cb849e43c4","ko":"호텔"}
+{"id":"PLY/M/AP.32/22-63","source":"6e6823063403e887561ca0f5d47fa74cf9499969d3e0416af65b6163f97648ea","ko":"뉴 샌"}
+{"id":"PLY/M/AP.32/35-63","source":"13f5a72074fe42c1576d2a6ba160223797a8255be5f71b8210942ebd86e60a78","ko":"안토니오"}
+{"id":"PLY/M/AP.33/16-10","source":"532253358046e73390ed1b971b55f1cc079c38f32b3169307f340c6d3ea8c381","ko":"금고"}
+{"id":"PLY/M/AP.33/26-10","source":"6b1b37914dffd1f2e4f5254580b92f5ae4222cf07890f3d2713c0b4496f612d1","ko":"로드 브리티시"}
+{"id":"PLY/M/AP.33/42-10","source":"8fbd6f80b496d01c7a8d8a3cb8b805eeda8a4954662dd505028a608ad9880c68","ko":"주방"}
+{"id":"PLY/M/AP.33/44-29","source":"692a3376fb6b5ecaeb4e0ce74342357b5c4a1ed6eafc4fb9fb78f537f728ea4b","ko":"식당"}
+{"id":"PLY/M/AP.33/14-34","source":"286c8a059495183f2a6602e15212a6c3c3f897fc59a71b9afd34a9cda3e356e3","ko":"감옥"}
+{"id":"PLY/M/AP.33/43-34","source":"304d7a5dad3564788f08a2d57244f423c19fb45ac15b60e267d5c48eaaa0578a","ko":"예배당"}
+{"id":"PLY/M/AP.41/1-0","source":"e969fb4787045b4ae4e968f7bc7f3a875f8741c45ab15a485741772dffd627f5","ko":"소련 방위"}
+{"id":"PLY/M/AP.41/17-0","source":"ee66709edffb638b953f710caa219112e3e33ea6ce40f1dfef0f18d647c8fdff","ko":"KGB 만세"}
+{"id":"PLY/M/AP.41/30-0","source":"c4d130d3e800881459e0dba65eb7002ef0c071d6ea295dc4b157a7e8c1ca9557","ko":"소련 시험 발사"}
+{"id":"PLY/M/AP.41/48-0","source":"7bc5b7ba99c485690736cef46140a83a0a4756975202503252be6f1d228bcdb0","ko":"출구"}
+{"id":"PLY/M/AP.41/57-0","source":"5e150156b91a7b90e205f47a45e8fdc70df903cf4dac771e8c49b5a6ce283e2b","ko":"여기"}
+{"id":"PLY/M/AP.41/34-8","source":"36c76cc7ddbb77b828b1869aced4876846f100d04b6a993ce54252d3ff9f3a82","ko":"관제실"}
+{"id":"PLY/M/AP.41/53-15","source":"211b9bf6b503eec50cda0bc0e222eb2ef4250ad5c548ac51ebf81e85351dcac3","ko":"정부"}
+{"id":"PLY/M/AP.41/25-17","source":"36dbf6f7ae63ded2a26436f8d7f688677e25c5b6da9af9ede12261c599fc62cf","ko":"해적 만"}
+{"id":"PLY/M/AP.41/56-17","source":"46577da58dde4b31abc872e04a51aa43d868ca4143967d8ce75a323baa3eee2d","ko":"의"}
+{"id":"PLY/M/AP.41/52-19","source":"b152cc6d5b64da9dfebeefe5870b338b8dbe4fa7a7cbe6c9f4941ccf2ceca407","ko":"선전부"}
+{"id":"PLY/M/AP.41/6-20","source":"6eb468c5410d392c7dd529ba9020d1b21358d1926a2d3758eb1b5f4144b1c8cf","ko":"예언자"}
+{"id":"PLY/M/AP.41/5-22","source":"eacb527e6f92e4f03c8a9ce5583a27a4ee51a73264667a4d80a43dcc9ee8a22c","ko":"외출 중"}
+{"id":"PLY/M/AP.41/47-30","source":"9ece059b520b10f59560039aabf15b01744c80df7a46448960f9379bf8e227be","ko":"레드 랍스터"}
+{"id":"PLY/M/AP.41/12-37","source":"681c83e68939e1966dbaafdea235b5036eff9459947d1d67f9d2f9e7813e6017","ko":"타스 통신"}
+{"id":"PLY/M/AP.41/12-41","source":"9894ebae0499ca2606e3d1f2fc8f2c9d3c20cac4d5ca992fd243f72296335312","ko":"소련"}
+{"id":"PLY/M/AP.41/29-42","source":"01773cc74c4a0a2cfc29aeb94a1a7724a556614d25f910540f659a8f1dfe8ce8","ko":"붉은"}
+{"id":"PLY/M/AP.41/29-47","source":"448c134fa0c01f31610def8235f67492a9fa415a9ab09e93cea9a9e3c5adfaf3","ko":"광장"}
+{"id":"PLY/M/AP.41/10-53","source":"b4eebcd58239d3f5cf194d7be5ed10c09da3cc44142479da73999dd8bb184dd8","ko":"붉은"}
+{"id":"PLY/M/AP.41/9-57","source":"5467e060cb23aec56c12637f4279bd1b746b9d1190a37265d4949f2cf8a22bec","ko":"마법"}
+{"id":"PLY/M/AP.41/46-57","source":"d99c3d980c5e8b0fd2b5eeff17057261619f8c613fefdd574e519c9b6deca8c8","ko":"가톨릭"}
+{"id":"PLY/M/AP.41/22-63","source":"2320bb7272a9cb73ccef6f7e657b668d0ca10f3f87ca3a610749dede77f2896e","ko":"해적"}
+{"id":"PLY/M/AP.41/35-63","source":"bef581cd769bd7b1597bec99bc26d8b09f72a32e083d6a3f015cf9acc82adb36","ko":"항구"}
+{"id":"PLY/TLK.03/1","source":"35488abde53e68e3e7451bd7bf2a9923d71d08e6019a92cbec641a0906c798c9","ko":"괴물 여인이 애원한다:\r날 데려가요. 난 당신 거예요!"}
+{"id":"PLY/TLK.03/2","source":"664c12b7b376370fa9da32f12e225bb8e1bdf003af307cf4c533ac6f649dc9d0","ko":"외판원 호머가 묻는다:\r생명 보험 하나 드실래요?"}
+{"id":"PLY/TLK.03/3","source":"f3b389b91d8e0589f578004e5a268f8c042388901868ba4183da36e007d5a5b6","ko":"데이비드 앨퍼트가 흐느낀다:\r나쁜 짓을 저질렀어..."}
+{"id":"PLY/TLK.03/4","source":"1a4d192a87012bf9bf121bacd8a229b4899c37ca9449db6569a8b107e8151ff9","ko":"미낙스가 외친다: 겁쟁이는 천 번,\r영웅은 단 한 번 죽는다.\r어느 쪽이든 넌 졌어!!!"}
+{"id":"PLY/TLK.11/1","source":"8e30f6f22e6d9e3d6b8c212ca74937bda459716d11773ab615761b673b7a4407","ko":"우주 비행사가 주장한다:\r'X'라는 행성이 있어!"}
+{"id":"PLY/TLK.11/2","source":"5bcca0b72f2ca05446b4510e03689e2cffbb5d97057c268432f5b48d3895c8e3","ko":"우주 비행사가 주장한다:\r안토스 신부님은 'X'에 사셔."}
+{"id":"PLY/TLK.11/3","source":"4ed44b577b41ea4baf8c15e69f138e18f5fa0004ace0f856313f6b2864145528","ko":"드루이드가 읊는다: 아놀 나스락 우스\r다스 베소드 디엔 도흐 디엔테스!"}
+{"id":"PLY/TLK.11/4","source":"85302de3cc6e2ab70a525d8bdf020a1497ca3e98fccc08420a0f92373616c148","ko":"철학자가 추론한다:\r그녀는 분명 9-9-9에 있어!"}
+{"id":"PLY/TLK.21/1","source":"4177f193aee57950b273b130af3be894c844e9c4b41f7caf76a3037fe7bda34e","ko":"부랑자 그렌델이 말한다:\r수수께끼의 달인이 진짜 달인이지!"}
+{"id":"PLY/TLK.21/2","source":"fc0ca5bea6f01d734e4e47433350f4cd076b42b82a3245b80e21140b577481fa","ko":"앤디 그린버그가 투덜댄다:\r뭐? 소프트웨어가 없다고?!?"}
+{"id":"PLY/TLK.21/3","source":"0ee4ff72866809e09e7f736ace55d5ebd52d15f110bff28a87a0ae3cb9f4e89c","ko":"로버트 우드헤드가 외친다:\r복사 방지! 복사 방지!"}
+{"id":"PLY/TLK.21/4","source":"b025d6a9e9de67c859d7ace5b63a15bc1c8a23ff38a4b80ac81a52a181dd6990","ko":"정숙한 혼기의 님프가 묻는다:\r호텔 캘리포니아에 가 보실래요?"}
+{"id":"PLY/TLK.22/1","source":"e66f4e99307bccf1b02d25c422e006e12ece22ca70cbb90a1413690e362bff79","ko":"술집 아가씨 이실리안이 부른다:\r뱃사람 양반, 얼마 줄 거예요?"}
+{"id":"PLY/TLK.22/2","source":"36ade6d2ce31edc35e3bd202d8c602b14b470112c4984bc67502ab64e1706479","ko":"존 메이어가 명령한다:\r쓰레기 좀 내다 버려!!!"}
+{"id":"PLY/TLK.22/3","source":"2b9134125f5c092ed867c3b7fb955ae3c7c5aec435106899dca5efcd5aad44f1","ko":"게리 메이어가 선언한다:\r소형 컴퓨터라면 우리가 잘 알지!"}
+{"id":"PLY/TLK.22/4","source":"64a0e5c30d5aded766fc49c95f9aa3b5a89833d1dedb971c53d8e4e76edfcd61","ko":"키스가 말한다: 됐어요,\r좀 줄이려는 중이라서요."}
+{"id":"PLY/TLK.23/1","source":"8ebfee660cf8610b67dedcb1f714ecdfb161843960f011ac3df3d727c0428778","ko":"안토스 수사가 명한다:\r별들 사이에서 내 혈육을 찾으시오!"}
+{"id":"PLY/TLK.23/2","source":"8626819b47506ca423e6d1ee98834f2aa1267142af778f35dd70b6d1c9651c60","ko":"밥 주교의 설교:\r안토스 수사에게 고해하시오!"}
+{"id":"PLY/TLK.23/3","source":"300e1500b2b97340e9524b6f30ce4fc12c8ed895a31c8c128005da08e6997db3","ko":"프랑스 요리사 앙드레가 트림한다:\r나는 마신다, 고로 존재한다!"}
+{"id":"PLY/TLK.23/4","source":"e145e5225b7a572d09eb606e0f6744bef73062f3a0997986d6b90ba9a94cdbcc","ko":"데커 사령관이 소리친다:\r수프 아직 멀었나?!!"}
+{"id":"PLY/TLK.23/5","source":"68193b310d6830cc47794043617a02d06e637af5b3349e232b055ab409cbf257","ko":"떠돌이 음유시인이 묻는다:\r새너제이로 가는 길을 아시오?"}
+{"id":"PLY/TLK.31/1","source":"73ef37ed53f55545d6a7ba4b877aba38762ef7bcf68c7bbf509a0e3a808d12d0","ko":"셰리 부인이 외친다:\r어머, 토할 것 같아!"}
+{"id":"PLY/TLK.31/2","source":"9e4781ff121ccac41478f0bada339a8a9b0f655ba77832dbc14b96bf2998f050","ko":"로널 맥도널이 노래한다:\r이젠 말 탄 채로 주문하세요!"}
+{"id":"PLY/TLK.31/3","source":"0f9184cc39bf72c63861de737ae6541bec12f0db182c57968af0d4b096c79f6d","ko":"눈먼 현자가 말한다: 신부님을 찾아\r반지를 받을 자격을 얻어라!"}
+{"id":"PLY/TLK.31/4","source":"04062686a2f0e9d008b9f3b45d5a6be8ee58959664334583a457ef168dcff36a","ko":"메리 엘런 부인이 애원한다:\r때려 줘, 차 줘, 거짓말해 줘!"}
+{"id":"PLY/TLK.32/1","source":"9f8aebf24a8d0f58fa9b318eb683cbf6c62612e41c8a45390134286a1f5fd9c9","ko":"검객 센트리의 경고: 조심해, 내 칼은 빠르다고!"}
+{"id":"PLY/TLK.32/2","source":"0bc33f10557016389b14afbb3a03563fca5f9b5b676cde2e764a06a2f30195b6","ko":"노인이 중얼거린다:\r난 늙은이야."}
+{"id":"PLY/TLK.32/3","source":"a8045a209b8147f1c4a692b9adfdef42ee0b3200a2a2ab7aa4d89c1f8dd4acca","ko":"플로피 전사가 자랑한다:\r난 뭐든 하나씩은 갖고 있지!"}
+{"id":"PLY/TLK.32/4","source":"e430634ce939675ba7825ed7de6ba38844d5db7685b2f4edfe5f6578779ecdae","ko":"접수원이 인사한다:\r호텔 캘리포니아에 잘 오셨습니다!"}
+{"id":"PLY/TLK.33/1","source":"629a891eb7689f983563c058fd0355c0d6b3b3905acacd5f70a407b0dd9a57cb","ko":"안토스 수사가 묻는다:\r내 아버지를 찾으셨소?"}
+{"id":"PLY/TLK.33/2","source":"dffa95d8d7d2957df6e4a2e17e0517e94d3213450b5005d22912e2f22c7c1db4","ko":"슬레지 수녀가 노래한다:\r우리는 한 가족!"}
+{"id":"PLY/TLK.33/3","source":"627f6fc092629524e4d7bc773a6ef0c99938433ca4251af1a75ad8bf8c6fb81f","ko":"프랑스 요리사 앙드레가 말한다:\r딸꾹, 콜드덕 한잔할래, 딸꾹?"}
+{"id":"PLY/TLK.33/4","source":"729140f162ea9f69ddfb899845b5909238d6b0fa805528da381fcf8705f3e0d7","ko":"상인이 명한다:\r왕께 조공을 바치시오!"}
+{"id":"PLY/TLK.33/5","source":"4b537db7aa3b2b935a944d294f62ca6cb33967e709cfb0cbdc09e55706414b9f","ko":"기죽은 발론이 칭얼댄다:\r16층은 리튬으로 가득해!"}
+{"id":"PLY/TLK.41/1","source":"61cc1256b11d41f34badfdcdf239184cb91780fc0cec1af562fe756968373ac9","ko":"워런 비티가 묻는다:\r다이앤 키턴 보셨어요?"}
+{"id":"PLY/TLK.41/2","source":"c470aca9b38fa7045470b98453d6b54700afc334599c25e08c919ebe8880db5d","ko":"덜렁이 처클스가 외친다:\r이제 봐도 돼? 끝났어?"}
+{"id":"PLY/TLK.41/3","source":"ed07258492bf08bba476ad041eea44a406385383ee0dadf5fcabc45b089b0a65","ko":"마을 바보가 귀띔한다:\r호텔 접수원에게 금을 바쳐 봐!"}
+{"id":"PLY/TLK.41/4","source":"7ca2e95f17607948750f07becfa11dc654509a6dc234347a6dd6d10b54c23b43","ko":"해적 레드가 자랑한다: 내겐 망가진\r울티마 ]I[가 있지. 하나 줄까?"}
+{"id":"SPACE/M/AP.32/9-7","source":"8bda8ba03f4542f9e319ec2f71c28ab2fbac56eba510d537eb077eadccb969fc","ko":"무기점"}
+{"id":"SPACE/M/AP.32/48-7","source":"cfb45b41cc5394952efeb69138084a3c53caba0cdca63965ff2c1310aa4efdea","ko":"갑옷점"}
+{"id":"SPACE/M/AP.32/9-56","source":"7c6e025e68a3e46a8c44a89d8de4c904541d1548f7725e5b634012b63037bf7b","ko":"주점"}
+{"id":"SPACE/M/AP.32/47-56","source":"7e143240eb63b453332655febe25ca96d9e1d0c7a0601c537daa95114f481869","ko":"탈것 가게"}
+{"id":"SPACE/M/AP.32/24-63","source":"38c49c04ac2d5878b22f4f8d21b4a7353a44ad496fc6f8e6bee2a054ae3ddfb7","ko":"도시"}
+{"id":"SPACE/M/AP.32/35-63","source":"85ddd3e279ec43c1385d4d8468b0a6434b7c34f87c4265cbc7a5dfe740a49205","ko":"메리"}
+{"id":"SPACE/M/AP.41/42-3","source":"2f0bc88db2e2a31d48bca3053a9e21a03741550986aa2ceca26ea8d67e44cdfc","ko":"프레피를 먹자"}
+{"id":"SPACE/M/AP.41/42-5","source":"2368b383337641fe742014d2a9d7a2c18dd7511358aec35166ffd54626565e5d","ko":"아이조드 버거"}
+{"id":"SPACE/M/AP.41/6-10","source":"06af955e09b59a2c2efd3b67a2d560bba90ac14a4d4fd46b3add19ad843058ed","ko":"예언자"}
+{"id":"SPACE/M/AP.41/38-41","source":"d755034e8a06ed612db99278d2ef9a22fab9619a36773606eeeb98fdec297d71","ko":"요트"}
+{"id":"SPACE/M/AP.41/6-53","source":"6955ef8fcb57740df873867421380880a605619bfffc489cbfb47049742742e3","ko":"마법"}
+{"id":"SPACE/M/AP.61/3-2","source":"ff7ba0e963cf50819b783c2fd531dfd59adbcb68f8603460d631b0e5447831b7","ko":"몽키"}
+{"id":"SPACE/M/AP.61/18-2","source":"1e5bb38afc3d893e4b744104c643737d732973aff20949a7313056f91af43c7a","ko":"더 많은"}
+{"id":"SPACE/M/AP.61/4-4","source":"1b559734f06e981beeea0ec714f078c8dbca6c4917889e89c7b8034e3330d860","ko":"워드"}
+{"id":"SPACE/M/AP.61/18-4","source":"fc73ff2929c11e68d150b5a225e6b9131d241df2cc6927ca9315bb0de255d6e1","ko":"시어스"}
+{"id":"SPACE/M/AP.61/40-11","source":"e736ed6a4a1979864c560ee9b94987a387810762502556e3fddf4024234990da","ko":"포장 판매"}
+{"id":"SPACE/M/AP.61/10-12","source":"40e6d5664654103321351906fc00dd2465f62cf703640b24358063a767bc7b0e","ko":"시어"}
+{"id":"SPACE/M/AP.61/3-14","source":"c8416ce331741be58468f69a5b8c89c500ea2940fcc6e8ee0fa2b245957406b7","ko":"시어스"}
+{"id":"SPACE/M/AP.61/39-19","source":"5eab419989f4548136d74af8e00177fb44ba7f822c1b67a74dbba41de30edab4","ko":"잭 인 더 박스"}
+{"id":"SPACE/M/AP.61/11-26","source":"a2bea9a678818218f317824b51cb8788fb96fcd1466771ea503d0fa8cfa6510b","ko":"대형"}
+{"id":"SPACE/M/AP.61/11-28","source":"ca090cda155e329909a7aa36cec1bea55b86e72127b79cd4693f983095595eed","ko":"천막"}
+{"id":"SPACE/M/AP.61/25-42","source":"19084bc4b5c2f7042b18abf000af6eb47631659f0647d1f78a64bc8d078b832b","ko":"오세요"}
+{"id":"SPACE/M/AP.61/34-42","source":"71eb9dfa761fa09b6c99155d2fa34821c300ef84d00f6fabe79ea7d98406ce20","ko":"바보들의"}
+{"id":"SPACE/M/AP.61/29-45","source":"f7ed6c6bf6f411b1b236343b4c7a5fc3952561ff9897164343924dda9ad1e739","ko":"섬"}
+{"id":"SPACE/M/AP.61/6-47","source":"5c116e024d80255e4d2531a5727ac232df3333a61a10f6db9c1650d9f041cd48","ko":"마법은 재밌다"}
+{"id":"SPACE/M/AP.61/52-51","source":"c1a90f406761b97a54ad81705557d5e6dbc2f05d116b9d442c3e9b4e9e2f2d6a","ko":"드루이드"}
+{"id":"SPACE/M/AP.61/52-53","source":"f3df579142053773f4123a7128ad4cc2f3e5b056456e277303ee105cda9100be","ko":"마법"}
+{"id":"SPACE/M/AP.61/2-56","source":"952d0b900147e877d38467040c58812f44bb980c05e850e63012ab064710e59e","ko":"늪에 도전하라"}
+{"id":"SPACE/M/AP.61/4-57","source":"3af04e95223c944b7d89a4eab0acb4794cf16e8ca27821c65925a7fc1f23bbe0","ko":"용기가 있다면"}
+{"id":"SPACE/M/AP.61/27-59","source":"4c793668aeb6e4d8f2ed7fe00bdaef590735f1e8226be09e3656838a21572e42","ko":"뉴 제스터"}
+{"id":"SPACE/M/AP.71/5-4","source":"9e7a640159f41f5f6273e28ecc9be5dec5054ab008c7cf8a9ae53aa0ecb726e1","ko":"8호 오두막"}
+{"id":"SPACE/M/AP.71/26-5","source":"8104f811fefe730341cc0fd668bbe886d2df39f4a690d36160e22dc911aa9a11","ko":"모닥"}
+{"id":"SPACE/M/AP.71/34-5","source":"f2daf8a61aca265e3bf37f9e56e1526fd524a6dd96f6fd847565059f1a388ce8","ko":"불"}
+{"id":"SPACE/M/AP.71/11-9","source":"9bfec13d9a2cfd69c78d13c54dc0bbbb38d487a07d4795097abc92ffb8e83912","ko":"예언자"}
+{"id":"SPACE/M/AP.71/46-10","source":"e5de53e591a1f8e298c3e4511d5300341ec0c5d957e8f0615b7048c53c442d71","ko":"요리사"}
+{"id":"SPACE/M/AP.71/6-16","source":"9ed82d9c9632bd3f9f64eec68d53845cdb163a012dbd5b5ecad28d67c073ab39","ko":"6호 오두막"}
+{"id":"SPACE/M/AP.71/46-19","source":"c292cfedbce32eef87e53d38917240c9763e5f55d62a9bc473298d35da3f3346","ko":"식사"}
+{"id":"SPACE/M/AP.71/55-19","source":"9be3f76f45bef9627cdb5e7b6281b4016f4c067899f9a697fe5628d3b2bf07f4","ko":"장소"}
+{"id":"SPACE/M/AP.71/5-26","source":"218d07fa89ca39c9a8e3bc9dbf50025be26da43309fe7923f700bba18e5237d9","ko":"4호 오두막"}
+{"id":"SPACE/M/AP.71/25-35","source":"7ac3523bf2239036f1500d0fa66b060347c44ca666d45cc9c67e1287323d4c76","ko":"공예"}
+{"id":"SPACE/M/AP.71/5-37","source":"ce0c359099757a441fb2c954b14fb0612e5b1a63fa8b2326c1eee6923e328038","ko":"3호 오두막"}
+{"id":"SPACE/M/AP.71/6-41","source":"8a5df74d9b5d40dee422f6faf5140010a995c5fe3f6fa568b15d97376ac93b28","ko":"2호 오두막"}
+{"id":"SPACE/M/AP.71/41-43","source":"9ebe15704741f0a0759df66b439b0af64556f6138b4dd396ceb42fddabb261ca","ko":"가엾은 데비의 수영장"}
+{"id":"SPACE/M/AP.71/8-47","source":"45ae5fac4ef7550d0680af870807637b1d66f517876633d5ed7022422947a21e","ko":"캠프"}
+{"id":"SPACE/M/AP.71/8-49","source":"3f2f0d4b924c5ade8fe682919af60d91f2d9759592caa129b2e9f9e2ac212986","ko":"마법"}
+{"id":"SPACE/M/AP.71/23-49","source":"ca2ec97f6f8af71562f92ad36e2268e800dea21fb66a7ce2dc7f26c4a0d57420","ko":"9호 오두막"}
+{"id":"SPACE/M/AP.71/48-51","source":"67e3f744a5c1376109664ac3007ce11f2d17cb18cf9cbaa149825a82f1619103","ko":"좋은 마법"}
+{"id":"SPACE/M/AP.71/6-55","source":"ca362b07ce8707cf5373ceac12cdc37ce4f26f1caa2938d089df8f56e39417af","ko":"1호 오두막"}
+{"id":"SPACE/M/AP.71/28-57","source":"0b45682ed2198b68f9d25cfc4f9aa25ae8a2f70f17afde4b724801cd38404682","ko":"컴퓨터"}
+{"id":"SPACE/M/AP.71/30-58","source":"11582ad8b61d383a9616af142345cada56da29a2b50894e3ac9d83dfbe5bb6d5","ko":"캠프"}
+{"id":"SPACE/M/AP.81/9-9","source":"4787bb45161964d35f0d105da8139cd785334974e36ffa3653d2ed78a1abf75a","ko":"소프트토크"}
+{"id":"SPACE/M/AP.81/42-11","source":"a5876945fa57b8cb1620542abebb608e3993c3c4400c800a498a355edd1d8564","ko":"그대의 요리사"}
+{"id":"SPACE/M/AP.81/9-54","source":"98c046eb7928d6eeacf49276f925f13d65666171112d10ae69eef0be0d4951d8","ko":"커트네"}
+{"id":"SPACE/M/AP.81/48-54","source":"a3f0700d02c01f878cee58ccf064f6b28c22db6cae3b1d3b6d8b762738d7bd44","ko":"성직자"}
+{"id":"SPACE/M/AP.81/48-56","source":"33dd9136db14cc4ea319e1c60c8b09615748bd8bf5965d58ffa59ce9ff938f7d","ko":"구역"}
+{"id":"SPACE/M/AP.81/26-58","source":"6e9c6382800135626e2dd82cc88b6af21ce9cbed8481a4995b9801078ee3aa58","ko":"토머스빌"}
+{"id":"SPACE/M/AP.82/7-8","source":"95fe1aaacbebcac2d2d38d5721409562b2b6aea2eee8dfd95619f0aa9e1d652a","ko":"조지의 무기점"}
+{"id":"SPACE/M/AP.82/46-8","source":"5e5e3851e664e1ac3d70c38b3c31738eac02c5da516abc2dd6f821304022f637","ko":"베스의 갑옷점"}
+{"id":"SPACE/M/AP.82/49-50","source":"a57f8fe4102b80d8d34964f93da06411ae30ab597e4e4ee8288b6981b5203a3b","ko":"말"}
+{"id":"SPACE/M/AP.82/7-57","source":"7ce3754404fa05c4aa9ad0c4c8aac245af8c71a276f4e05260334de7934da059","ko":"애덤의 주점"}
+{"id":"SPACE/M/AP.82/24-63","source":"719e29cf6d26b12be3272c7c5c4a8649faf62d87397ab2ca12ec8a85d1d33a07","ko":"도시"}
+{"id":"SPACE/M/AP.82/35-63","source":"d55aedcf4b0556742298ddecc85d58f18a95d2281b01f5b0bc88e99e2395f472","ko":"매클러"}
+{"id":"SPACE/M/AP.92/7-7","source":"911081eabaeae0c6547502cf4017fd0e3105a2b7001843d4d58fbd06c78b2021","ko":"무기 주식회사"}
+{"id":"SPACE/M/AP.92/46-7","source":"022d200127096b9976f2a538f2857ea6d73a8f85217ebdad6f52c58ad86616c8","ko":"오지 갑옷점"}
+{"id":"SPACE/M/AP.92/47-44","source":"3aefa4627a11da2583dbd8dd6e6bbac0040999c48807d4b20a383691572c1f9c","ko":"탈것 가게"}
+{"id":"SPACE/M/AP.92/8-46","source":"ef0a7704cb90f9f5cd373e1f55c76a5e88ae70c4cb4d57c2545994770d01ac46","ko":"마법사"}
+{"id":"SPACE/M/AP.92/16-46","source":"090a1dd96c0b7d15a773d239489120638f9c924e53835b8b6aa2459f40ebd562","ko":"출입 금지"}
+{"id":"SPACE/M/AP.92/5-55","source":"546b7bb74f9797db92881cb5879cac42de1a6345d6b91c56ad509691cb326462","ko":"오지네서 취해 보자"}
+{"id":"SPACE/M/AP.92/9-59","source":"f91c67fc7950ef0c46668d5f35311fc140e17d66759377d8edd396e6f9f4ffde","ko":"위반자"}
+{"id":"SPACE/M/AP.92/24-63","source":"fceb305149851ee0c081a615b9ad1526a415214492a5680b79f12715a118e99e","ko":"도시"}
+{"id":"SPACE/M/AP.92/35-63","source":"eed071b72324114912f4f1aeea7be6822c49387661a389f78ce36769cd7e4c03","ko":"바스코"}
+{"id":"SPACE/M/AP.92/47-63","source":"a89ecb3f24990d6121da7512911e551d4bf83b8afed0814efb6ffd0e411439fa","ko":"출구"}
+{"id":"SPACE/M/AP.92/58-63","source":"4276050ccb98b3a5fc2eaa321f64b47a88f3507b24a8ef0f952495a7f0780c67","ko":"여기"}
+{"id":"SPACE/M/AP.93/1-0","source":"92f769b6466823cffb60a93d753c8b84d0e9a98611710bad2fbd0d98605bfe11","ko":"수전 여왕의 방"}
+{"id":"SPACE/M/AP.93/48-0","source":"09b779e770838a76a7d617d93191126e840dc5d561cce0bfdb5c25e45ff765f2","ko":"오지 왕의 방"}
+{"id":"SPACE/M/AP.93/24-3","source":"75d2530ffcadc6a7d714c0db05678454f05103d2730e6020a8d726135ab9cfeb","ko":"성"}
+{"id":"SPACE/M/AP.93/33-3","source":"89f4de0ce8dc131f0ed4954f8ae61fe7e8d3d0de300ca565937f961f2c39c05f","ko":"바라타리아"}
+{"id":"SPACE/M/AP.93/6-8","source":"646796231ba9b573f24811f072a5da55faf915533ea87072db604e3ea3bbcfb7","ko":"감옥"}
+{"id":"SPACE/M/AP.93/1-37","source":"ed8e7ff04657dd1d0be056015b19d4d07ce674d8bfaee6afbcb819ec82810b0e","ko":"예배당"}
+{"id":"SPACE/M/AP.93/1-50","source":"4b12b19d9d8ea7ba6a14725e910e0a96e95ff60049688c0fca2e230bac723923","ko":"주방"}
+{"id":"SPACE/M/AP.93/25-63","source":"ab8964e4b3f0d6b0dc798240dd74f37ce0fcc795366a5325621ce51912f2f7ad","ko":"오지의"}
+{"id":"SPACE/M/AP.93/35-63","source":"5bc84175d558cfa1181ac5a5a36fca2f349b26f1c2b7866de52fe72b8f3d709e","ko":"집"}
+{"id":"SPACE/TLK.32/1","source":"f96799db80b2f84a8e91e1f1abcc43c1aa1d930b9efd17a94d62b42457bf41b8","ko":"말린 퍼킨스가 으름장을 놓는다:\r들어가면 지져 버리겠다!"}
+{"id":"SPACE/TLK.32/2","source":"f606445f9a4b28aa308fce31267f8a2ec3ac1096ca0ad90db60ec76d160c1f81","ko":"오언 K. 개리엇이 묻는다:\r내 왕복선 보셨소?"}
+{"id":"SPACE/TLK.32/3","source":"a9e8ad1a68e43db5b1c62a65f6ed2a244787664a69db7e7f7762f31fc2661515","ko":"헤카테가 주문을 외운다:\r부글부글 끓어라, 고난과 재앙이여!"}
+{"id":"SPACE/TLK.32/4","source":"532d4d67ee4a8663660682906745400bb6dad285c5385441d14908ad3365e462","ko":"역사가가 선언한다:\r조지 워싱턴이 여기서 잤소!"}
+{"id":"SPACE/TLK.41/1","source":"078f4601a8fb0e314093217ba3cd825e82b23a6cbec7f3cdabbd86899e166942","ko":"익살꾼이 웃는다:\r이제 반쯤 왔군!"}
+{"id":"SPACE/TLK.41/2","source":"918681f582bc311aa57fab9f5d927b56871a4c81103df7881ea80722194f9882","ko":"해적이 낄낄댄다:\r난 장식 술이 30개나 있지!"}
+{"id":"SPACE/TLK.41/3","source":"663ef354730e432afbcfba3b0b6cfebef512861bdf16745df52328223c09f354","ko":"검객 듀프레가 묻는다:\r오리 한 마리 살래?"}
+{"id":"SPACE/TLK.41/4","source":"c2a3eaacf36fdedc2d0ace235466c6a762815ae39790cbed6ce041b2e89318e9","ko":"조니 존스가 묻는다:\r어디서 오리를 구할 수 있을까?"}
+{"id":"SPACE/TLK.61/1","source":"b6513ba920722c6509e998887304a7a66e3a157cd1906c63eff69bb6306e98a9","ko":"늪지 광대가 웃는다:\r자네가 졌네, 생도!"}
+{"id":"SPACE/TLK.61/2","source":"97236a4692cdc59df63291a9bba95e8dfea77e5db219748780e8ea8d9a0ae8bc","ko":"궁정 광대가 말한다:\r참 우스운 곳이지 않소?"}
+{"id":"SPACE/TLK.61/3","source":"bb0e423cb71e8a8e7539075e64a9df3f54a136dfb85e289d16c25d26d2b4456c","ko":"프랑스 광대가 애원한다:\r날 먹어 줘!"}
+{"id":"SPACE/TLK.61/4","source":"92c394fbc1dcd984dcdd9b8e81afb11cff914539588dd71e4d6ec512d42a027b","ko":"돌에 취한 광대가 투덜댄다:\r돌에도 영혼이 있다고!"}
+{"id":"SPACE/TLK.71/1","source":"08e30eb85b4ea7afac79e863a38f6c68a079955aeea831e1430d876362696a9a","ko":"구조원 데비가 외친다:\r꽉 잡아!"}
+{"id":"SPACE/TLK.71/2","source":"a19e6f15388c171876195f133291bec1bd1ae45343225ad2a9b44d3d46307eb8","ko":"리처드 개리엇이 약속한다:\r내일은 꼭!"}
+{"id":"SPACE/TLK.71/3","source":"b53d63fbc806b7f7749f55f693600b8fa3c950de513441890b35ec65bc7fa007","ko":"성가신 하위가 졸라 댄다:\r울티마 ][가 아직도 안 끝났어?"}
+{"id":"SPACE/TLK.71/4","source":"b9ca75ddf8d2c42fe43dbfa0b22565961a1513cecca3f0da063c50351fabe99b","ko":"조너선 벤이 묻는다:\r이런 일 겪어 봤어??"}
+{"id":"SPACE/TLK.81/1","source":"831948aa4bb83a836305abc2610ae321c92321dc4481268d3eb12ca3835bc4fd","ko":"마고 토머빅이 외친다:\r나한테는 부드럽게 말해 줘!"}
+{"id":"SPACE/TLK.81/2","source":"29a640c0dcf348ef91733d83d8ded868b25aa94f4b05eb4ee51f15288716df6c","ko":"앨 토머빅이 묻는다:\r내 말 들리나?"}
+{"id":"SPACE/TLK.81/3","source":"727c52700e2b248ee254e2a2a57d4bbdebfc3406f293e548e1edf1ad46725e5e","ko":"빅 밥이 떠든다:\r빌에게 300금을 줘!"}
+{"id":"SPACE/TLK.81/4","source":"b2062206623eea426d990fc87506e619d258023eea2496b066cf7763690b3fda","ko":"주먹왕 빌이 요구한다:\r밥에게 600금을 줘!"}
+{"id":"SPACE/TLK.82/1","source":"65e95981dc43fb4f3fef6c5df5bcf4a827576b1db57e19e211baa1bee2dea115","ko":"노련한 해적이 말한다:\r뉴 샌의 접수원을 만나 봐."}
+{"id":"SPACE/TLK.82/2","source":"e5434080d98440ac828c084a7799d0efc72052df6663f4f19d2371c494f30716","ko":"건장한 해적이 말한다:\r뉴 샌은 마법으로 가득해!"}
+{"id":"SPACE/TLK.82/3","source":"65cc33c0a9b8b3cafcaa24e8ab78263d258c0abfc7743ca5e8e58b03db0e2f39","ko":"못생기고 냄새나는 해적이 말한다:\r답은 안토스야!"}
+{"id":"SPACE/TLK.82/4","source":"8374e2b2ee9cc26a32440a1ee33f330f76217bae4b3749c987b585d41a5f58e6","ko":"덩치 큰 문지기가 가로막는다:\r대체 신분증은 어디 있어?"}
+{"id":"SPACE/TLK.92/1","source":"45ff58e5d79410cfc2ca7b7fe2419baa85e5ae6815c7fea433708223baea0728","ko":"추남 어빙이 선언한다:\r마법사 출입 금지!"}
+{"id":"SPACE/TLK.92/2","source":"434fac9a8a7daebe09dfb12cd11a5b871ebd24ccbfcae285eba5d359e4597a71","ko":"키스 자발라위가 말한다:\r이런 건 처음 해 봐!"}
+{"id":"SPACE/TLK.92/3","source":"0261946415142366e799ee1b0ac948c576059f7c37d40f3646009bf475766329","ko":"노련한 전사가 말한다:\r안토스를 찾아 반지를 얻어라!"}
+{"id":"SPACE/TLK.92/4","source":"9c3be4a66eb1aad6869d064b5fc9a945b8bb8fd36c810f80be824359c6909578","ko":"겁 많은 전사가 꽥 소리친다:\r안토스는 'X'에 있어!"}
+{"id":"SPACE/TLK.93/1","source":"8a0c9769cbdf3a0bd1c98f23e7e193cc22e44324dd5c7040b0771645a7a67670","ko":"안토스 신부가 읊조린다:\r그대는 내 축복을 받았소.\r돌아가서 반지를 받으시오!"}
+{"id":"SPACE/TLK.93/2","source":"da37d94667a21e868d2f92d61ad8e1681a99d095d7460f108bebe236cd6e7a19","ko":"요리사 싱 리가 외친다:\r주방 문 닫아써, 나중에 와요!"}
+{"id":"SPACE/TLK.93/3","source":"e9eeaff60c7062581fd0a5e4768d9dd68dcbb75e0d8b3d425316c8f73c3d2222","ko":"간수 저스틴이 경고한다:\r나라면 거기 안 들어가겠어!"}
+{"id":"SPACE/TLK.93/4","source":"11f866c2e107f784f6e3cd39c286a4ddc36294fb42b4e064c1337b692b3bf909","ko":"수전 여왕이 말한다:\r안토스 신부님이 그대를 기다리시오!"}
+{"id":"PIC.CAS/0","source":"8e4069953b2130cb4ae53de6bebde74698463044a0a95419126d94525259ab69","ko":"로드 브리티시"}
+{"id":"PIC.TWN/32","source":"082e02a8a8e4eaa11182403051f7b94306c10a018e83a4af056bff67ef782fa9","ko":"검객들"}
+{"id":"PIC.TWN/64","source":"678cbc19f87ac44af3f6bc5b13f2a8614c1f3dcb56ff156b95e0525e404b2721","ko":"맥주와 피자"}
+{"id":"II/subtitle","source":"2c54f3df54d224e657e1896844d20aa94187bf75ad2ea878df79c99bfa0a68ec","ko":"마녀 미낙스의 복수"}

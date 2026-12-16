@@ -1,0 +1,1269 @@
+{
+  "english": "a62a0879b5f1838cfb95a148cc0b269f79577bf5e94c54c8483fe3ad23b2b039",
+  "korean": "560319be69227f1c746c4211f22f0a6e4d98a494fbbc695c04e10c96f9dfb936",
+  "events": {
+    "play": [
+      "21",
+      "2:1b",
+      "12:43",
+      "0.2:31",
+      "0.2:35",
+      "0.2:d",
+      "0.2:31",
+      "0.2:35",
+      "0.2:d",
+      "0.2:31",
+      "0.2:35",
+      "0.2:d",
+      "0.2:31",
+      "0.2:35",
+      "0.2:d",
+      "0.2:31",
+      "0.2:35",
+      "0.2:d",
+      "0.2:31",
+      "0.2:35",
+      "0.2:d",
+      "0.2:4d",
+      "0.2:31",
+      "0.2:31",
+      "0.2:49",
+      "0.2:4f",
+      "0.2:4c",
+      "0.2:4f",
+      "0.2:d",
+      "5:59",
+      "14:1b",
+      "3:1b",
+      "26:50",
+      "1:2f",
+      "18:51"
+    ],
+    "village": [
+      "21",
+      "3:1b",
+      "23:50",
+      "2:village",
+      "30:45",
+      "0.5:npc",
+      "1:0d"
+    ],
+    "dungeon": [
+      "21",
+      "3:1b",
+      "23:50",
+      "2:dungeon",
+      "30:45",
+      "2:torch"
+    ],
+    "galaxy": [
+      "21",
+      "3:1b",
+      "23:50",
+      "28:launch",
+      "2:48",
+      "1:35",
+      "1:34",
+      "15:35",
+      "5:4c",
+      "19"
+    ],
+    "victory": [
+      "21",
+      "3:1b",
+      "23:50",
+      "39:end"
+    ],
+    "space": [
+      "21",
+      "3:1b",
+      "23:50",
+      "28:launch",
+      "2:48",
+      "1:36",
+      "1:32",
+      "15:33",
+      "5:4c",
+      "19",
+      "2:landed",
+      "2:town",
+      "8:45",
+      "0.5:speaker",
+      "1:0d"
+    ],
+    "twice": [
+      "21",
+      "3:1b",
+      "23:50",
+      "28:launch",
+      "2:48",
+      "1:36",
+      "1:32",
+      "15:33",
+      "5:4c",
+      "19",
+      "2:landed",
+      "28:launch",
+      "2:48",
+      "1:36",
+      "1:36",
+      "15:36",
+      "5:4c",
+      "19",
+      "2:landed"
+    ],
+    "stats": [
+      "21",
+      "3:1b",
+      "23:50",
+      "4:5a",
+      "4:0d",
+      "4:0d"
+    ],
+    "demo": [
+      "21",
+      "3:1b",
+      "8:44",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10"
+    ],
+    "used": [
+      "21",
+      "2:1b",
+      "12:43",
+      "6:1b",
+      "8"
+    ],
+    "empty": [
+      "21",
+      "3:1b",
+      "10:50",
+      "5:1b"
+    ],
+    "retry": [
+      "21",
+      "3:1b",
+      "23:50",
+      "2:village",
+      "6:45",
+      "15:0d",
+      "0.5:npc",
+      "1:0d"
+    ],
+    "boot-error": [
+      "3"
+    ],
+    "reload": [
+      "21",
+      "3:1b",
+      "23:50"
+    ],
+    "change": [
+      "21",
+      "3:1b",
+      "23:50",
+      "10:change"
+    ]
+  },
+  "runs": {
+    "en-boot-error": {
+      "rom": "68fada1511919d3dc9e884231c5fd6974ec41de447f3196e3a58ffcad4e1bb9a",
+      "saved": "61a255f2920381cc794e9c133b92d6e92e0fa8c5350c140507d59c6dccf1057c",
+      "free": 856,
+      "min_draw_sp": 255
+    },
+    "en-change": {
+      "rom": "68fada1511919d3dc9e884231c5fd6974ec41de447f3196e3a58ffcad4e1bb9a",
+      "saved": "fcc13194fedc7e2422e732726df27a8ed5f233199a9fad9d1ebb356b2d814a7b",
+      "free": 856,
+      "min_draw_sp": 232,
+      "changed_files": [
+        "PLY/M/AP.20",
+        "PLY/M/ON.20",
+        "PLY/PLAYER"
+      ]
+    },
+    "en-dungeon": {
+      "rom": "68fada1511919d3dc9e884231c5fd6974ec41de447f3196e3a58ffcad4e1bb9a",
+      "saved": "c027219e2565b402eace1f3e1c0008a1ce71a2ad9b525a531a97e7c02fee78db",
+      "free": 856,
+      "min_draw_sp": 232
+    },
+    "en-galaxy": {
+      "rom": "68fada1511919d3dc9e884231c5fd6974ec41de447f3196e3a58ffcad4e1bb9a",
+      "saved": "431c5647b3fa3c7b18e0d0f3cbf01ba8bf1c748693738352dc5e41e19130dfbf",
+      "free": 856,
+      "min_draw_sp": 228
+    },
+    "en-play": {
+      "rom": "68fada1511919d3dc9e884231c5fd6974ec41de447f3196e3a58ffcad4e1bb9a",
+      "saved": "9c076106716d05d013b9f593a6c3208b04e1fec6592a1fd159b3cb4c58139aa3",
+      "free": 856,
+      "min_draw_sp": 232,
+      "changed_files": [
+        "PLY/M/ON.20",
+        "PLY/PLAYER"
+      ]
+    },
+    "en-reload": {
+      "rom": "68fada1511919d3dc9e884231c5fd6974ec41de447f3196e3a58ffcad4e1bb9a",
+      "saved": "0145a3502acae15fc55ea7646e2c739b5ecb9489bca3b62493567ba3ba58ab5c",
+      "free": 856,
+      "min_draw_sp": 232
+    },
+    "en-space": {
+      "rom": "68fada1511919d3dc9e884231c5fd6974ec41de447f3196e3a58ffcad4e1bb9a",
+      "saved": "431c5647b3fa3c7b18e0d0f3cbf01ba8bf1c748693738352dc5e41e19130dfbf",
+      "free": 856,
+      "min_draw_sp": 228
+    },
+    "en-twice": {
+      "rom": "68fada1511919d3dc9e884231c5fd6974ec41de447f3196e3a58ffcad4e1bb9a",
+      "saved": "431c5647b3fa3c7b18e0d0f3cbf01ba8bf1c748693738352dc5e41e19130dfbf",
+      "free": 856,
+      "min_draw_sp": 228
+    },
+    "en-victory": {
+      "rom": "68fada1511919d3dc9e884231c5fd6974ec41de447f3196e3a58ffcad4e1bb9a",
+      "saved": "9c076106716d05d013b9f593a6c3208b04e1fec6592a1fd159b3cb4c58139aa3",
+      "free": 856,
+      "min_draw_sp": 232
+    },
+    "en-village": {
+      "rom": "68fada1511919d3dc9e884231c5fd6974ec41de447f3196e3a58ffcad4e1bb9a",
+      "saved": "a76c672b6139decc328bfc9a4a7705bc817095bfdef1a4dfafc0b594a421f54c",
+      "free": 856,
+      "min_draw_sp": 232
+    },
+    "eu-play": {
+      "rom": "3eb2bf1a51aacee7bb43f8cbd5dec0a5ec4dcc78b2802bce779c7035c2e03c96",
+      "saved": "9f6da216283916ae95e5fc6a26f513921f5cab62681b2a232ad326aed1609267",
+      "free": 824,
+      "min_draw_sp": 232,
+      "changed_files": [
+        "PLY/M/ON.20",
+        "PLY/PLAYER"
+      ]
+    },
+    "eu-stats": {
+      "rom": "3eb2bf1a51aacee7bb43f8cbd5dec0a5ec4dcc78b2802bce779c7035c2e03c96",
+      "saved": "9f6da216283916ae95e5fc6a26f513921f5cab62681b2a232ad326aed1609267",
+      "free": 824,
+      "min_draw_sp": 226
+    },
+    "ko-boot-error": {
+      "rom": "68fada1511919d3dc9e884231c5fd6974ec41de447f3196e3a58ffcad4e1bb9a",
+      "saved": "37fd4bdb932f3bcb2b01d2ed0453886bba176bf55efc75c544f48a73daf01d85",
+      "free": 824,
+      "min_draw_sp": 255
+    },
+    "ko-change": {
+      "rom": "68fada1511919d3dc9e884231c5fd6974ec41de447f3196e3a58ffcad4e1bb9a",
+      "saved": "4d46b20447e9e9a54c7c1f12cc1186ec6046bf1595ab6913673a5db3a42201b2",
+      "free": 824,
+      "min_draw_sp": 232,
+      "changed_files": [
+        "PLY/M/AP.20",
+        "PLY/M/ON.20",
+        "PLY/PLAYER"
+      ]
+    },
+    "ko-demo": {
+      "rom": "68fada1511919d3dc9e884231c5fd6974ec41de447f3196e3a58ffcad4e1bb9a",
+      "saved": "560319be69227f1c746c4211f22f0a6e4d98a494fbbc695c04e10c96f9dfb936",
+      "free": 824,
+      "min_draw_sp": 240
+    },
+    "ko-dungeon": {
+      "rom": "68fada1511919d3dc9e884231c5fd6974ec41de447f3196e3a58ffcad4e1bb9a",
+      "saved": "c0e27b6d440bccec864cb62071f67e0fccc0a15e59917016fa740a2dab6d0812",
+      "free": 824,
+      "min_draw_sp": 232
+    },
+    "ko-empty": {
+      "rom": "68fada1511919d3dc9e884231c5fd6974ec41de447f3196e3a58ffcad4e1bb9a",
+      "saved": "560319be69227f1c746c4211f22f0a6e4d98a494fbbc695c04e10c96f9dfb936",
+      "free": 824,
+      "min_draw_sp": 236
+    },
+    "ko-galaxy": {
+      "rom": "68fada1511919d3dc9e884231c5fd6974ec41de447f3196e3a58ffcad4e1bb9a",
+      "saved": "f30ebf69a6e1feb648d51803d9f0d60609c4e6b4c13973323e6f46656aa6f038",
+      "free": 824,
+      "min_draw_sp": 228
+    },
+    "ko-play": {
+      "rom": "68fada1511919d3dc9e884231c5fd6974ec41de447f3196e3a58ffcad4e1bb9a",
+      "saved": "9f6da216283916ae95e5fc6a26f513921f5cab62681b2a232ad326aed1609267",
+      "free": 824,
+      "min_draw_sp": 232,
+      "changed_files": [
+        "PLY/M/ON.20",
+        "PLY/PLAYER"
+      ]
+    },
+    "ko-reload": {
+      "rom": "68fada1511919d3dc9e884231c5fd6974ec41de447f3196e3a58ffcad4e1bb9a",
+      "saved": "0c3678f409cebbec89f43082ef2aab83f2227881acda9c61c50d8d7e2bfe7ba2",
+      "free": 824,
+      "min_draw_sp": 232
+    },
+    "ko-retry": {
+      "rom": "68fada1511919d3dc9e884231c5fd6974ec41de447f3196e3a58ffcad4e1bb9a",
+      "saved": "db8fba73380ee3dabef006d2e1e030aa6f71e644dc8852c3239ade23087c1f96",
+      "free": 824,
+      "min_draw_sp": 232
+    },
+    "ko-space": {
+      "rom": "68fada1511919d3dc9e884231c5fd6974ec41de447f3196e3a58ffcad4e1bb9a",
+      "saved": "f30ebf69a6e1feb648d51803d9f0d60609c4e6b4c13973323e6f46656aa6f038",
+      "free": 824,
+      "min_draw_sp": 228
+    },
+    "ko-stats": {
+      "rom": "68fada1511919d3dc9e884231c5fd6974ec41de447f3196e3a58ffcad4e1bb9a",
+      "saved": "9f6da216283916ae95e5fc6a26f513921f5cab62681b2a232ad326aed1609267",
+      "free": 824,
+      "min_draw_sp": 226
+    },
+    "ko-twice": {
+      "rom": "68fada1511919d3dc9e884231c5fd6974ec41de447f3196e3a58ffcad4e1bb9a",
+      "saved": "f30ebf69a6e1feb648d51803d9f0d60609c4e6b4c13973323e6f46656aa6f038",
+      "free": 824,
+      "min_draw_sp": 228
+    },
+    "ko-used": {
+      "rom": "68fada1511919d3dc9e884231c5fd6974ec41de447f3196e3a58ffcad4e1bb9a",
+      "saved": "9f6da216283916ae95e5fc6a26f513921f5cab62681b2a232ad326aed1609267",
+      "free": 824,
+      "min_draw_sp": 236
+    },
+    "ko-victory": {
+      "rom": "68fada1511919d3dc9e884231c5fd6974ec41de447f3196e3a58ffcad4e1bb9a",
+      "saved": "9f6da216283916ae95e5fc6a26f513921f5cab62681b2a232ad326aed1609267",
+      "free": 824,
+      "min_draw_sp": 230
+    },
+    "ko-village": {
+      "rom": "68fada1511919d3dc9e884231c5fd6974ec41de447f3196e3a58ffcad4e1bb9a",
+      "saved": "db8fba73380ee3dabef006d2e1e030aa6f71e644dc8852c3239ade23087c1f96",
+      "free": 824,
+      "min_draw_sp": 232
+    }
+  },
+  "comparison": {
+    "change": {
+      "mli": [
+        "prefix /U2",
+        "open MI.SYSTEM",
+        "open MI.HELLO",
+        "open HTXT",
+        "open BIOS.SUBS",
+        "open TABLES.903C.OBJ",
+        "open UL",
+        "open II",
+        "open FL",
+        "open WII",
+        "open STD.SUBS.OBJ",
+        "open DNGDRAW.OBJ",
+        "open UPDATE.OBJ",
+        "open SHAPES",
+        "open ULTIMA.II.OBJ",
+        "prefix /U2/PLY",
+        "open PLAYER",
+        "open M/AP.20",
+        "open M/ON.20",
+        "open M/AP.20",
+        "write M/AP.20 00100010",
+        "open M/ON.20",
+        "write M/ON.20 004d0001",
+        "open PLAYER",
+        "write PLAYER 004e0001"
+      ],
+      "final_player": {
+        "1f": [
+          81,
+          113
+        ],
+        "39": [
+          241,
+          243
+        ]
+      },
+      "xy": [
+        [
+          20,
+          21
+        ],
+        [
+          20,
+          21
+        ]
+      ],
+      "saved": {
+        "PLY/PLAYER": {
+          "1f": [
+            113,
+            145
+          ],
+          "39": [
+            244,
+            246
+          ]
+        },
+        "PLY/M/AP.20": {},
+        "PLY/M/ON.20": {
+          "1f": [
+            47,
+            46
+          ],
+          "3f": [
+            8,
+            17
+          ],
+          "9f": [
+            0,
+            12
+          ]
+        }
+      }
+    },
+    "dungeon": {
+      "mli": [
+        "prefix /U2",
+        "open MI.SYSTEM",
+        "open MI.HELLO",
+        "open HTXT",
+        "open BIOS.SUBS",
+        "open TABLES.903C.OBJ",
+        "open UL",
+        "open II",
+        "open FL",
+        "open WII",
+        "open STD.SUBS.OBJ",
+        "open DNGDRAW.OBJ",
+        "open UPDATE.OBJ",
+        "open SHAPES",
+        "open ULTIMA.II.OBJ",
+        "prefix /U2/PLY",
+        "open PLAYER",
+        "open M/AP.20",
+        "open M/ON.20",
+        "open M/AP.20",
+        "write M/AP.20 00100010",
+        "open M/ON.20",
+        "write M/ON.20 004d0001",
+        "open PLAYER",
+        "write PLAYER 004e0001",
+        "open M/AP.25",
+        "open M/ON.25",
+        "open MONSTERS."
+      ],
+      "final_player": {
+        "1f": [
+          97,
+          129
+        ],
+        "39": [
+          243,
+          245
+        ]
+      },
+      "xy": [
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "saved": {
+        "PLY/PLAYER": {
+          "1f": [
+            97,
+            129
+          ],
+          "39": [
+            243,
+            245
+          ]
+        },
+        "PLY/M/AP.20": {},
+        "PLY/M/ON.20": {
+          "1f": [
+            47,
+            46
+          ],
+          "3f": [
+            8,
+            17
+          ],
+          "9f": [
+            0,
+            12
+          ]
+        }
+      }
+    },
+    "galaxy": {
+      "mli": [
+        "prefix /U2",
+        "open MI.SYSTEM",
+        "open MI.HELLO",
+        "open HTXT",
+        "open BIOS.SUBS",
+        "open TABLES.903C.OBJ",
+        "open UL",
+        "open II",
+        "open FL",
+        "open WII",
+        "open STD.SUBS.OBJ",
+        "open DNGDRAW.OBJ",
+        "open UPDATE.OBJ",
+        "open SHAPES",
+        "open ULTIMA.II.OBJ",
+        "prefix /U2/PLY",
+        "open PLAYER",
+        "open M/AP.20",
+        "open M/ON.20",
+        "open STARS.OBJ",
+        "open M/AP.20",
+        "write M/AP.20 00100010",
+        "open M/ON.20",
+        "write M/ON.20 004d0001",
+        "open PLAYER",
+        "write PLAYER 004e0001",
+        "prefix /U2/SPACE",
+        "open M/AP.10",
+        "open M/ON.10",
+        "open DNGDRAW.OBJ"
+      ],
+      "final_player": {
+        "1f": [
+          113,
+          145
+        ],
+        "39": [
+          244,
+          246
+        ]
+      },
+      "xy": [
+        [
+          33,
+          8
+        ],
+        [
+          31,
+          62
+        ]
+      ],
+      "saved": {
+        "PLY/PLAYER": {
+          "1f": [
+            113,
+            145
+          ],
+          "39": [
+            244,
+            246
+          ]
+        },
+        "PLY/M/AP.20": {},
+        "PLY/M/ON.20": {
+          "1f": [
+            47,
+            46
+          ],
+          "3f": [
+            8,
+            17
+          ],
+          "9f": [
+            0,
+            12
+          ]
+        }
+      }
+    },
+    "play": {
+      "mli": [
+        "prefix /U2",
+        "open MI.SYSTEM",
+        "open MI.HELLO",
+        "open HTXT",
+        "open BIOS.SUBS",
+        "open TABLES.903C.OBJ",
+        "open UL",
+        "open II",
+        "open FL",
+        "open WII",
+        "open CREATE",
+        "prefix /U2/PLY",
+        "open PLAYER",
+        "open PLAYER",
+        "write PLAYER 004e0001",
+        "prefix /U2",
+        "open MI.HELLO",
+        "open HTXT",
+        "open BIOS.SUBS",
+        "open TABLES.903C.OBJ",
+        "open UL",
+        "open II",
+        "open FL",
+        "open WII",
+        "open STD.SUBS.OBJ",
+        "open DNGDRAW.OBJ",
+        "open UPDATE.OBJ",
+        "open SHAPES",
+        "open ULTIMA.II.OBJ",
+        "prefix /U2/PLY",
+        "open PLAYER",
+        "open M/AP.20",
+        "open M/ON.20",
+        "open M/AP.20",
+        "write M/AP.20 00100010",
+        "open M/ON.20",
+        "write M/ON.20 004d0001",
+        "open PLAYER",
+        "write PLAYER 004e0001"
+      ],
+      "final_player": {
+        "1f": [
+          97,
+          129
+        ],
+        "2a": [
+          1,
+          0
+        ],
+        "39": [
+          242,
+          244
+        ]
+      },
+      "xy": [
+        [
+          20,
+          21
+        ],
+        [
+          20,
+          21
+        ]
+      ],
+      "saved": {
+        "PLY/PLAYER": {
+          "1f": [
+            17,
+            33
+          ],
+          "39": [
+            248,
+            249
+          ]
+        },
+        "PLY/M/AP.20": {},
+        "PLY/M/ON.20": {
+          "1f": [
+            47,
+            46
+          ],
+          "3f": [
+            8,
+            17
+          ],
+          "9f": [
+            0,
+            12
+          ]
+        }
+      }
+    },
+    "reload": {
+      "mli": [
+        "prefix /U2",
+        "open MI.SYSTEM",
+        "open MI.HELLO",
+        "open HTXT",
+        "open BIOS.SUBS",
+        "open TABLES.903C.OBJ",
+        "open UL",
+        "open II",
+        "open FL",
+        "open WII",
+        "open STD.SUBS.OBJ",
+        "open DNGDRAW.OBJ",
+        "open UPDATE.OBJ",
+        "open SHAPES",
+        "open ULTIMA.II.OBJ",
+        "prefix /U2/PLY",
+        "open PLAYER",
+        "open M/AP.20",
+        "open M/ON.20"
+      ],
+      "final_player": {
+        "1f": [
+          81,
+          65
+        ],
+        "39": [
+          242,
+          241
+        ]
+      },
+      "xy": [
+        [
+          20,
+          21
+        ],
+        [
+          20,
+          21
+        ]
+      ],
+      "saved": {
+        "PLY/PLAYER": {
+          "1f": [
+            145,
+            113
+          ],
+          "39": [
+            246,
+            244
+          ]
+        },
+        "PLY/M/AP.20": {},
+        "PLY/M/ON.20": {
+          "1f": [
+            46,
+            47
+          ],
+          "3f": [
+            17,
+            8
+          ],
+          "9f": [
+            12,
+            0
+          ]
+        }
+      }
+    },
+    "space": {
+      "mli": [
+        "prefix /U2",
+        "open MI.SYSTEM",
+        "open MI.HELLO",
+        "open HTXT",
+        "open BIOS.SUBS",
+        "open TABLES.903C.OBJ",
+        "open UL",
+        "open II",
+        "open FL",
+        "open WII",
+        "open STD.SUBS.OBJ",
+        "open DNGDRAW.OBJ",
+        "open UPDATE.OBJ",
+        "open SHAPES",
+        "open ULTIMA.II.OBJ",
+        "prefix /U2/PLY",
+        "open PLAYER",
+        "open M/AP.20",
+        "open M/ON.20",
+        "open STARS.OBJ",
+        "open M/AP.20",
+        "write M/AP.20 00100010",
+        "open M/ON.20",
+        "write M/ON.20 004d0001",
+        "open PLAYER",
+        "write PLAYER 004e0001",
+        "prefix /U2/SPACE",
+        "open M/AP.30",
+        "open M/ON.30",
+        "open DNGDRAW.OBJ",
+        "open M/AP.32",
+        "open M/ON.32",
+        "open TLK.32"
+      ],
+      "final_player": {
+        "1f": [
+          65,
+          97
+        ],
+        "39": [
+          244,
+          246
+        ]
+      },
+      "xy": [
+        [
+          51,
+          53
+        ],
+        [
+          51,
+          53
+        ]
+      ],
+      "saved": {
+        "PLY/PLAYER": {
+          "1f": [
+            113,
+            145
+          ],
+          "39": [
+            244,
+            246
+          ]
+        },
+        "PLY/M/AP.20": {},
+        "PLY/M/ON.20": {
+          "1f": [
+            47,
+            46
+          ],
+          "3f": [
+            8,
+            17
+          ],
+          "9f": [
+            0,
+            12
+          ]
+        }
+      }
+    },
+    "twice": {
+      "mli": [
+        "prefix /U2",
+        "open MI.SYSTEM",
+        "open MI.HELLO",
+        "open HTXT",
+        "open BIOS.SUBS",
+        "open TABLES.903C.OBJ",
+        "open UL",
+        "open II",
+        "open FL",
+        "open WII",
+        "open STD.SUBS.OBJ",
+        "open DNGDRAW.OBJ",
+        "open UPDATE.OBJ",
+        "open SHAPES",
+        "open ULTIMA.II.OBJ",
+        "prefix /U2/PLY",
+        "open PLAYER",
+        "open M/AP.20",
+        "open M/ON.20",
+        "open STARS.OBJ",
+        "open M/AP.20",
+        "write M/AP.20 00100010",
+        "open M/ON.20",
+        "write M/ON.20 004d0001",
+        "open PLAYER",
+        "write PLAYER 004e0001",
+        "prefix /U2/SPACE",
+        "open M/AP.30",
+        "open M/ON.30",
+        "open DNGDRAW.OBJ",
+        "open STARS.OBJ",
+        "prefix /U2/PLY",
+        "open M/AP.40",
+        "open M/ON.40",
+        "open DNGDRAW.OBJ"
+      ],
+      "final_player": {
+        "1f": [
+          113,
+          145
+        ],
+        "39": [
+          243,
+          245
+        ]
+      },
+      "xy": [
+        [
+          34,
+          20
+        ],
+        [
+          34,
+          20
+        ]
+      ],
+      "saved": {
+        "PLY/PLAYER": {
+          "1f": [
+            113,
+            145
+          ],
+          "39": [
+            244,
+            246
+          ]
+        },
+        "PLY/M/AP.20": {},
+        "PLY/M/ON.20": {
+          "1f": [
+            47,
+            46
+          ],
+          "3f": [
+            8,
+            17
+          ],
+          "9f": [
+            0,
+            12
+          ]
+        }
+      }
+    },
+    "victory": {
+      "mli": [
+        "prefix /U2",
+        "open MI.SYSTEM",
+        "open MI.HELLO",
+        "open HTXT",
+        "open BIOS.SUBS",
+        "open TABLES.903C.OBJ",
+        "open UL",
+        "open II",
+        "open FL",
+        "open WII",
+        "open STD.SUBS.OBJ",
+        "open DNGDRAW.OBJ",
+        "open UPDATE.OBJ",
+        "open SHAPES",
+        "open ULTIMA.II.OBJ",
+        "prefix /U2/PLY",
+        "open PLAYER",
+        "open M/AP.20",
+        "open M/ON.20",
+        "open END",
+        "open M/AP.30"
+      ],
+      "final_player": {
+        "1f": [
+          113,
+          145
+        ],
+        "39": [
+          244,
+          246
+        ]
+      },
+      "xy": [
+        [
+          22,
+          24
+        ],
+        [
+          16,
+          1
+        ]
+      ],
+      "saved": {
+        "PLY/PLAYER": {
+          "1f": [
+            17,
+            33
+          ],
+          "39": [
+            248,
+            249
+          ]
+        },
+        "PLY/M/AP.20": {},
+        "PLY/M/ON.20": {
+          "1f": [
+            47,
+            46
+          ],
+          "3f": [
+            8,
+            17
+          ],
+          "9f": [
+            0,
+            12
+          ]
+        }
+      }
+    },
+    "village": {
+      "mli": [
+        "prefix /U2",
+        "open MI.SYSTEM",
+        "open MI.HELLO",
+        "open HTXT",
+        "open BIOS.SUBS",
+        "open TABLES.903C.OBJ",
+        "open UL",
+        "open II",
+        "open FL",
+        "open WII",
+        "open STD.SUBS.OBJ",
+        "open DNGDRAW.OBJ",
+        "open UPDATE.OBJ",
+        "open SHAPES",
+        "open ULTIMA.II.OBJ",
+        "prefix /U2/PLY",
+        "open PLAYER",
+        "open M/AP.20",
+        "open M/ON.20",
+        "open M/AP.20",
+        "write M/AP.20 00100010",
+        "open M/ON.20",
+        "write M/ON.20 004d0001",
+        "open PLAYER",
+        "write PLAYER 004e0001",
+        "open M/AP.21",
+        "open M/ON.21",
+        "open TLK.21"
+      ],
+      "final_player": {
+        "1e": [
+          151,
+          152
+        ],
+        "1f": [
+          81,
+          17
+        ],
+        "39": [
+          243,
+          245
+        ]
+      },
+      "xy": [
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "saved": {
+        "PLY/PLAYER": {
+          "1f": [
+            97,
+            129
+          ],
+          "39": [
+            243,
+            245
+          ]
+        },
+        "PLY/M/AP.20": {},
+        "PLY/M/ON.20": {
+          "1f": [
+            47,
+            46
+          ],
+          "3f": [
+            8,
+            17
+          ],
+          "9f": [
+            0,
+            12
+          ]
+        }
+      }
+    }
+  },
+  "captures": {
+    "eu-play-35": {
+      "word": "만들기",
+      "column": 18,
+      "row": 0,
+      "page": 1,
+      "sha256": "02d603987cfb40d393dcbc5520b742a7d460404c7abfbc6b110d36256ddf68fd"
+    },
+    "eu-play-40": {
+      "word": "전사",
+      "column": 20,
+      "row": 13,
+      "page": 1,
+      "sha256": "b7d1bb59faf2922ba73914f369266d673cd09fef7a50f55294b2d75669fd0838"
+    },
+    "eu-play-62.2": {
+      "word": "만들기",
+      "column": 17,
+      "row": 17,
+      "page": 1,
+      "sha256": "85b865756e40581139f62ccc7505042bdc623a33be735926a371c55c7c00972e"
+    },
+    "eu-play-89.2": {
+      "word": "생명력",
+      "column": 31,
+      "row": 20,
+      "page": 1,
+      "sha256": "9386279bf37512ae4cb198a6eb6dd109d1d5bac95e4ef62844d7df03156338ee"
+    },
+    "eu-stats-51": {
+      "word": "레벨",
+      "column": 2,
+      "row": 2,
+      "page": 1,
+      "sha256": "a55e4a0d158fd6a24b13eeddbab67e800ace3f31cfee3e94b87b99ddd82ad30c"
+    },
+    "eu-stats-55": {
+      "word": "소지품",
+      "column": 14,
+      "row": 0,
+      "page": 1,
+      "sha256": "cb42d0c301ae758fa6c5bac3902906d757de777b7799d6b0aa3fec450f396167"
+    },
+    "ko-demo-42": {
+      "word": "오리진",
+      "column": 13,
+      "row": 10,
+      "page": 1,
+      "sha256": "108a6da0ccbcd22eddfe0710fced2712c6eac99ee57d34a83fca2f469a9d3a67"
+    },
+    "ko-dungeon-81": {
+      "word": "횃불",
+      "column": 4,
+      "row": 22,
+      "page": 1,
+      "sha256": "cb0ed15d2cc566038e64af66096bb3c59984062da0cb8b960f58545eeffc3751"
+    },
+    "ko-empty-34": {
+      "word": "디스크에",
+      "column": 10,
+      "row": 12,
+      "page": 1,
+      "sha256": "c58f37a5a4f7c937df6bca00d691c91aefa625eee1c4cb71bc9bdd6532e69af2"
+    },
+    "ko-galaxy-75": {
+      "word": "연료",
+      "column": 31,
+      "row": 20,
+      "page": 1,
+      "sha256": "2da788167f3e23212c073cb7e372e720c53221a99219ee61e8158111bfaf94ef"
+    },
+    "ko-galaxy-118": {
+      "word": "누르시오",
+      "column": 7,
+      "row": 23,
+      "page": 1,
+      "sha256": "1dcdb94de386011775b00754b08b785eea4b27e44fa05a67a868a91ccf8bde54"
+    },
+    "ko-play-35": {
+      "word": "만들기",
+      "column": 18,
+      "row": 0,
+      "page": 1,
+      "sha256": "02d603987cfb40d393dcbc5520b742a7d460404c7abfbc6b110d36256ddf68fd"
+    },
+    "ko-play-40": {
+      "word": "전사",
+      "column": 20,
+      "row": 13,
+      "page": 1,
+      "sha256": "b7d1bb59faf2922ba73914f369266d673cd09fef7a50f55294b2d75669fd0838"
+    },
+    "ko-play-62.2": {
+      "word": "만들기",
+      "column": 17,
+      "row": 17,
+      "page": 1,
+      "sha256": "85b865756e40581139f62ccc7505042bdc623a33be735926a371c55c7c00972e"
+    },
+    "ko-play-89.2": {
+      "word": "생명력",
+      "column": 31,
+      "row": 20,
+      "page": 1,
+      "sha256": "9386279bf37512ae4cb198a6eb6dd109d1d5bac95e4ef62844d7df03156338ee"
+    },
+    "ko-reload-47": {
+      "word": "생명력",
+      "column": 31,
+      "row": 20,
+      "page": 1,
+      "sha256": "505014a8d3281ab0ab262a6dae17cd494e089860e8b7d5b8cfb1dec554f3ce94"
+    },
+    "ko-retry-71.5": {
+      "word": "그렌델",
+      "column": 4,
+      "row": 22,
+      "page": 1,
+      "sha256": "050f71e9882ce2f75c2a98dc1ca62158b88a2fcebac5eda0f9a405902cc56595"
+    },
+    "ko-space-131.5": {
+      "word": "퍼킨스",
+      "column": 3,
+      "row": 22,
+      "page": 1,
+      "sha256": "37198317412785d91f9f737294721c132d2913a64e33c15c295e1813c2cde72d"
+    },
+    "sign": {
+      "word": "메리",
+      "column": 26,
+      "row": 13,
+      "page": 1,
+      "sha256": "162c672a0af8e97243000c22aec73edc8cab32935532c1a9c340e03206ebb296"
+    },
+    "ko-stats-51": {
+      "word": "레벨",
+      "column": 2,
+      "row": 2,
+      "page": 1,
+      "sha256": "a55e4a0d158fd6a24b13eeddbab67e800ace3f31cfee3e94b87b99ddd82ad30c"
+    },
+    "ko-stats-55": {
+      "word": "소지품",
+      "column": 14,
+      "row": 0,
+      "page": 1,
+      "sha256": "cb42d0c301ae758fa6c5bac3902906d757de777b7799d6b0aa3fec450f396167"
+    },
+    "ko-twice-148": {
+      "word": "연료",
+      "column": 31,
+      "row": 20,
+      "page": 1,
+      "sha256": "e31e359cf2e5a6cc559cdfeed86b717723accb3f5a3e53e85eccb547cb9028ab"
+    },
+    "ko-twice-193": {
+      "word": "명령",
+      "column": 0,
+      "row": 20,
+      "page": 1,
+      "sha256": "53b30d35039561737bf757f1318a258f2b3182b9e8c41af428d2caac4822a9ca"
+    },
+    "ko-used-35": {
+      "word": "저장",
+      "column": 6,
+      "row": 12,
+      "page": 1,
+      "sha256": "45c5432ff59f85c60ac6c7893a88c2fd630bef0e39a6c7f1435c68ceeda55a62"
+    },
+    "ko-victory-86": {
+      "word": "엑소더스",
+      "column": 4,
+      "row": 23,
+      "page": 1,
+      "sha256": "227022a24496cc19dcf82cb06716ab4949f0ab92f28a66118bee3526ff0e1647"
+    },
+    "ko-village-80.5": {
+      "word": "그렌델",
+      "column": 4,
+      "row": 22,
+      "page": 1,
+      "sha256": "050f71e9882ce2f75c2a98dc1ca62158b88a2fcebac5eda0f9a405902cc56595"
+    }
+  },
+  "text_sha256": "fd2b9a0d5ed642659215aa48b233073a76558de1538853413c4482629926b487"
+}

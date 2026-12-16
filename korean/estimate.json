@@ -1,0 +1,375 @@
+{
+  "model": "ASCII/control 1, syllable 2, length 2, selector 2, offset 2, pool count 2. No deduplication. AP overlay uses current area plus TLK. Flight and ending conservatively retain the largest area.",
+  "dynamic_syllables": 523,
+  "sign_only": 25,
+  "live_syllables": 548,
+  "baked_only": [],
+  "font_bytes": 4384,
+  "pools": {
+    "MI.HELLO": {
+      "messages": 26,
+      "header": 2,
+      "offsets": 52,
+      "selectors": 52,
+      "payload": 791,
+      "bytes": 897
+    },
+    "CREATE": {
+      "messages": 16,
+      "header": 2,
+      "offsets": 32,
+      "selectors": 32,
+      "payload": 677,
+      "bytes": 743
+    },
+    "STD.SUBS.OBJ": {
+      "messages": 63,
+      "header": 2,
+      "offsets": 126,
+      "selectors": 126,
+      "payload": 499,
+      "bytes": 753
+    },
+    "BIOS.SUBS": {
+      "messages": 17,
+      "header": 2,
+      "offsets": 34,
+      "selectors": 34,
+      "payload": 243,
+      "bytes": 313
+    },
+    "ULTIMA.II.OBJ": {
+      "messages": 248,
+      "header": 2,
+      "offsets": 496,
+      "selectors": 496,
+      "payload": 4908,
+      "bytes": 5902
+    },
+    "PLY/STARS.OBJ": {
+      "messages": 34,
+      "header": 2,
+      "offsets": 68,
+      "selectors": 68,
+      "payload": 428,
+      "bytes": 566
+    },
+    "PLY/END": {
+      "messages": 4,
+      "header": 2,
+      "offsets": 8,
+      "selectors": 8,
+      "payload": 181,
+      "bytes": 199
+    },
+    "PLY/M/AP.03": {
+      "messages": 13,
+      "header": 2,
+      "offsets": 26,
+      "selectors": 26,
+      "payload": 98,
+      "bytes": 152
+    },
+    "PLY/M/AP.11": {
+      "messages": 7,
+      "header": 2,
+      "offsets": 14,
+      "selectors": 14,
+      "payload": 54,
+      "bytes": 84
+    },
+    "PLY/M/AP.21": {
+      "messages": 6,
+      "header": 2,
+      "offsets": 12,
+      "selectors": 12,
+      "payload": 62,
+      "bytes": 88
+    },
+    "PLY/M/AP.22": {
+      "messages": 6,
+      "header": 2,
+      "offsets": 12,
+      "selectors": 12,
+      "payload": 52,
+      "bytes": 78
+    },
+    "PLY/M/AP.23": {
+      "messages": 6,
+      "header": 2,
+      "offsets": 12,
+      "selectors": 12,
+      "payload": 47,
+      "bytes": 73
+    },
+    "PLY/M/AP.31": {
+      "messages": 15,
+      "header": 2,
+      "offsets": 30,
+      "selectors": 30,
+      "payload": 168,
+      "bytes": 230
+    },
+    "PLY/M/AP.32": {
+      "messages": 21,
+      "header": 2,
+      "offsets": 42,
+      "selectors": 42,
+      "payload": 171,
+      "bytes": 257
+    },
+    "PLY/M/AP.33": {
+      "messages": 6,
+      "header": 2,
+      "offsets": 12,
+      "selectors": 12,
+      "payload": 47,
+      "bytes": 73
+    },
+    "PLY/M/AP.41": {
+      "messages": 22,
+      "header": 2,
+      "offsets": 44,
+      "selectors": 44,
+      "payload": 175,
+      "bytes": 265
+    },
+    "PLY/TLK.03": {
+      "messages": 4,
+      "header": 2,
+      "offsets": 8,
+      "selectors": 8,
+      "payload": 232,
+      "bytes": 250
+    },
+    "PLY/TLK.11": {
+      "messages": 4,
+      "header": 2,
+      "offsets": 8,
+      "selectors": 8,
+      "payload": 214,
+      "bytes": 232
+    },
+    "PLY/TLK.21": {
+      "messages": 4,
+      "header": 2,
+      "offsets": 8,
+      "selectors": 8,
+      "payload": 222,
+      "bytes": 240
+    },
+    "PLY/TLK.22": {
+      "messages": 4,
+      "header": 2,
+      "offsets": 8,
+      "selectors": 8,
+      "payload": 212,
+      "bytes": 230
+    },
+    "PLY/TLK.23": {
+      "messages": 5,
+      "header": 2,
+      "offsets": 10,
+      "selectors": 10,
+      "payload": 265,
+      "bytes": 287
+    },
+    "PLY/TLK.31": {
+      "messages": 4,
+      "header": 2,
+      "offsets": 8,
+      "selectors": 8,
+      "payload": 213,
+      "bytes": 231
+    },
+    "PLY/TLK.32": {
+      "messages": 4,
+      "header": 2,
+      "offsets": 8,
+      "selectors": 8,
+      "payload": 186,
+      "bytes": 204
+    },
+    "PLY/TLK.33": {
+      "messages": 5,
+      "header": 2,
+      "offsets": 10,
+      "selectors": 10,
+      "payload": 234,
+      "bytes": 256
+    },
+    "PLY/TLK.41": {
+      "messages": 4,
+      "header": 2,
+      "offsets": 8,
+      "selectors": 8,
+      "payload": 208,
+      "bytes": 226
+    },
+    "SPACE/M/AP.32": {
+      "messages": 6,
+      "header": 2,
+      "offsets": 12,
+      "selectors": 12,
+      "payload": 45,
+      "bytes": 71
+    },
+    "SPACE/M/AP.41": {
+      "messages": 5,
+      "header": 2,
+      "offsets": 10,
+      "selectors": 10,
+      "payload": 50,
+      "bytes": 72
+    },
+    "SPACE/M/AP.61": {
+      "messages": 19,
+      "header": 2,
+      "offsets": 38,
+      "selectors": 38,
+      "payload": 175,
+      "bytes": 253
+    },
+    "SPACE/M/AP.71": {
+      "messages": 20,
+      "header": 2,
+      "offsets": 40,
+      "selectors": 40,
+      "payload": 187,
+      "bytes": 269
+    },
+    "SPACE/M/AP.81": {
+      "messages": 6,
+      "header": 2,
+      "offsets": 12,
+      "selectors": 12,
+      "payload": 59,
+      "bytes": 85
+    },
+    "SPACE/M/AP.82": {
+      "messages": 6,
+      "header": 2,
+      "offsets": 12,
+      "selectors": 12,
+      "payload": 61,
+      "bytes": 87
+    },
+    "SPACE/M/AP.92": {
+      "messages": 11,
+      "header": 2,
+      "offsets": 22,
+      "selectors": 22,
+      "payload": 112,
+      "bytes": 158
+    },
+    "SPACE/M/AP.93": {
+      "messages": 9,
+      "header": 2,
+      "offsets": 18,
+      "selectors": 18,
+      "payload": 78,
+      "bytes": 116
+    },
+    "SPACE/TLK.32": {
+      "messages": 4,
+      "header": 2,
+      "offsets": 8,
+      "selectors": 8,
+      "payload": 206,
+      "bytes": 224
+    },
+    "SPACE/TLK.41": {
+      "messages": 4,
+      "header": 2,
+      "offsets": 8,
+      "selectors": 8,
+      "payload": 171,
+      "bytes": 189
+    },
+    "SPACE/TLK.61": {
+      "messages": 4,
+      "header": 2,
+      "offsets": 8,
+      "selectors": 8,
+      "payload": 171,
+      "bytes": 189
+    },
+    "SPACE/TLK.71": {
+      "messages": 4,
+      "header": 2,
+      "offsets": 8,
+      "selectors": 8,
+      "payload": 167,
+      "bytes": 185
+    },
+    "SPACE/TLK.81": {
+      "messages": 4,
+      "header": 2,
+      "offsets": 8,
+      "selectors": 8,
+      "payload": 163,
+      "bytes": 181
+    },
+    "SPACE/TLK.82": {
+      "messages": 4,
+      "header": 2,
+      "offsets": 8,
+      "selectors": 8,
+      "payload": 201,
+      "bytes": 219
+    },
+    "SPACE/TLK.92": {
+      "messages": 4,
+      "header": 2,
+      "offsets": 8,
+      "selectors": 8,
+      "payload": 188,
+      "bytes": 206
+    },
+    "SPACE/TLK.93": {
+      "messages": 4,
+      "header": 2,
+      "offsets": 8,
+      "selectors": 8,
+      "payload": 237,
+      "bytes": 255
+    }
+  },
+  "area_bytes": {
+    "PLY/M/AP.03": 402,
+    "PLY/M/AP.11": 316,
+    "PLY/M/AP.21": 328,
+    "PLY/M/AP.22": 308,
+    "PLY/M/AP.23": 360,
+    "PLY/M/AP.31": 461,
+    "PLY/M/AP.32": 461,
+    "PLY/M/AP.33": 329,
+    "PLY/M/AP.41": 491,
+    "SPACE/M/AP.32": 295,
+    "SPACE/M/AP.41": 261,
+    "SPACE/M/AP.61": 442,
+    "SPACE/M/AP.71": 454,
+    "SPACE/M/AP.81": 266,
+    "SPACE/M/AP.82": 306,
+    "SPACE/M/AP.92": 364,
+    "SPACE/M/AP.93": 371
+  },
+  "total_pool_bytes": 15588,
+  "phase_font_and_pools": {
+    "intro": 5281,
+    "creation": 5127,
+    "play": 11843,
+    "dungeon": 11352,
+    "flight": 12409,
+    "ending": 12042
+  },
+  "unknown": [
+    "reader and hooks",
+    "alignment",
+    "staging overlap",
+    "stack and scratch",
+    "ProDOS allocation overhead",
+    "artwork repacking",
+    "safe bank placement"
+  ]
+}
