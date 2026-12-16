@@ -38,7 +38,11 @@ gold_hi              = $4E22
 check_disk:
         jsr clear_window
         jsr set_prefix
+.ifdef SINGLE_DISK
+        .byte "/U2/PLY",0
+.else
         .byte "/PLAYER",0
+.endif
         bcc L6044
 
 L6010:
@@ -46,7 +50,11 @@ L6010:
         ldy #$0C
         jsr position
         jsr print_form
+.ifdef SINGLE_DISK
+        high_text "Save unavailable - press ESC"
+.else
         high_text "(Insert a blank Player Disk)"
+.endif
         .byte $00
         bit strobe
 
@@ -54,7 +62,11 @@ L603A:
         jsr poll_key
         cmp #$9B
         bne L603A
+.ifdef SINGLE_DISK
+        jmp return_to_menu
+.else
         jmp check_disk
+.endif
 
 L6044:
         jsr clear_window
@@ -450,7 +462,11 @@ request_master:
         ldx #$09
         jsr position
         jsr print_form
+.ifdef SINGLE_DISK
+        high_text "press ESC for menu   "
+.else
         high_text "insert Program Master"
+.endif
         .byte $00
         bit strobe
 
@@ -458,8 +474,14 @@ L6563:
         jsr poll_key
         cmp #$9B
         bne L6563
+return_to_menu:
         jsr set_prefix
+.ifdef SINGLE_DISK
+        .byte "/U2",0
+        .res 5,$EA  ; preserve carry and all following addresses
+.else
         .byte "/ULTIMA2",0
+.endif
         bcs request_master
         jsr chain
         .byte "MI.HELLO",0

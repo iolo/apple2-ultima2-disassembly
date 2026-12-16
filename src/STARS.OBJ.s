@@ -814,7 +814,11 @@ L8FFF:
 
 use_player:
         jsr set_prefix
+.ifdef SINGLE_DISK
+        .byte "/U2/PLY",0
+.else
         .byte "/PLAYER",0
+.endif
         bcs request_player
         lda #$00
         sta location
@@ -837,7 +841,11 @@ L9041:
 
 use_galactic:
         jsr set_prefix
+.ifdef SINGLE_DISK
+        .byte "/U2/SPACE",0
+.else
         .byte "/GALACTIC",0
+.endif
         bcs request_galactic
         lda #$00
         sta location

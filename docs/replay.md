@@ -8,6 +8,19 @@ Each invocation prints a new directory below build/replay/. The [recorded hashes
 
 Each trace.json row is a first observation of a mapped address and first two opcode bytes. Fields are cycle, most recent OPEN name, PC, first three bytes, switch state and mapped page base. An OPEN name can outlive its load. Use PC, opcode and preceding READ together to identify the executing module. The log records pre-call parameter bytes and final registers of interest at each checkpoint.
 
+## Single-volume replay
+
+Run these commands from the repository root with a2kit and the Apple2TS checkout available.
+
+```sh
+python3 tools/single.py
+python3 tools/replay.py --single build/ultima_ii_rewrite.hdv
+```
+
+The worker mounts only the HDV on SmartPort slot 7, drive 1. Start with an unused image because **play** creates IOLO. The worker writes the modified image to `play/saved.hdv` inside the run directory. Each later case boots a fresh copy of that save and checks IOLO’s position at (20,21) before injecting any test state.
+
+All five cases passed on the enhanced IIe configuration. In **galaxy**, the worker waits after the landing command without mounting another disk or sending Escape. The MLI log shows the prefix change to `/U2/SPACE` followed by opens of `M/AP.10` and `M/ON.10`. The HDV omits the standalone copier, so **third** is skipped. The original/rebuilt hash comparison, dialogue edit and cycle observations below apply to the three-floppy run.
+
 ## Keyboard-only paths
 
 * **play** boots the program. At 21 million cycles send ESC, at 23 million send C. ESC is latched during the intro and the menu is reached at cycle 24,236,213. At 35 million type 15 followed by Return six times, then M11IOLO and Return, allowing 200,000 cycles per key. Answer Y, wait five million cycles, then ESC at the Program Master prompt. Both volumes remain present. Wait 14 million, press ESC again, wait three million and press P. After 26 million press slash, wait one million, press Q and allow 18 million for disk activity.

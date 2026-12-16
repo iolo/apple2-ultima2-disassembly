@@ -1,5 +1,6 @@
 """Run the Apple2TS worker against fresh in-memory media and compare with reference runs."""
 
+import argparse
 import json
 import os
 import shutil
@@ -54,10 +55,19 @@ def check(condition, context):
 def run(folder, case, disks):
     dest = folder / case
     dest.mkdir(parents=True)
-    game, player, third = disks
+    single = len(disks) == 1
+    route = ROUTES[case]
+    if single:
+        game = disks[0] if case == "play" else folder / "play/saved.hdv"
+        player, third = "--single", ""
+        if case == "galaxy":
+            # Let landing finish without swapping media or pressing ESC.
+            route = route[:-2] + ["19"]
+    else:
+        game, player, third = disks
     if case == "third":
         game = third
-    if case not in ("third", "play"):
+    if not single and case not in ("third", "play"):
         player = folder / "play/saved.woz"
     env = dict(
         os.environ,
@@ -66,7 +76,7 @@ def run(folder, case, disks):
     )
     with (dest / "log").open("w") as log:
         subprocess.run(
-            ["node", ROOT / "tools/trace.cjs", game, player, *ROUTES[case]],
+            ["node", ROOT / "tools/trace.cjs", game, player, *route],
             cwd=dest,
             stdout=log,
             env=env,
@@ -128,6 +138,15 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     root = Path(tempfile.mkdtemp(dir=OUT))
     print(root, flush=True)
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--single", type=Path, help="exercise one raw 800K HDV")
+    args = parser.parse_args()
+    if args.single:
+        for case in ROUTES:
+            if case != "third":
+                run(root, case, [args.single.resolve()])
+        print("Single-volume replays passed.")
+        return
     originals, rebuilt = [], []
     for i in range(1, 4):
         name, data = reference(i)

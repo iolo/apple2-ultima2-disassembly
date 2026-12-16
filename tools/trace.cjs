@@ -8,8 +8,9 @@ const fs = require('node:fs')
 const { worker, board, m, s, step, key } = require('./emulator.cjs')
 const drives = worker('devices/drivestate')
 const player = process.argv[3]
+const single = player === '--single'
 if (
-  !drives.doSetEmuDriveNewData({
+  !single && !drives.doSetEmuDriveNewData({
     index: 3,
     drive: 2,
     hardDrive: false,
@@ -24,10 +25,10 @@ if (
 const diskData = new Uint8Array(fs.readFileSync(process.argv[2]))
 if (
   !worker('devices/drivestate').doSetEmuDriveNewData({
-    index: 2,
-    hardDrive: false,
+    index: single ? 0 : 2,
+    hardDrive: single,
     drive: 1,
-    filename: 'U2.DSK',
+    filename: single ? 'U2.hdv' : 'U2.DSK',
     status: '',
     motorRunning: false,
     diskHasChanges: false,
@@ -158,7 +159,7 @@ for (const event of process.argv.slice(4)) {
   snapshot(next)
 }
 fs.writeFileSync('trace.json', JSON.stringify(log))
-const saved = drives.getDriveDataByIndex(3)
-saved.fill(0, 8, 12) // omit optional WOZ CRC after writes
-fs.writeFileSync('saved.woz', saved)
+const saved = drives.getDriveDataByIndex(single ? 0 : 3)
+if (!single) saved.fill(0, 8, 12) // omit optional WOZ CRC after writes
+fs.writeFileSync(single ? 'saved.hdv' : 'saved.woz', saved)
 process.exit()

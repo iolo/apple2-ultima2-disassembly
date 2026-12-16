@@ -16,6 +16,18 @@ The packer starts from zeros. Each block's preserved hex begins **after** its li
 
 SHA-256 comparison permits one source each for SHAPES and DNGDRAW.OBJ on all three volumes, and MONSTERS. and STARS.OBJ on 2 and 3. TLK.32 and TLK.41 differ by volume. The two PRODOS files have different entry signatures and loading protocols.
 
+## Single-volume layout
+
+[The optional 800K build](../tools/single.py) stages the three standard images under `build/single/`. It creates a fresh ProDOS filesystem with a2kit and reads each file back to verify its type, auxiliary type, length and data blocks. The HDV uses linear block order, so block *b* begins at byte *512 × b*. The allocation table above and the baseline hashes apply only to the three floppy images.
+
+| Source volume | HDV destination | Contents |
+|---|---|---|
+| `/ULTIMA2` | `/U2` | Boot system, launcher and program files |
+| `/PLAYER` | `/U2/PLY` | Character, writable world files and overlays |
+| `/GALACTIC` | `/U2/SPACE` | Off-world files and overlays, excluding the copier’s PRODOS and STARTUP |
+
+The build defines `SINGLE_DISK` when reassembling CREATE, BIOS.SUBS and both copies of STARS.OBJ. The Player and Galactic prefixes retain their original lengths, so relative names such as `M/AP.10` still resolve to separate files. CREATE follows the shorter `/U2` string with five NOPs to preserve the carry flag from SET_PREFIX and the addresses that follow. If a character already exists, Escape returns to the menu without replacing it.
+
 ## Runtime addresses
 
 The table uses inclusive ranges. Main RAM is the default. For a direct load, subtract the start address to get a file offset. The first data block is listed in volume order. Use `build/modules/NAME.lst` for address-to-source lookup. Each assembly unit is independently linked as raw bytes. Multiple .org sections change the assembler PC while output remains contiguous.

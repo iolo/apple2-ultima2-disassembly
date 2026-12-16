@@ -37,14 +37,15 @@ def coverage(listing, size):
     return result
 
 
-def assemble(source, directory):
+def assemble(source, directory, *, single_disk=False):
     directory.mkdir(exist_ok=True, parents=True)
     name = source.stem
     listing = directory / (name + ".lst")
     obj = directory / (name + ".o")
     binary = directory / name
+    flags = ["-D", "SINGLE_DISK"] if single_disk else []
     subprocess.run(
-        ["ca65", "--list-bytes", "255", "-l", listing, "-o", obj, source], check=True
+        ["ca65", *flags, "--list-bytes", "255", "-l", listing, "-o", obj, source], check=True
     )
     subprocess.run(
         ["ld65", "-C", ROOT / "src/module.cfg", "-o", binary, obj], check=True

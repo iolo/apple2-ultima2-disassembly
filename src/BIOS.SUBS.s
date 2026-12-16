@@ -599,7 +599,11 @@ L9BE0:
 
 player_prompt:
         jsr set_prefix
+.ifdef SINGLE_DISK
+        .byte "/U2/PLY",0
+.else
         .byte "/PLAYER",0
+.endif
         bcc L9C1E
         lda $24
         pha
@@ -622,7 +626,11 @@ L9C1E:
 
 galactic_prompt:
         jsr set_prefix
+.ifdef SINGLE_DISK
+        .byte "/U2/SPACE",0
+.else
         .byte "/GALACTIC",0
+.endif
         bcc L9C5E
         lda $24
         pha

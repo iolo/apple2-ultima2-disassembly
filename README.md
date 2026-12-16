@@ -18,6 +18,20 @@ The second command reports differences against `org/` by offset, block and owner
 
 For an independent extraction, install a2kit (tested with 4.5.0) and da65, then run `python3 tools/disk.py`. It verifies hashes and writes catalogs, raw files, versions and regenerated manifests under `build/extract/`. It also repacks the extraction without assembly. Optional `python3 tools/assets.py` after extraction restores missing asset sources and refuses to replace differing files.
 
+## Boot from one 800K image
+
+With a2kit 4.5.0 and the normal build tools on PATH, run the following.
+
+```sh
+python3 tools/single.py
+```
+
+Copy `build/ultima_ii_rewrite.hdv` to a writable location outside the build directory before playing. The build replaces its output. Each copy holds one character and that character’s world changes. Mount the copy as SmartPort drive 1 (tested in slot 7 on an enhanced IIe in Apple2TS) and boot it. Press Escape to reach the menu and choose C to create a character. After saving, press Escape to return to the intro, then Escape and P to play. Keep a fresh copy for a new character.
+
+The raw image has 1,600 ProDOS blocks of 512 bytes. Keep the volume name `U2`. The program runs from the root, with Player files in `/U2/PLY` and Galactic files in `/U2/SPACE`. The [layout guide](docs/recovery.md#single-volume-layout) explains how the new paths fit the original code. Only the separate Galactic floppy copier and its custom boot loader are omitted. The original three-disk build remains available.
+
+To test a fresh image with the Apple2TS setup below, run `python3 tools/replay.py --single build/ultima_ii_rewrite.hdv`. It boots an in-memory copy and checks creation, movement, save and reload, village, dungeon, Galactic landing and ending routines. The later scenarios use injected states.
+
 ## Try an edit
 
 In [TLK.21](assets/2/TLK.21.txt), replace `Grendel` with `Visitor`. Run `python3 tools/build.py --output build/edited`. Only the Player disk should change. Use that disk for character creation, since a previously saved disk contains its own dialogue. Restore the seven letters and run the strict build. Keep encoded file lengths fixed. Resizing files or shifting code can break the recorded allocation or absolute references.
