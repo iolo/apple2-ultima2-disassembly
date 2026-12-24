@@ -1,0 +1,80 @@
+@font-face {
+  font-family: Jeonju;
+  src: url(manual/assets/Jeonju_gakR.woff) format("woff");
+  font-display: swap;
+}
+
+body {
+  width: min(90%, 960px);
+  margin: auto;
+  background: #faf6eb;
+  color: #32271e;
+  font: 18px/1.6 Georgia, Jeonju, serif;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 0;
+  border-bottom: 1px solid #c7ad80;
+  font-size: 16px;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 40% 1fr;
+  gap: 7%;
+  align-items: center;
+  padding: clamp(32px, 7vh, 90px) 0;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  box-shadow: 0 12px 24px #35181240;
+}
+
+small {
+  text-transform: uppercase;
+  letter-spacing: .16em;
+}
+
+h1 {
+  margin: .1em 0;
+  font-size: clamp(52px, 8vw, 86px);
+  line-height: 1.1;
+  color: #822d23;
+}
+
+h2 {
+  margin: 0;
+  font-size: clamp(21px, 3vw, 28px);
+  font-weight: normal;
+}
+
+a { color: #822d23; text-underline-offset: 4px; }
+a:hover { color: #39130f; }
+
+.play {
+  display: inline-block;
+  padding: 12px 20px;
+  background: #822d23;
+  color: #fff8e6;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.play:hover { background: #551b16; color: white; }
+.hint { font-size: 16px; color: #57483c; }
+kbd { font: inherit; font-weight: bold; }
+.links { display: grid; justify-items: start; gap: 8px; padding-top: 16px; border-top: 1px solid #c7ad80; }
+
+@media (max-width: 720px) {
+  body { font-size: 17px; }
+  header { font-size: 14px; }
+  main { display: block; }
+  img { width: 24%; float: right; margin-left: 8px; }
+  .play { display: block; text-align: center; padding-inline: 8px; }
+}
